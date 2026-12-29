@@ -12,3 +12,7 @@ data/processed/
 _site/
 .quarto/
 *_cache/
+
+# Passwords: never store these files in Git
+.Renviron
+.env

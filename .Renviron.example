@@ -1,0 +1,6 @@
+# Template for the Movebank login. The current scripts do not need it.
+# 1. Copy this file and name the copy .Renviron (Git ignores that name).
+# 2. Fill in the values in the copy, not in this file.
+# 3. Restart R. Read a value with Sys.getenv("MOVEBANK_USERNAME").
+MOVEBANK_USERNAME=
+MOVEBANK_PASSWORD=
