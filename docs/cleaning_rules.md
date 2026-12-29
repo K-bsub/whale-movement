@@ -38,7 +38,7 @@ We calculate the speed between locations that follow each other. A location is b
 - The first and last locations have only one speed. That speed decides.
 - We never remove the place where the tag was attached, because this place is known.
 
-**Why 20 km/h:** a [study of two Antarctic blue whales](https://doi.org/10.3897/bdj.10.e94228) reports a maximum speed of 18.3 km/h. A lower limit can remove real movement. We tested four limits, and all of them remove few locations.
+**Why 20 km/h:** a [study of two Antarctic blue whales](https://doi.org/10.3897/bdj.10.e94228) reports a maximum speed of 18.3 km/h. A lower limit can remove real movement. [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) used 15 km/h for blue and fin whales. We tested four limits, and all of them remove few locations.
 
 | Limit | Locations removed | Percent |
 |---|---:|---:|
