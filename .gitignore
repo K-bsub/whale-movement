@@ -1,0 +1,14 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Data: the scripts download and rebuild these files
+data/raw/
+data/processed/
+
+# Website output
+_site/
+.quarto/
+*_cache/
