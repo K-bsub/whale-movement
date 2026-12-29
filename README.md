@@ -36,3 +36,7 @@ Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behaviou
 - Argos satellite locations can be wrong by kilometers.
 - The lines on the map join the locations. They are not the exact paths of the whales.
 - Most of these whales were tagged off California, so the map does not show all blue whales in the Pacific.
+
+## Reference
+
+- [Blue Corridors](https://bluecorridors.org): the website that gave the idea for this project. This project is independent and does not use Blue Corridors data.
