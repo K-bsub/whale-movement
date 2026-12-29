@@ -17,7 +17,8 @@ The first dataset is downloaded, cleaned and mapped, and the first page of the w
 You need R 4.5 or later.
 
 ```r
-install.packages(c("dplyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnaturalearthdata"))
+install.packages(c("dplyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnaturalearthdata",
+                   "systemfonts", "ragg"))
 
 source("R/01_download.R")    # download the data and check the files
 source("R/02_clean_blue.R")  # remove bad locations

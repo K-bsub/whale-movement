@@ -1,4 +1,11 @@
 /*-- scss:defaults --*/
+// The font is Lexend Deca. The body uses the Light weight (300).
+$web-font-path: "https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600&display=swap";
+$font-family-sans-serif: "Lexend Deca", system-ui, sans-serif;
+$font-weight-base: 300;
+$font-weight-bold: 500;
+$headings-font-weight: 500;
+
 $primary: #1c5cab;
 $body-bg: #fcfcfb;
 $body-color: #191919;
@@ -6,13 +13,20 @@ $navbar-bg: #0d2f57;
 $navbar-fg: #ffffff;
 $footer-bg: #f1f0ec;
 $footer-fg: #52514e;
-$font-size-root: 18px;
+$font-size-root: 17px;
 
 /*-- scss:rules --*/
-.lead {
+// The website has no italics. Text that is usually italic gets the Regular weight and a blue color.
+em, i, cite, dfn, var, address {
+  font-style: normal;
   font-weight: 400;
-  font-size: 1.25rem;
-  line-height: 1.5;
+  color: #1c5cab;
+}
+
+.lead {
+  font-size: 1.2rem;
+  font-weight: 300;
+  line-height: 1.6;
 }
 
 figcaption {

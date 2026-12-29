@@ -85,15 +85,15 @@ p <- ggplot() +
     subtitle = "Orange: removed. Gray: kept.",
     caption = "Data: Mate et al. (2019), doi:10.5441/001/1.5ph88fk2 (CC0). Land: Natural Earth."
   ) +
-  theme_minimal(base_size = 11) +
+  theme_minimal(base_size = 11, base_family = "Lexend Deca Light") +
   theme(
     plot.background = element_rect(fill = "#fcfcfb", colour = NA),
     panel.grid = element_line(colour = "#e9e8e4", linewidth = 0.25),
     axis.text = element_blank(),
-    strip.text = element_text(face = "bold", hjust = 0),
-    plot.title = element_text(face = "bold"),
+    strip.text = element_text(family = "Lexend Deca Medium", hjust = 0),
+    plot.title = element_text(family = "Lexend Deca Medium"),
     plot.subtitle = element_text(colour = "#52514e"),
     plot.caption = element_text(colour = "#52514e", size = 7.5, hjust = 0)
   )
 
-ggsave("figures/speed_limit_comparison.png", p, width = 8, height = 8, dpi = 200)
+ggsave("figures/speed_limit_comparison.png", p, width = 8, height = 8, dpi = 200, device = ragg::agg_png)

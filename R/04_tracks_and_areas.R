@@ -11,6 +11,7 @@ library(readr)
 library(sf)
 library(ggplot2)
 library(rnaturalearth)
+source("R/font.R")
 
 max_gap_days  <- 3   # split a track where the gap is longer than this (Irvine et al. 2025)
 min_part_days <- 6   # keep the parts that are longer than this (Irvine et al. 2025)
@@ -160,15 +161,15 @@ p <- ggplot() +
     subtitle = "Feeding: north of 32°N, July to October\nMigration: 23 to 32°N on the Pacific side, October to December",
     caption = "Data: Mate et al. (2019), doi:10.5441/001/1.5ph88fk2 (CC0). Land: Natural Earth."
   ) +
-  theme_minimal(base_size = 11) +
+  theme_minimal(base_size = 11, base_family = "Lexend Deca Light") +
   theme(
     plot.background = element_rect(fill = "#fcfcfb", colour = NA),
     panel.grid = element_line(colour = "#e9e8e4", linewidth = 0.25),
     axis.text = element_blank(),
     legend.position = "top", legend.justification = "left",
-    plot.title = element_text(face = "bold"),
+    plot.title = element_text(family = "Lexend Deca Medium"),
     plot.subtitle = element_text(colour = "#52514e"),
     plot.caption = element_text(colour = "#52514e", size = 7.5, hjust = 0)
   )
 
-ggsave("figures/blue_areas.png", p, width = 7, height = 7, dpi = 200)
+ggsave("figures/blue_areas.png", p, width = 7, height = 7, dpi = 200, device = ragg::agg_png)
