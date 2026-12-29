@@ -24,6 +24,8 @@ source("R/03_map_blue.R")    # draw the map
 
 The scripts save the data in `data/` and the map in `figures/`.
 
+The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why.
+
 ## Limits
 
 - Satellite locations can be wrong by kilometers.
