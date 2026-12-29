@@ -8,7 +8,7 @@ Satellite tags send locations through the Argos system. Some of these locations 
 | 1. Owner outliers | 471 | 15,778 |
 | 2. Class Z | 1,039 | 14,739 |
 | 3. Duplicate times | 0 | 14,739 |
-| 4. Speed limit | 137 | 14,602 |
+| 4. Speed limit | 208 | 14,531 |
 
 All 143 whales stay in the data.
 
@@ -28,9 +28,9 @@ We also keep 126 Argos locations that have no class in the file.
 
 A whale can have only one location at one time. We keep the first one. This dataset has no duplicates after steps 1 and 2. The rule stays because other datasets can have them.
 
-## 4. Apply a speed limit of 20 km/h
+## 4. Apply a speed limit of 15 km/h
 
-We calculate the speed between locations that follow each other. A location is bad if the speed to it and the speed from it are both more than 20 km/h.
+We calculate the speed between locations that follow each other. A location is bad if the speed to it and the speed from it are both more than 15 km/h.
 
 **Example:** a whale is at point A. One hour later, the next location is 50 km away. One hour after that, the whale is near point A again. The whale must swim at about 50 km/h two times. This is not possible, so we remove the middle location.
 
@@ -38,13 +38,15 @@ We calculate the speed between locations that follow each other. A location is b
 - The first and last locations have only one speed. That speed decides.
 - We never remove the place where the tag was attached, because this place is known.
 
-**Why 20 km/h:** a [study of two Antarctic blue whales](https://doi.org/10.3897/bdj.10.e94228) reports a maximum speed of 18.3 km/h. A lower limit can remove real movement. [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) used 15 km/h for blue and fin whales. We tested four limits, and all of them remove few locations.
+**Why 15 km/h:** [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) used this limit for blue and fin whales in the same area. The four limits that we tested remove few locations.
+
+A [study of two Antarctic blue whales](https://doi.org/10.3897/bdj.10.e94228) reports a maximum speed of 18.3 km/h. The limit of 15 km/h can possibly remove a small number of correct locations.
 
 | Limit | Locations removed | Percent |
 |---|---:|---:|
 | 10 km/h | 386 | 2.6 |
-| 15 km/h | 208 | 1.4 |
-| **20 km/h** | **137** | **0.9** |
+| **15 km/h** | **208** | **1.4** |
+| 20 km/h | 137 | 0.9 |
 | 25 km/h | 91 | 0.6 |
 
 ![Locations removed by each speed limit](../figures/speed_limit_comparison.png)
@@ -53,7 +55,7 @@ We calculate the speed between locations that follow each other. A location is b
 
 - Some locations in the cleaned data are still wrong by kilometers. The model will estimate these errors.
 - The speed limit can miss a wrong location if many hours pass before the next one.
-- The limit of 20 km/h is for blue whales. We will check it again for each new species.
+- The limit of 15 km/h is for blue whales. We will check it again for each new species.
 
 ## Code
 

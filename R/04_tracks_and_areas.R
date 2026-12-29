@@ -2,7 +2,8 @@
 # both feeding and migration in one track.
 # The areas use only place and month. They do not use the movement of the whale.
 # Input:  data/processed/blue_ne_pacific.csv
-# Output: data/processed/blue_track_parts.csv, figures/blue_areas.png, tables in the console
+# Output: data/processed/blue_track_parts.csv, data/processed/blue_suitable_locations.csv,
+#         figures/blue_areas.png, tables in the console
 # Run from the project folder: source("R/04_tracks_and_areas.R")
 
 library(dplyr)
@@ -16,12 +17,11 @@ min_part_days <- 6   # keep the parts that are longer than this (Irvine et al. 2
 min_locations <- 10  # keep the parts with this number of locations or more (our rule)
 min_area_days <- 5   # a whale needs this number of days in each area (our rule)
 
-# Two rules for the areas. Both use the Pacific side only.
-rules <- list(
-  "Rule A" = list(feed_south = 22, feed_months = 8:11,
-                  mig_south = -90, mig_north = 90, mig_months = c(12, 1, 2)),
-  "Rule B" = list(feed_south = 32, feed_months = 7:10,
-                  mig_south = 23, mig_north = 32, mig_months = 10:12)
+# The area rule. Both areas use the Pacific side only.
+# Do not change this rule after the model runs.
+rule <- list(
+  feed_south = 32, feed_months = 7:10,
+  mig_south = 23, mig_north = 32, mig_months = 10:12
 )
 
 # ---- Track parts ----
@@ -104,14 +104,18 @@ tests <- data.frame(
   move_month = c(0, 0, 0, -1, 1)
 )
 
-for (name in names(rules)) {
-  counts <- lapply(seq_len(nrow(tests)), function(i) {
-    count_whales(add_area(locations, rules[[name]], tests$move_lat[i], tests$move_month[i]))
-  }) |>
-    bind_rows()
-  cat("\n", name, ": whales with ", min_area_days, " or more days in each area\n", sep = "")
-  print(cbind(tests["test"], counts))
-}
+counts <- lapply(seq_len(nrow(tests)), function(i) {
+  count_whales(add_area(locations, rule, tests$move_lat[i], tests$move_month[i]))
+}) |>
+  bind_rows()
+cat("\nWhales with", min_area_days, "or more days in each area\n")
+print(cbind(tests["test"], counts))
+
+write_csv(
+  add_area(filter(locations, suitable), rule) |>
+    select(whale_id, part, time, lon, lat, argos_class, source, area),
+  "data/processed/blue_suitable_locations.csv"
+)
 
 # Check: do the whales move south in the migration months?
 # Median change in latitude (km per day, negative is south) on the Pacific side of Baja California
@@ -130,16 +134,8 @@ locations |>
 
 # ---- Map ----
 
-rule_labels <- c(
-  "Rule A" = "Rule A\nFeeding: north of 22°N, August to November\nMigration: December to February",
-  "Rule B" = "Rule B\nFeeding: north of 32°N, July to October\nMigration: 23 to 32°N, October to December"
-)
-
 crs_map <- "+proj=laea +lat_0=30 +lon_0=-120 +datum=WGS84 +units=m"
-points <- lapply(names(rules), function(name) {
-  add_area(filter(locations, suitable), rules[[name]]) |> mutate(rule = name)
-}) |>
-  bind_rows() |>
+points <- add_area(filter(locations, suitable), rule) |>
   mutate(area = factor(area, levels = c("Not used", "Feeding", "Migration"))) |>
   arrange(area) |>
   st_as_sf(coords = c("lon", "lat"), crs = 4326) |>
@@ -155,14 +151,13 @@ box <- st_bbox(points)
 p <- ggplot() +
   geom_sf(data = land, fill = "#e4e3df", colour = "#c9c8c2", linewidth = 0.2) +
   geom_sf(data = points, aes(colour = area), size = 0.35) +
-  facet_wrap(~rule, labeller = as_labeller(rule_labels)) +
   scale_colour_manual(values = c("Not used" = "#b9b8b2", "Feeding" = "#257de0", "Migration" = "#f47230"),
                       breaks = c("Feeding", "Migration", "Not used"), name = NULL) +
   guides(colour = guide_legend(override.aes = list(size = 3))) +
   coord_sf(xlim = box[c("xmin", "xmax")], ylim = box[c("ymin", "ymax")]) +
   labs(
     title = "Feeding and migration areas of blue whales",
-    subtitle = "Two rules that use only place and month",
+    subtitle = "Feeding: north of 32°N, July to October\nMigration: 23 to 32°N on the Pacific side, October to December",
     caption = "Data: Mate et al. (2019), doi:10.5441/001/1.5ph88fk2 (CC0). Land: Natural Earth."
   ) +
   theme_minimal(base_size = 11) +
@@ -171,10 +166,9 @@ p <- ggplot() +
     panel.grid = element_line(colour = "#e9e8e4", linewidth = 0.25),
     axis.text = element_blank(),
     legend.position = "top", legend.justification = "left",
-    strip.text = element_text(face = "bold", hjust = 0),
     plot.title = element_text(face = "bold"),
     plot.subtitle = element_text(colour = "#52514e"),
     plot.caption = element_text(colour = "#52514e", size = 7.5, hjust = 0)
   )
 
-ggsave("figures/blue_areas.png", p, width = 9, height = 6.5, dpi = 200)
+ggsave("figures/blue_areas.png", p, width = 7, height = 7, dpi = 200)

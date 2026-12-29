@@ -20,12 +20,12 @@ install.packages(c("dplyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnatural
 source("R/01_download.R")    # download the data and check the files
 source("R/02_clean_blue.R")  # remove bad locations
 source("R/03_map_blue.R")    # draw the map
-source("R/04_tracks_and_areas.R")  # find suitable tracks and compare area rules
+source("R/04_tracks_and_areas.R")  # find suitable tracks and set the areas
 ```
 
-The scripts save the data in `data/` and the map in `figures/`.
+The scripts save the data in `data/` and the maps in `figures/`.
 
-The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why.
+The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas.
 
 ## Limits
 

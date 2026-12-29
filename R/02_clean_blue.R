@@ -5,7 +5,7 @@
 
 source("R/clean_functions.R")
 
-max_speed_kmh <- 20  # a location is removed if it needs a higher speed than this
+max_speed_kmh <- 15  # a location is removed if it needs a higher speed than this
 
 locations <- read_blue()
 steps <- attr(locations, "steps")
