@@ -49,7 +49,7 @@ p <- ggplot() +
   labs(
     title = "Satellite tracking of 143 blue whales, 1993-2008",
     subtitle = paste("Blue lines: cleaned tracks. Black dots: tagging positions.",
-                     "Straight lines join locations and are not exact paths."),
+                     "The lines are approximate paths."),
     caption = paste("Data: Mate et al. (2019), Movebank Data Repository,",
                     "doi:10.5441/001/1.5ph88fk2 (CC0). Land: Natural Earth.")
   ) +
