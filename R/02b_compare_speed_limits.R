@@ -7,6 +7,7 @@
 source("R/clean_functions.R")
 library(ggplot2)
 library(rnaturalearth)
+source("R/font.R")
 
 limits <- c(10, 15, 20, 25)
 
