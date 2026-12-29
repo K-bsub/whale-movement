@@ -1,0 +1,35 @@
+---
+title: "Where do blue whales go?"
+pagetitle: "Whale movement"
+---
+
+::: {.lead}
+Satellite tags on 143 blue whales show their paths along the west coast of North America. Some of these whales swam from California to the waters off Central America.
+:::
+
+![Paths of 143 blue whales, 1993 to 2008. The blue lines are approximate paths. The black dots show where the tags were attached. Select the map to make it larger.](figures/blue_ne_pacific_tracks.png){fig-alt="Map of the northeast Pacific Ocean. Most whale paths follow the coast from northern California to the southern tip of Baja California in Mexico. Some paths continue to an area off Central America. A few paths go far from the coast, and one goes north to the Gulf of Alaska."}
+
+## What the map shows
+
+- Most of the whales were tagged off California.
+- In summer and early fall, many whales stay off the west coast of the United States. Blue whales [feed there](https://doi.org/10.1371/journal.pone.0102959).
+- In fall, many whales move south along Baja California.
+- In winter, some whales are in the Gulf of California. Others are far to the south, near an area named the Costa Rica Dome.
+
+## What we want to know
+
+**How much do blue and humpback whales change their movement between migration and feeding areas?**
+
+This website will grow during 2027. The next step is a model of the behavior of the blue whales. Then we will add humpback whales and other species.
+
+## Limits
+
+- Satellite locations can be wrong by kilometers.
+- Half of the tracks are shorter than 57 days, so the map does not show a full year for most whales.
+- A place without lines can still have whales.
+
+## Data and code
+
+The data is free to use. We removed bad locations before we made the map. The [cleaning rules](https://github.com/K-bsub/whale-movement/blob/main/docs/cleaning_rules.md) explain this step, and the [code](https://github.com/K-bsub/whale-movement) is public.
+
+Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. <https://doi.org/10.5441/001/1.5ph88fk2>

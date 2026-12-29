@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+$primary: #1c5cab;
+$body-bg: #fcfcfb;
+$body-color: #191919;
+$navbar-bg: #0d2f57;
+$navbar-fg: #ffffff;
+$footer-bg: #f1f0ec;
+$footer-fg: #52514e;
+$font-size-root: 18px;
+
+/*-- scss:rules --*/
+.lead {
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+figcaption {
+  color: #52514e;
+  font-size: 0.85rem;
+}

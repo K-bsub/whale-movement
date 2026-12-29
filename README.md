@@ -2,13 +2,15 @@
 
 This project uses open satellite tracking data to compare how whale species move. The goal is a public story-map website, made in R.
 
+**Website:** https://k-bsub.github.io/whale-movement/
+
 **Main question:** How much do blue and humpback whales change their movement between migration and feeding areas?
 
 ![Satellite tracking of 143 blue whales](figures/blue_ne_pacific_tracks.png)
 
 ## Status
 
-The first dataset is downloaded, cleaned and mapped. It has 143 blue whales from the northeast Pacific, 1993-2008. The next step is a model of their behavior.
+The first dataset is downloaded, cleaned and mapped, and the first page of the website is online. It has 143 blue whales from the northeast Pacific, 1993-2008. The next step is a model of their behavior.
 
 ## Run the code
 
@@ -26,6 +28,17 @@ source("R/04_tracks_and_areas.R")  # find suitable tracks and set the areas
 The scripts save the data in `data/` and the maps in `figures/`.
 
 The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas.
+
+## Build the website
+
+The website uses [Quarto](https://quarto.org), which RStudio includes. Run these commands in the RStudio terminal.
+
+```
+quarto preview
+quarto publish gh-pages
+```
+
+The first command shows the website on your computer. The second command puts it online.
 
 ## Limits
 

@@ -16,3 +16,6 @@ _site/
 # Passwords: never store these files in Git
 .Renviron
 .env
+
+/.quarto/
+**/*.quarto_ipynb

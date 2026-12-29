@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+
+website:
+  title: "Whale movement"
+  description: "Open satellite tracking data shows how whales move."
+  site-url: https://k-bsub.github.io/whale-movement/
+  open-graph:
+    image: figures/blue_ne_pacific_tracks.png
+  navbar:
+    search: false
+    right:
+      - text: "Code"
+        href: https://github.com/K-bsub/whale-movement
+  page-footer:
+    left: "This project is independent. The idea comes from [Blue Corridors](https://bluecorridors.org)."
+
+format:
+  html:
+    theme: [cosmo, website/style.scss]
+    lightbox: true
+    toc: false
+    lang: en
