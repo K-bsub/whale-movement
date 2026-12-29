@@ -20,6 +20,7 @@ install.packages(c("dplyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnatural
 source("R/01_download.R")    # download the data and check the files
 source("R/02_clean_blue.R")  # remove bad locations
 source("R/03_map_blue.R")    # draw the map
+source("R/04_tracks_and_areas.R")  # find suitable tracks and compare area rules
 ```
 
 The scripts save the data in `data/` and the map in `figures/`.
