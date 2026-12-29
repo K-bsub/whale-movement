@@ -1,6 +1,8 @@
 # Whale movement
 
-This project uses open satellite tracking data to show how whales move. The goal is a public story-map website, made in R.
+This project uses open satellite tracking data to compare how whale species move. The goal is a public story-map website, made in R.
+
+**Main question:** Do whale species spend different parts of their time in feeding-type movement?
 
 ![Satellite tracking of 143 blue whales](figures/blue_ne_pacific_tracks.png)
 
