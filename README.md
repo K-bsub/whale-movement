@@ -28,11 +28,15 @@ source("R/02_clean_blue.R")  # remove bad locations
 source("R/03_map_blue.R")    # draw the map
 source("R/04_tracks_and_areas.R")  # find suitable tracks and set the areas
 source("R/05_model_five_whales.R") # test the movement model on 5 whales
+source("R/06_compare_models.R")     # compare three versions of the model (about 3 minutes)
+source("R/06b_simulate_tracks.R")   # test the versions on simulated tracks
+source("R/06c_check_residuals.R")   # check the residuals
+source("R/07_final_estimates.R")    # save the estimates of the chosen version
 ```
 
 The scripts save the data in `data/` and the maps in `figures/`.
 
-The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas.
+The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model.
 
 ## Build the website
 
