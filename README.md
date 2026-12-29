@@ -40,3 +40,7 @@ Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behaviou
 ## Reference
 
 - [Blue Corridors](https://bluecorridors.org): the website that gave the idea for this project. This project is independent and does not use Blue Corridors data.
+
+## License
+
+The code has the [MIT License](LICENSE). The whale data is not part of this license. Each dataset keeps its own license, which is shown in "Data source".
