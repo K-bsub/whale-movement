@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Where do blue whales go?",
+    "section": "",
+    "text": "Satellite tags on 143 blue whales show their paths along the west coast of North America. Some of these whales swam from California to the waters off Central America."
+  },
+  {
+    "objectID": "index.html#what-the-map-shows",
+    "href": "index.html#what-the-map-shows",
+    "title": "Where do blue whales go?",
+    "section": "What the map shows",
+    "text": "What the map shows\n\nMost of the whales were tagged off California.\nIn summer and early fall, many whales stay off the west coast of the United States. Blue whales feed there.\nIn fall, many whales move south along Baja California.\nIn winter, some whales are in the Gulf of California. Others are far to the south, near an area named the Costa Rica Dome."
+  },
+  {
+    "objectID": "index.html#what-we-want-to-know",
+    "href": "index.html#what-we-want-to-know",
+    "title": "Where do blue whales go?",
+    "section": "What we want to know",
+    "text": "What we want to know\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nThis website will grow during 2027. The next step is a model of the behavior of the blue whales. Then we will add humpback whales and other species."
+  },
+  {
+    "objectID": "index.html#limits",
+    "href": "index.html#limits",
+    "title": "Where do blue whales go?",
+    "section": "Limits",
+    "text": "Limits\n\nSatellite locations can be wrong by kilometers.\nHalf of the tracks are shorter than 57 days, so the map does not show a full year for most whales.\nA place without lines can still have whales."
+  },
+  {
+    "objectID": "index.html#data-and-code",
+    "href": "index.html#data-and-code",
+    "title": "Where do blue whales go?",
+    "section": "Data and code",
+    "text": "Data and code\nThe data is free to use. We removed bad locations before we made the map. The cleaning rules explain this step, and the code is public.\nMate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2"
+  }
+]
