@@ -1,10 +1,45 @@
 [
   {
+    "objectID": "blue-whales.html",
+    "href": "blue-whales.html",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "",
+    "text": "Blue whales swim straighter and farther each day when they migrate south from California. The movement of 28 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales."
+  },
+  {
+    "objectID": "blue-whales.html#is-the-result-reliable",
+    "href": "blue-whales.html#is-the-result-reliable",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Is the result reliable?",
+    "text": "Is the result reliable?\n\nThe analysis was repeated in eight ways. The direction was the same each time. In one test, the difference was too uncertain to be clear. That test had only 13 whales.\nThe true difference is probably larger. In a test with simulated whales, the method measured about half of the true difference or less.\nIt agrees with five published studies. Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the comparison."
+  },
+  {
+    "objectID": "blue-whales.html#limits",
+    "href": "blue-whales.html#limits",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Limits",
+    "text": "Limits\n\nThe tags give locations only. They do not measure feeding.\nOnly parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared. These limits were chosen for this project.\nMost of the whales were tagged off California, so the result can be different for other blue whales."
+  },
+  {
+    "objectID": "blue-whales.html#what-is-next",
+    "href": "blue-whales.html#what-is-next",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "What is next",
+    "text": "What is next\nThe same comparison will be done with humpback whales."
+  },
+  {
+    "objectID": "blue-whales.html#data-and-methods",
+    "href": "blue-whales.html#data-and-methods",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Data and methods",
+    "text": "Data and methods\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Where do blue whales go?",
     "section": "",
-    "text": "Satellite tags on 143 blue whales show their paths along the west coast of North America. Some of these whales swam from California to the waters off Central America."
+    "text": "Satellite tags on 143 blue whales show their paths along the west coast of North America. Some of these whales swam from California to the waters off Central America.\nRead the blue whale story to see how 28 of these whales change their movement when they migrate."
   },
   {
     "objectID": "index.html#what-the-map-shows",
@@ -14,11 +49,11 @@
     "text": "What the map shows\n\nMost of the whales were tagged off California.\nIn summer and early fall, many whales stay off the west coast of the United States. Blue whales feed there.\nIn fall, many whales move south along Baja California.\nIn winter, some whales are in the Gulf of California. Others are far to the south, near an area named the Costa Rica Dome."
   },
   {
-    "objectID": "index.html#what-we-want-to-know",
-    "href": "index.html#what-we-want-to-know",
+    "objectID": "index.html#the-main-question",
+    "href": "index.html#the-main-question",
     "title": "Where do blue whales go?",
-    "section": "What we want to know",
-    "text": "What we want to know\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nThis website will grow during 2027. The next step is a model of the behavior of the blue whales. Then we will add humpback whales and other species."
+    "section": "The main question",
+    "text": "The main question\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nThe blue whale story gives the first answer. Humpback whales and other species will be added during 2027."
   },
   {
     "objectID": "index.html#limits",
@@ -32,6 +67,6 @@
     "href": "index.html#data-and-code",
     "title": "Where do blue whales go?",
     "section": "Data and code",
-    "text": "Data and code\nThe data is free to use. We removed bad locations before we made the map. The cleaning rules explain this step, and the code is public.\nMate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2"
+    "text": "Data and code\nThe data is free to use. Bad locations were removed before the map was made. The cleaning rules explain this step, and the code is public.\nMate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2"
   }
 ]
