@@ -12,18 +12,14 @@ library(sf)
 library(ggplot2)
 library(rnaturalearth)
 source("R/font.R")
+source("R/area_functions.R")
 
 max_gap_days  <- 3   # split a track where the gap is longer than this (Irvine et al. 2025)
 min_part_days <- 6   # keep the parts that are longer than this (Irvine et al. 2025)
 min_locations <- 10  # keep the parts with this number of locations or more (our rule)
 min_area_days <- 5   # a whale needs this number of days in each area (our rule)
 
-# The area rule. Both areas use the Pacific side only.
-# Do not change this rule after the model runs.
-rule <- list(
-  feed_south = 32, feed_months = 7:10,
-  mig_south = 23, mig_north = 32, mig_months = 10:12
-)
+# The area rule is in R/area_functions.R
 
 # ---- Track parts ----
 
@@ -63,30 +59,6 @@ cat("Whales:", nrow(whales),
     "\nLocations in suitable parts:", sum(locations$suitable), "of", nrow(locations), "\n")
 
 # ---- Areas ----
-
-# The Gulf of California is east of a line along the middle of the Baja California peninsula
-peninsula <- data.frame(
-  lat = c(22.9, 24.2, 25.5, 27, 28.5, 30, 31.5, 32.5),
-  lon = c(-109.9, -110.9, -111.6, -112.7, -113.5, -114.6, -115.2, -115.5)
-)
-in_gulf <- function(lon, lat) {
-  lat > 22.9 & lat < 32.5 & lon > approx(peninsula$lat, peninsula$lon, lat, rule = 2)$y
-}
-# The Costa Rica Dome and the water near it
-in_dome <- function(lon, lat) lat < 15 & lon > -105
-
-# Move the months of a rule. Example: month 12 plus 1 is month 1.
-move_months <- function(months, by) (months + by - 1) %% 12 + 1
-
-add_area <- function(d, rule, move_lat = 0, move_month = 0) {
-  pacific <- !in_gulf(d$lon, d$lat) & !in_dome(d$lon, d$lat)
-  feeding <- pacific & d$lat >= rule$feed_south + move_lat &
-    d$month %in% move_months(rule$feed_months, move_month)
-  # The north limit of migration moves with the south limit of feeding
-  migration <- pacific & d$lat >= rule$mig_south & d$lat < rule$mig_north + move_lat &
-    d$month %in% move_months(rule$mig_months, move_month)
-  mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
-}
 
 count_whales <- function(d) {
   days <- d |>

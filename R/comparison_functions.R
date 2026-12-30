@@ -56,15 +56,26 @@ area_model <- function(e) {
   fit_formula <- function(f) {
     tryCatch(suppressWarnings({
       invisible(capture.output(m <- mpmm(f, data = d, control = mpmm_control(verbose = 0))))
-      r <- m$rep
-      b <- which(names(r$value) == "beta")
-      if (!isTRUE(r$pdHess) || m$opt$convergence != 0 || any(!is.finite(r$sd[b])) || any(r$sd[b] == 0)) NULL else
-        list(value = r$value[b], cov = r$cov[b, b])
+      if (m$opt$convergence != 0) return(NULL)
+      b <- which(names(m$opt$par) == "beta")
+      # The errors come from the curve of the likelihood near the best values
+      h <- optimHess(m$opt$par, m$tmb$fn, m$tmb$gr)
+      cov <- tryCatch(solve(h), error = function(err) matrix(NA, nrow(h), ncol(h)))
+      if (any(!is.finite(diag(cov))) || any(diag(cov) <= 0)) {
+        # The variation between whales is almost zero, or has no clear value. Keep it at its best value.
+        keep <- which(names(m$opt$par) != "theta")
+        cov[] <- NA
+        cov[keep, keep] <- solve(h[keep, keep])
+      }
+      if (any(!is.finite(diag(cov)[b])) || any(diag(cov)[b] <= 0)) return(NULL)
+      list(value = m$opt$par[b], cov = cov[b, b])
     }), error = function(err) NULL)
   }
-  m <- fit_formula(~ migration + other + (migration | id))
+  own_difference <- ~ migration + other + (migration | id)
+  own_level <- ~ migration + other + (1 | id)
+  m <- fit_formula(own_difference)
   slope <- !is.null(m)
-  if (!slope) m <- fit_formula(~ migration + other + (1 | id))
+  if (!slope) m <- fit_formula(own_level)
   if (is.null(m)) return(data.frame(difference = NA, low = NA, high = NA, p = NA, whales = n_distinct(d$id), slope = NA))
   # Change the result from the logit scale to the scale from 0 to 1
   feeding <- plogis(m$value[1])

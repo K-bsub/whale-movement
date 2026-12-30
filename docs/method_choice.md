@@ -15,7 +15,7 @@ Two simple measures are a second check. They do not use move persistence.
 
 ## The test
 
-We simulate 180 sets of 28 whales. The times, gaps, location classes and areas come from the 28 real whales with both areas. The movement is simulated, so we know the correct answer.
+We simulate 180 sets of 29 whales. The times, gaps, location classes and areas come from the 29 real whales with both areas. The movement is simulated, so we know the correct answer.
 
 - 100 sets have no difference between the areas.
 - 40 sets have a small difference.
@@ -29,6 +29,32 @@ We wrote this rule before the test and before we compared the real whales.
 2. With no difference, the method finds a false difference in at most 10% of the sets. The expected number is 5%.
 3. From these methods, we choose the one that finds the small and medium differences most often.
 4. If two methods are within 5 percentage points, we choose the one with the measured difference nearest to the correct difference.
+
+## Results
+
+| Method | Time step | Gave a result | Found a false difference | Found the true difference |
+|---|---|---|---|---|
+| **Two steps** | **12 hours** | **100%** | **4%** | **65%** |
+| Two steps | 24 hours | 100% | 6% | 59% |
+| Area in the model | 12 hours | 78% | 28% | 48% |
+| Area in the model | 24 hours | 99% | 22% | 44% |
+| Straightness (check) | 12 hours | 100% | 4% | 68% |
+| Distance for each day (check) | 12 hours | 100% | 3% | 65% |
+
+"Found the true difference" is for the 80 sets with a small or medium difference. A set without a result counts as not found.
+
+## Our choice
+
+We use **two steps with 12 hours**.
+
+- The area model found a false difference too often. It expects that each value is independent of the value before it. But a whale continues the same movement for days, so the model is too certain.
+- The 24-hour step did not find more differences.
+
+## Limits
+
+- The method finds a small difference (about 0.10) in 38% of the sets and a medium difference (about 0.22) in 92%. If we find no difference, a small difference can still exist.
+- The measured difference is about 45% of the true difference in the simulation.
+- The simulated whales are simpler than real whales.
 
 ## Sources
 

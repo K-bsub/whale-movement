@@ -1,12 +1,12 @@
 # Test the methods that measure the difference between feeding and migration.
 # The test uses simulated whales, because we know the correct answer.
-#   The times, the gaps, the Argos classes and the areas come from the 28 real whales with both areas.
+#   The times, the gaps, the Argos classes and the areas come from the 29 real whales with both areas.
 #   The movement is simulated. This script does not use the real movement.
 #   Three cases: no difference, a small difference and a medium difference between the areas.
 #   The type of movement does not follow the area exactly, as in real whales.
 # The rule for the choice is in docs/method_choice.md. We wrote it before this test.
 # Output: data/processed/method_test.csv
-# Run from the project folder: source("R/08_test_methods.R")   (about 30 minutes)
+# Run from the project folder: source("R/08_test_methods.R")   (about 45 minutes)
 # If you stop the script, it continues from the same place when you start it again.
 
 library(readr)
