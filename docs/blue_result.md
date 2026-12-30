@@ -31,6 +31,10 @@ We repeated the analysis in eight ways: with a minimum of 10 and 30 locations, w
 - **The tags give locations only.** We did not measure feeding.
 - **The whales are from 1994 to 2008.** Most of them were tagged off California.
 
+## Published studies
+
+The result agrees with [five published studies](published_studies.md). Three of them used many of the same tracks, so they are not independent.
+
 ## Methods
 
 - [Area rule](area_rule.md): where and when the two areas are

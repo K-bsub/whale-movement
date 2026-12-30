@@ -34,6 +34,7 @@ source("R/06c_check_residuals.R")   # check the residuals
 source("R/07_final_estimates.R")    # save the estimates of the chosen version
 source("R/08_test_methods.R")       # test how to measure a difference (about 45 minutes, optional)
 source("R/09_compare_areas.R")      # compare the feeding and migration areas
+source("R/10_compare_studies.R")    # calculate numbers to compare with published studies
 ```
 
 The scripts save the data in `data/` and the maps in `figures/`.
@@ -42,7 +43,7 @@ The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove a
 
 ## First result
 
-Blue whales swim straighter and farther each day in the migration area. See the [blue whale result](docs/blue_result.md).
+Blue whales swim straighter and farther each day in the migration area. See the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
 
 ## Build the website
 
