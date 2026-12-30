@@ -11,3 +11,15 @@ sperm_gulf_mexico_gps,README.txt,bfa2d065-6562-4438-8a93-b0116067e396,39ece24113
 sperm_gulf_mexico_argos,locations.csv,1702a0d4-382d-4207-86f3-5c4af64ba248,0151de3e6991655673fd1295d5bac2ce
 sperm_gulf_mexico_argos,reference.csv,fa5e1b3f-78ee-4a7e-995e-ce5fd4a3c4e0,f4431864e4a920a1c6f9ca9b256c3b02
 sperm_gulf_mexico_argos,README.txt,682ffa35-8490-4980-8423-a80456f422cc,1f8318e7bc5d70280c04d7e2d0769ff6
+fin_gulf_california,locations.csv,1eaaeb96-4049-43f1-b9b0-9898123185d9,9cee3a6b05ed27809806a8dc8a114ce7
+fin_gulf_california,reference.csv,062faeeb-6e9a-41ae-8a2b-ddb86e6665e0,661de6073dd356d804298d337439a2ed
+fin_gulf_california,README.txt,e73b71f5-4402-442b-aa9f-1266a48c60d2,3d25b9fb6b17258bef8edd0646d5930e
+california_2014_gps,locations.csv,c987ce4b-286e-4719-a8b7-6286329ac1cd,ef42f5ca33cdf4f6fd8832853a46f5b1
+california_2014_gps,reference.csv,67800758-7a17-427e-85d3-eb87d419eeda,c168ab7289fa7c7910cc2b52391c2718
+california_2014_gps,README.txt,9bc410e4-e923-48d0-bc6b-622d69e31d5c,4cc7137be6690d2add158fbf06f36bd8
+california_2014_argos,locations.csv,715d54f1-08ee-45eb-98a7-92c24026ae59,3d1c06a055d413f314fc688c6a79b255
+california_2014_argos,reference.csv,2886e8dc-f94f-41e8-9bd1-82f29f862ea7,944a415462f9bd8f546aa0b048d6e3a9
+california_2014_argos,README.txt,4ac6283b-8e8d-4155-b478-30debf8cfa7c,79a9d4fa85e78a97545249418b935bb9
+blue_antarctic,locations.csv,2c398911-0b86-466d-a6d5-8da2d9ca9c18,f5b9fd2c3687a56f25b4a832989d613a
+blue_antarctic,reference.csv,134f5b0a-8db9-4ed2-b54c-0dc4f802244f,bfe8d6047fc24ffd2284b8b40483f9ee
+blue_antarctic,README.txt,6496fb32-3cc4-4703-9de4-b28d26a25aba,4132fdf7ed20149ae31ceef810c3bf1f

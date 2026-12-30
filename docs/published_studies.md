@@ -63,9 +63,9 @@ These whales are pygmy blue whales, a different subspecies near Australia. None 
 - Move persistence values from different studies are not comparable, because the models are different. Only the direction is compared.
 - Irvine et al. measured feeding dives. This supports low move persistence as a sign of feeding. The tags in this data did not measure dives.
 
-## Next step
+## New data
 
-Week 12 adds blue whales that were tagged off California in 2014 and 2015. They are not in the current data. The comparison can be repeated with them if enough whales have both areas.
+Blue whales that were tagged off California in 2014 and 2015 cannot repeat the comparison. Their tracks end in August, before the migration months ([details](fin_and_blue_whales.md)).
 
 ## Sources
 

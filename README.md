@@ -41,6 +41,8 @@ source("R/10_compare_studies.R")    # calculate numbers to compare with publishe
 source("R/11_story_figures.R")      # draw the maps and charts of the blue whale story
 source("R/12_clean_sperm.R")          # clean the sperm whale tracks
 source("R/13_map_sperm.R")            # draw the sperm whale map
+source("R/14_clean_fin_and_blue.R")    # clean the fin whale tracks and the other blue whale tracks
+source("R/15_map_fin_and_blue.R")      # draw the map of these whales
 ```
 
 The scripts save the data in `data/` and the maps in `figures/`. The maps of the story page are in `website/story/`.
@@ -54,6 +56,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 ## Other species
 
 - **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale data](docs/sperm_whales.md).
+- **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md).
 
 ## Build the website
 
@@ -76,7 +79,7 @@ The first command shows the website on your computer. The second command puts it
 
 Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2 (CC0 1.0)
 
-The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale datasets (CC0 1.0).
+The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale datasets (CC0 1.0). The [fin and blue whale data](docs/fin_and_blue_whales.md) page names four more datasets (CC0 1.0).
 
 ## Reference
 
