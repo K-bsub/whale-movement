@@ -35,19 +35,20 @@ source("R/07_final_estimates.R")    # save the estimates of the chosen version
 source("R/08_test_methods.R")       # test how to measure a difference (about 45 minutes, optional)
 source("R/09_compare_areas.R")      # compare the feeding and migration areas
 source("R/10_compare_studies.R")    # calculate numbers to compare with published studies
+source("R/11_story_figures.R")      # draw the maps and charts of the blue whale story
 ```
 
-The scripts save the data in `data/` and the maps in `figures/`.
+The scripts save the data in `data/` and the maps in `figures/`. The maps of the story page are in `website/story/`.
 
-The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how we measure a difference.
+The [cleaning rules](docs/cleaning_rules.md) explain which locations are removed and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how a difference is measured.
 
 ## First result
 
-Blue whales swim straighter and farther each day in the migration area. See the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
+Blue whales swim straighter and farther each day in the migration area. Read the [blue whale story](https://k-bsub.github.io/whale-movement/blue-whales.html), the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
 
 ## Build the website
 
-The website uses [Quarto](https://quarto.org), which RStudio includes. Run these commands in the RStudio terminal.
+The website uses [Quarto](https://quarto.org), which RStudio includes. The story page uses the Quarto extension [Closeread](https://closeread.netlify.app) (MIT License), which is in the folder `_extensions/`. Run these commands in the RStudio terminal.
 
 ```
 quarto preview

@@ -1,34 +1,34 @@
-# Does our blue whale result agree with published studies?
+# Does the blue whale result agree with published studies?
 
-**Yes.** Our result agrees with three studies of the same population and two studies of blue whales near Australia. But the three studies of the same population used many of the same tracks as we do. Only the Australian studies are independent evidence.
+**Yes.** The result agrees with three studies of the same population and two studies of blue whales near Australia. But the three studies of the same population used many of the same tracks as this project. Only the Australian studies are independent evidence.
 
-## Our result
+## The result
 
 28 blue whales swim straighter and farther each day in the migration area than in the feeding area ([details](blue_result.md)).
 
 ## Studies of the same population
 
-These studies used tags from the same research group. Our data is the published data of Bailey et al. (2009), with the tags of 2008 added.
+These studies used tags from the same research group. This project uses the published data of Bailey et al. (2009), with the tags of 2008 added.
 
-| Study | Tagging years | Our 28 whales from the same years | What they found | Agrees? |
+| Study | Tagging years | Whales of this project (of 28) from the same years | What they found | Agrees? |
 |---|---|---|---|---|
 | Bailey et al. (2009) | 1993 to 2007 | 23 | Whales travelled a mostly direct route south. They also searched off Baja California. | Yes |
-| Palacios et al. (2019) | 1998 to 2008 | 24 | Whales off the US west coast travelled a mean of 40 km each day from July to November. | Yes, we found 36 km |
+| Palacios et al. (2019) | 1998 to 2008 | 24 | Whales off the US west coast travelled a mean of 40 km each day from July to November. | Yes, 36 km in this project |
 | Irvine et al. (2025) | 1998 to 2017 | 24 | Move persistence was lowest near the coast in the north. It was lower when whales made more feeding dives. | Yes |
 
-We compared tagging years. We did not have lists of the tags in each study.
+The comparison uses tagging years. Lists of the tags in each study were not available.
 
 ### Distance for each day
 
-We calculated the distance from one location for each day, as Palacios et al. did.
+The distance was calculated from one location for each day, as in Palacios et al.
 
-| July to November, US west coast | Palacios et al. | Our data |
+| July to November, US west coast | Palacios et al. | This project |
 |---|---|---|
 | Whales | 72 | 65 |
 | Mean distance for each day | 39.9 km | 36.4 km |
 | Middle distance for each day | 25.7 km | 22.0 km |
 
-We used all locations north of 32 degrees, so the two areas are similar but not identical. The values in the [main result](blue_result.md) are higher because they come from two locations for each day and only from the 28 whales.
+All locations north of 32 degrees were used, so the two areas are similar but not identical. The values in the [main result](blue_result.md) are higher because they come from two locations for each day and only from the 28 whales.
 
 ### Move persistence from south to north
 
@@ -42,34 +42,34 @@ We used all locations north of 32 degrees, so the two areas are similar but not 
 | 40 to 49 (northern California to Washington) | 18 | 0.55 |
 
 - The values are lower north of 32 degrees. Irvine et al. found the same pattern.
-- Between October and December, move persistence was 0.77 at 25 to 28 degrees. It was lower to the north (0.63) and to the south (0.66). Bailey et al. found search movement in these two places, but mainly in winter and spring. The difference is small and we did not test it.
+- Between October and December, move persistence was 0.77 at 25 to 28 degrees. It was lower to the north (0.63) and to the south (0.66). Bailey et al. found search movement in these two places, but mainly in winter and spring. The difference is small and was not tested.
 
 ## Studies of other whales
 
-These whales are pygmy blue whales, a different subspecies near Australia. None of them is in our data.
+These whales are pygmy blue whales, a different subspecies near Australia. None of them is in the data of this project.
 
 - **Möller et al. (2020), 13 whales:** the whales mostly searched in the feeding area. The chance of search movement decreased greatly when they left it to migrate.
 - **Thums et al. (2022), 16 tracks with move persistence:** the whales mostly moved fast and straight during migration near northwest Australia. They had short periods of low move persistence, with a middle length of 28 hours.
 
-## What is different in our study
+## What is different in this project
 
-- We compare each whale with itself in two areas. The areas come from a rule that we fixed before the analysis.
-- We tested the method with simulated whales.
-- We give the size of the difference with its uncertainty.
+- Each whale is compared with itself in two areas. The areas come from a rule that was set before the analysis.
+- The method was tested with simulated whales.
+- The size of the difference is given with its uncertainty.
 
 ## Limits
 
-- Agreement with the first three studies shows that our method works. It does not give new evidence about the whales.
-- Move persistence values from different studies are not comparable, because the models are different. We compare only the direction.
-- Irvine et al. measured feeding dives. This supports low move persistence as a sign of feeding. The tags in our data did not measure dives.
+- Agreement with the first three studies shows that the method works. It does not give new evidence about the whales.
+- Move persistence values from different studies are not comparable, because the models are different. Only the direction is compared.
+- Irvine et al. measured feeding dives. This supports low move persistence as a sign of feeding. The tags in this data did not measure dives.
 
-## What we do next
+## Next step
 
-Week 12 adds blue whales that were tagged off California in 2014 and 2015. They are not in our current data. We can repeat the comparison with them if enough whales have both areas.
+Week 12 adds blue whales that were tagged off California in 2014 and 2015. They are not in the current data. The comparison can be repeated with them if enough whales have both areas.
 
 ## Sources
 
-We found the studies marked with * through PubMed.
+The studies marked with * were found through PubMed.
 
 - Bailey et al. (2009), [doi:10.3354/esr00239](https://doi.org/10.3354/esr00239)
 - Palacios et al. (2019)*, [doi:10.1186/s40462-019-0164-6](https://doi.org/10.1186/s40462-019-0164-6)

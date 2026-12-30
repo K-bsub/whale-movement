@@ -1,0 +1,40 @@
+/*-- scss:rules --*/
+// Rules for the story pages
+.cr-section .sticky-col-stack .sticky img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 96vh;
+  margin: auto;
+}
+.cr-section .sticky-col-stack .sticky p,
+.cr-section .sticky-col-stack .sticky figure {
+  margin: 0;
+}
+.cr-section .narrative {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  strong { font-weight: 600; }
+}
+a { overflow-wrap: anywhere; }
+@media (min-width: 576px) {
+  .cr-section.sidebar-left { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+}
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .cr-section .narrative { font-size: 1.25rem; }
+}
+// On a phone, the map stays at the top and the text moves below it
+@media (max-width: 575.98px) {
+  .cr-section .sticky-col .sticky-col-stack .sticky { margin: 0 auto !important; align-self: start; }
+  .cr-section .sticky-col-stack .sticky img { max-height: 58svh; }
+  .cr-section .narrative-col .trigger .narrative {
+    transform: translateY(28svh);
+    font-size: 1.1rem;
+    line-height: 1.5;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+  }
+}
+#title-block-header { padding-top: 2.5rem; }
+// The menu stays at the top of the page, so it does not cover the maps
+#quarto-header.fixed-top { position: absolute; }

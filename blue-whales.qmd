@@ -1,0 +1,97 @@
+---
+title: "How blue whales change their movement when they migrate"
+pagetitle: "Blue whale story"
+description-meta: "A story with maps about 28 blue whales that were tracked with satellite tags."
+format:
+  closeread-html:
+    theme: [cosmo, website/style.scss, website/story.scss]
+    lightbox: false
+    toc: false
+    lang: en
+    cr-style:
+      narrative-background-color-overlay: "#fcfcfbf2"
+      narrative-text-color-overlay: "#191919"
+      narrative-border-radius: 6px
+      section-background-color: "#fcfcfb"
+---
+
+::: {.lead}
+Blue whales swim straighter and farther each day when they migrate south from California. The movement of 28 whales was compared between their feeding area and their migration area.
+:::
+
+Scroll down to follow the whales.
+
+:::::: {.cr-section layout="sidebar-left"}
+
+These are the paths of 143 blue whales. Scientists attached satellite tags to the whales between 1993 and 2008, mostly off California. The lines are approximate paths. @cr-all
+
+**The feeding area.** From July to October, many blue whales stay off the west coast of the United States and feed on krill. The blue dots show their locations in this area. @cr-feeding
+
+**The migration area.** From October to December, many whales swim south along Baja California in Mexico. The orange dots show their locations in this area. @cr-migration
+
+The two areas were set by place and month before the whales were compared. The whales can also feed in the migration area. @cr-migration
+
+**One whale.** This whale was tagged in July 2008. Its tag sent locations for eight months. Part of its path is outside the map. @cr-whale1
+
+The color shows **move persistence**, a number from 0 to 1. A low number (dark) means that the whale turns often and usually moves slowly. A high number (light) means that it swims straight. @cr-whale1
+
+Low move persistence can mean that a whale is searching for food. It can also mean rest. In the feeding area, the mean for this whale was 0.47. In the migration area, it was 0.80. @cr-whale1
+
+**Whales are different.** This whale did the opposite in the fall of 1998. It swam quite straight along northern California. Then it moved slowly off Baja California, where it possibly stopped to feed or rest. @cr-whale2
+
+**All 28 whales.** Each thin line is one whale. The thick line is the mean. Move persistence increased from 0.47 to 0.61. It was higher in the migration area for 22 of the 28 whales. @cr-persistence
+
+**Distance.** The whales swam a mean of 44 km each day in the feeding area and 67 km each day in the migration area. The distance increased for 20 of the 28 whales. @cr-distance
+
+::: {#cr-all}
+![](website/story/map_all.png){fig-alt="Map of the west coast of North America. The paths of 143 blue whales are close together along California and Baja California. Some paths continue south past Mexico."}
+:::
+
+::: {#cr-feeding}
+![](website/story/map_feeding.png){fig-alt="The same map with blue dots along the coast from Washington to southern California. Most dots are off California."}
+:::
+
+::: {#cr-migration}
+![](website/story/map_migration.png){fig-alt="The same map with orange dots added along the Pacific side of Baja California, south of the blue dots."}
+:::
+
+::: {#cr-whale1}
+![](website/story/map_whale_1.png){fig-alt="The path of one whale. Dark dots, which show low move persistence, are close together off California. Light dots, which show high move persistence, are in long lines in the open ocean and along Baja California."}
+:::
+
+::: {#cr-whale2}
+![](website/story/map_whale_2.png){fig-alt="The path of a second whale. Medium blue dots are in a line along northern California. Darker dots are close together off southern Baja California."}
+:::
+
+::: {#cr-persistence}
+![](website/story/chart_persistence.png){fig-alt="Chart of move persistence for 28 whales. The mean increases from 0.47 in the feeding area to 0.61 in the migration area."}
+:::
+
+::: {#cr-distance}
+![](website/story/chart_distance.png){fig-alt="Chart of the distance for each day for 28 whales. The mean increases from 44 km in the feeding area to 67 km in the migration area."}
+:::
+
+::::::
+
+## Is the result reliable?
+
+- **The analysis was repeated in eight ways.** The direction was the same each time. In one test, the difference was too uncertain to be clear. That test had only 13 whales.
+- **The true difference is probably larger.** In a test with simulated whales, the method measured about half of the true difference or less.
+- **It agrees with five published studies.** Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the [comparison](https://github.com/K-bsub/whale-movement/blob/main/docs/published_studies.md).
+
+## Limits
+
+- The tags give locations only. They do not measure feeding.
+- Only parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared. These limits were chosen for this project.
+- Most of the whales were tagged off California, so the result can be different for other blue whales.
+
+## What is next
+
+The same comparison will be done with humpback whales.
+
+## Data and methods
+
+- **Methods:** read the [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/blue_result.md), the [area rule](https://github.com/K-bsub/whale-movement/blob/main/docs/area_rule.md) and the [choice of the model](https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md).
+- **Feeding area and months:** Irvine et al. (2014), <https://doi.org/10.1371/journal.pone.0102959>
+- **Data:** Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. <https://doi.org/10.5441/001/1.5ph88fk2>
+- **Land on the maps:** Natural Earth

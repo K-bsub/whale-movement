@@ -3,6 +3,7 @@ project:
   output-dir: _site
   render:
     - index.qmd
+    - blue-whales.qmd
 
 website:
   title: "Whale movement"
@@ -13,6 +14,8 @@ website:
   navbar:
     search: false
     right:
+      - text: "Blue whales"
+        href: blue-whales.qmd
       - text: "Code"
         href: https://github.com/K-bsub/whale-movement
   page-footer:

@@ -1,12 +1,12 @@
-# How do we measure the difference between feeding and migration?
+# How is the difference between feeding and migration measured?
 
-The movement model makes differences smaller. In a simulation, the correct values of move persistence were 0.9 and 0.3, but the model gave 0.78 and 0.67. So we test which method measures a difference best.
+The movement model makes differences smaller. In a simulation, the correct values of move persistence were 0.9 and 0.3, but the model gave 0.78 and 0.67. So a test shows which method measures a difference best.
 
 ## The methods
 
 - **Two steps:** calculate one mean value for each whale and area. Then compare each whale with itself.
 - **Area in the model:** one model estimates the difference from all whales together. The R package is mpmm (Jonsen et al. 2019).
-- **Two time steps:** we test both methods with one location every 12 hours and every 24 hours.
+- **Two time steps:** both methods are tested with one location every 12 hours and every 24 hours.
 
 Two simple measures are a second check. They do not use move persistence.
 
@@ -15,20 +15,20 @@ Two simple measures are a second check. They do not use move persistence.
 
 ## The test
 
-We simulate 180 sets of 29 whales. The times, gaps, location classes and areas come from the 29 real whales with both areas. The movement is simulated, so we know the correct answer.
+The test uses 180 simulated sets of 29 whales. The times, gaps, location classes and areas come from the 29 real whales with both areas. The movement is simulated, so the correct answer is known.
 
 - 100 sets have no difference between the areas.
 - 40 sets have a small difference.
 - 40 sets have a medium difference.
 
-## The rule for our choice
+## The rule for the choice
 
-We wrote this rule before the test and before we compared the real whales.
+This rule was written before the test and before the real whales were compared.
 
 1. The method gives a result in at least 90% of the sets.
 2. With no difference, the method finds a false difference in at most 10% of the sets. The expected number is 5%.
-3. From these methods, we choose the one that finds the small and medium differences most often.
-4. If two methods are within 5 percentage points, we choose the one with the measured difference nearest to the correct difference.
+3. From these methods, the one is chosen that finds the small and medium differences most often.
+4. If two methods are within 5 percentage points, the one is chosen with the measured difference nearest to the correct difference.
 
 ## Results
 
@@ -43,16 +43,16 @@ We wrote this rule before the test and before we compared the real whales.
 
 "Found the true difference" is for the 80 sets with a small or medium difference. A set without a result counts as not found.
 
-## Our choice
+## The choice
 
-We use **two steps with 12 hours**.
+The chosen method is **two steps with 12 hours**.
 
 - The area model found a false difference too often. It expects that each value is independent of the value before it. But a whale continues the same movement for days, so the model is too certain.
 - The 24-hour step did not find more differences.
 
 ## Limits
 
-- The method finds a small difference (about 0.10) in 38% of the sets and a medium difference (about 0.22) in 92%. If we find no difference, a small difference can still exist.
+- The method finds a small difference (about 0.10) in 38% of the sets and a medium difference (about 0.22) in 92%. If no difference is found, a small difference can still exist.
 - The measured difference is about 45% of the true difference in the simulation.
 - The simulated whales are simpler than real whales.
 
