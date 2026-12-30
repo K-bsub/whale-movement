@@ -30,23 +30,23 @@ to_model_data <- function(locations) {
 
 # Fit one version to one track part. The result has the estimates and the checks.
 # If the first numerical method does not work, the function tries a second one.
-fit_part <- function(d, version, residuals = FALSE) {
-  result <- fit_once(d, version, residuals, "nlminb")
+fit_part <- function(d, version, residuals = FALSE, hours = time_step_hours) {
+  result <- fit_once(d, version, residuals, "nlminb", hours)
   if (!result$checks$usable) {
-    second_try <- fit_once(d, version, residuals, "optim")
+    second_try <- fit_once(d, version, residuals, "optim", hours)
     if (second_try$checks$usable) result <- second_try
   }
   result
 }
 
-fit_once <- function(d, version, residuals, method) {
+fit_once <- function(d, version, residuals, method, hours = time_step_hours) {
   failed <- list(estimates = NULL, checks = data.frame(
     id = d$id[1], version = version, locations = nrow(d), usable = FALSE, error = NA, aicc = NA,
     residual_x = NA, residual_y = NA, residual_limit = 2 / sqrt(nrow(d))))
   tryCatch(suppressWarnings(suppressMessages({
     first <- switch(version, "crw, two steps" = "crw", "rw, two steps" = "rw", "mp, one step" = "mp")
     # The speed filter of aniMotum is off because the data is already clean
-    fit <- fit_ssm(d, spdf = FALSE, model = first, time.step = time_step_hours,
+    fit <- fit_ssm(d, spdf = FALSE, model = first, time.step = hours,
                    control = ssm_control(optim = method, verbose = 0))
     if (!isTRUE(fit$converged) || !isTRUE(fit$pdHess)) return(failed)
     locations <- as.data.frame(grab(fit, "predicted"))
