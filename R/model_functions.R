@@ -16,13 +16,13 @@ time_step_hours <- 12  # Irvine et al. (2025) used the same step
 max_error <- 3         # on the logit scale. With a larger error, the value can be almost any number from 0 to 1.
 
 # Change the locations to the format of aniMotum.
-# Class G is for the tagging position, which is known. A location with no class gets class B.
+# Class G is for GPS locations and for the tagging position, which is known. A location with no class gets class B.
 to_model_data <- function(locations) {
   locations |>
     transmute(
       id = paste(whale_id, part, sep = "_part"),
       date = time,
-      lc = case_when(source == "tagging position" ~ "G", is.na(argos_class) ~ "B", TRUE ~ argos_class),
+      lc = case_when(source %in% c("tagging position", "gps") ~ "G", is.na(argos_class) ~ "B", TRUE ~ argos_class),
       lon, lat
     ) |>
     as.data.frame()

@@ -8,7 +8,9 @@
 source("R/clean_functions.R")
 source("R/area_functions.R")
 
-max_speed_kmh <- 15  # Irvine et al. (2025) used this limit for blue and fin whales
+# Speed limits. Each species has its own limit (docs/fin_and_blue_whales.md).
+max_speed_blue <- 15  # Irvine et al. (2025)
+max_speed_fin <- 25   # the highest measured speed is 23 km/h (Clark et al. 2019)
 
 raw <- bind_rows(
   read_dataset("fin_gulf_california", "Gulf of California", "argos"),
@@ -29,19 +31,28 @@ tagging <- bind_rows(
   read_tagging("blue_antarctic", "Antarctic")
 )
 
-limits <- c(10, 15, 20, 25)
-results <- lapply(limits, function(limit) clean_tracks(raw, tagging, limit))
-cat("Locations left for each speed limit (km/h):\n")
-print(cbind(limit = limits, t(sapply(results, function(r) r$steps[nrow(r$steps), ]))))
-
-result <- results[[which(limits == max_speed_kmh)]]
-print(result$steps)
-write_csv(result$data, "data/processed/fin_and_blue_whales.csv")
-summarise_tracks(result$data)
+# Clean one species with several speed limits, and return the data of the chosen limit
+clean_species <- function(name, max_speed_kmh, limits = c(10, 15, 20, 25, 28)) {
+  results <- lapply(limits, function(limit) {
+    clean_tracks(filter(raw, species == name), filter(tagging, species == name), limit)
+  })
+  cat("\n", name, "- locations left for each speed limit (km/h):\n")
+  last_step <- lapply(results, function(r) r$steps[nrow(r$steps), , drop = FALSE])
+  print(cbind(limit = limits, do.call(rbind, last_step)), row.names = FALSE)
+  result <- results[[which(limits == max_speed_kmh)]]
+  print(result$steps)
+  result$data
+}
+clean <- bind_rows(
+  clean_species("Balaenoptera physalus", max_speed_fin),
+  clean_species("Balaenoptera musculus", max_speed_blue)
+)
+write_csv(clean, "data/processed/fin_and_blue_whales.csv")
+summarise_tracks(clean)
 
 # The area rule is the same as for the other blue whales (docs/area_rule.md)
 cat("\nDays in each area, California blue whales 2014-2015\n")
-result$data |>
+clean |>
   filter(region == "California", species == "Balaenoptera musculus") |>
   mutate(month = as.integer(format(time, "%m"))) |>
   add_area(rule) |>

@@ -65,7 +65,7 @@ These whales are pygmy blue whales, a different subspecies near Australia. None 
 
 ## New data
 
-Blue whales that were tagged off California in 2014 and 2015 cannot repeat the comparison. Their tracks end in August, before the migration months ([details](fin_and_blue_whales.md)).
+Blue whales that were tagged off California in 2014 and 2015 cannot repeat the comparison. Their tracks end in August, before the migration months. In the feeding area, no clear difference from the older whales was found ([details](fin_and_blue_whales.md)).
 
 ## Sources
 

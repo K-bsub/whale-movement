@@ -80,8 +80,10 @@ filter_path_all <- function(locations, max_speed_kmh, tolerance_km = 5) {
 # ---- Datasets with GPS or Argos locations from other studies ----
 
 # Read the locations of one dataset. "region" is the name of the place.
+# Some files also have locations that the authors estimated with a model. They are not used.
 read_dataset <- function(folder, region, source) {
   read_csv(file.path("data/raw", folder, "locations.csv"), show_col_types = FALSE, guess_max = 1e5) |>
+    filter(if ("modelled" %in% names(pick(everything()))) is.na(modelled) else TRUE) |>
     transmute(
       region = region, species = `individual-taxon-canonical-name`,
       whale_id = as.character(`individual-local-identifier`),
@@ -113,7 +115,8 @@ clean_tracks <- function(raw, tagging, max_speed_kmh, argos_gap_hours = 3) {
 
   # At the same time, GPS comes before Argos, and a better Argos class comes first.
   # A whale without locations gets no tagging position.
-  d <- bind_rows(filter(tagging, whale_id %in% raw$whale_id), d) |>
+  if (!is.null(tagging)) tagging <- filter(tagging, whale_id %in% raw$whale_id)
+  d <- bind_rows(tagging, d) |>
     arrange(whale_id, time, match(source, c("tagging position", "gps", "argos")),
             match(argos_class, c("3", "2", "1", "0", "A", "B"))) |>
     distinct(whale_id, time, .keep_all = TRUE)
@@ -151,4 +154,15 @@ summarise_tracks <- function(d) {
               longest_days = round(max(days), 1), over_6_days = sum(days > 6), .groups = "drop") |>
     as.data.frame() |>
     print()
+}
+
+# Split each track where a gap is longer than max_gap_days, and keep the parts that are long enough for the model
+suitable_parts <- function(d, max_gap_days = 3, min_part_days = 6, min_locations = 20) {
+  d |>
+    arrange(whale_id, time) |>
+    group_by(whale_id) |>
+    mutate(part = cumsum(coalesce(as.numeric(difftime(time, lag(time), units = "days")) > max_gap_days, FALSE)) + 1) |>
+    group_by(whale_id, part) |>
+    filter(n() >= min_locations, as.numeric(difftime(max(time), min(time), units = "days")) > min_part_days) |>
+    ungroup()
 }

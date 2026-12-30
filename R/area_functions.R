@@ -32,3 +32,20 @@ add_area <- function(d, rule, move_lat = 0, move_month = 0) {
     d$month %in% move_months(rule$mig_months, move_month)
   mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
 }
+
+# ---- Humpback whales of east Australia (docs/humpback_area_rule.md) ----
+
+# Latitudes are in degrees south. Do not change this rule after the model runs.
+humpback_rule <- list(
+  feed_north = 60, feed_months = c(11:12, 1:5),
+  mig_north = 45, mig_south = 60, mig_months = 10:12
+)
+
+# "move_south" moves all limits to the south by this number of degrees
+add_humpback_area <- function(d, rule = humpback_rule, move_south = 0, move_month = 0) {
+  south <- -d$lat
+  feeding <- south >= rule$feed_north + move_south & d$month %in% move_months(rule$feed_months, move_month)
+  migration <- south >= rule$mig_north + move_south & south < rule$mig_south + move_south &
+    d$month %in% move_months(rule$mig_months, move_month)
+  mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
+}
