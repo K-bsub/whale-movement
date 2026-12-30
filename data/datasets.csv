@@ -2,3 +2,12 @@ dataset,file,uuid,md5
 blue_ne_pacific,locations.csv,bab61b80-771a-4568-bfb4-41ff356ee8c6,f8a5c8dce82f98ef3aaa13e525de594e
 blue_ne_pacific,reference.csv,c4ddbb3c-b643-4cd3-b424-9c3da17a5c8b,c878fe7623a866258e0930710f928a9f
 blue_ne_pacific,README.txt,ed3d2f36-d101-41db-88db-a638926e566b,f311cd62b73b683aa723ac369f3f5e4b
+sperm_gulf_california,locations.csv,c4d5b47d-1df6-4ffb-a86c-863a09ed1e61,5e13f0307daeb4b5b34e71080a865487
+sperm_gulf_california,reference.csv,c1081457-feb3-4caf-8c21-6ca0d9efd8bd,e16b1f0dfedb9ce57c722bb0bce2eb82
+sperm_gulf_california,README.txt,d9aab70e-a3cf-4c9a-9ce4-71dc148ce94a,224ca728348e1a95bc1ae09afe050a99
+sperm_gulf_mexico_gps,locations.csv,ff4e0556-ddd6-49c7-8bb1-d5af9107984a,56b58e12f0a89c04173c15ad84390cd0
+sperm_gulf_mexico_gps,reference.csv,560d971d-1471-4791-988f-c4b05b6adeaf,aa20e985e2a19f8a59699b10c8fa167d
+sperm_gulf_mexico_gps,README.txt,bfa2d065-6562-4438-8a93-b0116067e396,39ece2411302faeaa08cd38793e68b0e
+sperm_gulf_mexico_argos,locations.csv,1702a0d4-382d-4207-86f3-5c4af64ba248,0151de3e6991655673fd1295d5bac2ce
+sperm_gulf_mexico_argos,reference.csv,fa5e1b3f-78ee-4a7e-995e-ce5fd4a3c4e0,f4431864e4a920a1c6f9ca9b256c3b02
+sperm_gulf_mexico_argos,README.txt,682ffa35-8490-4980-8423-a80456f422cc,1f8318e7bc5d70280c04d7e2d0769ff6

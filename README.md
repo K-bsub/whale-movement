@@ -20,6 +20,9 @@ You need R 4.5 or later.
 install.packages(c("dplyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnaturalearthdata",
                    "systemfonts", "ragg", "patchwork"))
 
+# Detailed land for the sperm whale map
+install.packages("rnaturalearthhires", repos = "https://ropensci.r-universe.dev")
+
 # The movement model packages
 install.packages(c("aniMotum", "mpmm"), repos = c("https://ianjonsen.r-universe.dev", "https://cloud.r-project.org"))
 
@@ -36,6 +39,8 @@ source("R/08_test_methods.R")       # test how to measure a difference (about 45
 source("R/09_compare_areas.R")      # compare the feeding and migration areas
 source("R/10_compare_studies.R")    # calculate numbers to compare with published studies
 source("R/11_story_figures.R")      # draw the maps and charts of the blue whale story
+source("R/12_clean_sperm.R")          # clean the sperm whale tracks
+source("R/13_map_sperm.R")            # draw the sperm whale map
 ```
 
 The scripts save the data in `data/` and the maps in `figures/`. The maps of the story page are in `website/story/`.
@@ -45,6 +50,10 @@ The [cleaning rules](docs/cleaning_rules.md) explain which locations are removed
 ## First result
 
 Blue whales swim straighter and farther each day in the migration area. Read the [blue whale story](https://k-bsub.github.io/whale-movement/blue-whales.html), the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
+
+## Other species
+
+- **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale data](docs/sperm_whales.md).
 
 ## Build the website
 
@@ -66,6 +75,8 @@ The first command shows the website on your computer. The second command puts it
 ## Data source
 
 Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2 (CC0 1.0)
+
+The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale datasets (CC0 1.0).
 
 ## Reference
 
