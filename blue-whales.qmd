@@ -1,7 +1,7 @@
 ---
 title: "How blue whales change their movement when they migrate"
 pagetitle: "Blue whale story"
-description-meta: "A story with maps about 28 blue whales that were tracked with satellite tags."
+description-meta: "A story with maps about 25 blue whales that were tracked with satellite tags."
 format:
   closeread-html:
     theme: [cosmo, website/style.scss, website/story.scss]
@@ -16,7 +16,7 @@ format:
 ---
 
 ::: {.lead}
-Blue whales swim straighter and farther each day when they migrate south from California. The movement of 28 whales was compared between their feeding area and their migration area.
+Blue whales swim straighter and farther each day when they migrate south from California. The movement of 25 whales was compared between their feeding area and their migration area.
 :::
 
 Scroll down to follow the whales.
@@ -35,13 +35,13 @@ The two areas were set by place and month before the whales were compared. The w
 
 The color shows **move persistence**, a number from 0 to 1. A low number (dark) means that the whale turns often and usually moves slowly. A high number (light) means that it swims straight. @cr-whale1
 
-Low move persistence can mean that a whale is searching for food. It can also mean rest. In the feeding area, the mean for this whale was 0.47. In the migration area, it was 0.80. @cr-whale1
+Low move persistence can mean that a whale is searching for food. It can also mean rest. In the feeding area, the mean for this whale was 0.46. In the migration area, it was 0.79. @cr-whale1
 
 **Whales are different.** This whale did the opposite in the fall of 1998. It swam quite straight along northern California. Then it moved slowly off Baja California, where it possibly stopped to feed or rest. @cr-whale2
 
-**All 28 whales.** Each thin line is one whale. The thick line is the mean. Move persistence increased from 0.47 to 0.61. It was higher in the migration area for 22 of the 28 whales. @cr-persistence
+**All 25 whales.** Each thin line is one whale. The thick line is the mean. Move persistence increased from 0.43 to 0.58. It was higher in the migration area for 18 of the 25 whales. @cr-persistence
 
-**Distance.** The whales swam a mean of 44 km each day in the feeding area and 67 km each day in the migration area. The distance increased for 20 of the 28 whales. @cr-distance
+**Distance.** The whales swam a mean of 49 km each day in the feeding area and 68 km each day in the migration area. The distance increased for 17 of the 25 whales. @cr-distance
 
 ::: {#cr-all}
 ![](website/story/map_all.png){fig-alt="Map of the west coast of North America. The paths of 143 blue whales are close together along California and Baja California. Some paths continue south past Mexico."}
@@ -64,18 +64,18 @@ Low move persistence can mean that a whale is searching for food. It can also me
 :::
 
 ::: {#cr-persistence}
-![](website/story/chart_persistence.png){fig-alt="Chart of move persistence for 28 whales. The mean increases from 0.47 in the feeding area to 0.61 in the migration area."}
+![](website/story/chart_persistence.png){fig-alt="Chart of move persistence for 25 whales. The mean increases from 0.43 in the feeding area to 0.58 in the migration area."}
 :::
 
 ::: {#cr-distance}
-![](website/story/chart_distance.png){fig-alt="Chart of the distance for each day for 28 whales. The mean increases from 44 km in the feeding area to 67 km in the migration area."}
+![](website/story/chart_distance.png){fig-alt="Chart of the distance for each day for 25 whales. The mean increases from 49 km in the feeding area to 68 km in the migration area."}
 :::
 
 ::::::
 
 ## Is the result reliable?
 
-- **The analysis was repeated in eight ways.** The direction was the same each time. In one test, the difference was too uncertain to be clear. That test had only 13 whales.
+- **The analysis was repeated in eight ways.** The direction was the same each time. In two tests, the difference was too uncertain to be clear. These tests had only 12 and 16 whales.
 - **The true difference is probably larger.** In a test with simulated whales, the method measured about half of the true difference or less.
 - **It agrees with five published studies.** Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the [comparison](https://github.com/K-bsub/whale-movement/blob/main/docs/published_studies.md).
 

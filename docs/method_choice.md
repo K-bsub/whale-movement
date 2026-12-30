@@ -1,6 +1,6 @@
 # How is the difference between feeding and migration measured?
 
-The movement model makes differences smaller. In a simulation, the correct values of move persistence were 0.9 and 0.3, but the model gave 0.78 and 0.67. So a test shows which method measures a difference best.
+The movement model makes differences smaller. In a simulation, the correct values of move persistence were 0.9 and 0.3, but the model gave 0.80 and 0.67. So a test shows which method measures a difference best.
 
 ## The methods
 
@@ -15,7 +15,7 @@ Two simple measures are a second check. They do not use move persistence.
 
 ## The test
 
-The test uses 180 simulated sets of 29 whales. The times, gaps, location classes and areas come from the 29 real whales with both areas. The movement is simulated, so the correct answer is known.
+The test uses 180 simulated sets of 27 whales. The times, gaps, location classes and areas come from the 27 real whales with both areas. The movement is simulated, so the correct answer is known.
 
 - 100 sets have no difference between the areas.
 - 40 sets have a small difference.
@@ -34,12 +34,12 @@ This rule was written before the test and before the real whales were compared.
 
 | Method | Time step | Gave a result | Found a false difference | Found the true difference |
 |---|---|---|---|---|
-| **Two steps** | **12 hours** | **100%** | **4%** | **65%** |
-| Two steps | 24 hours | 100% | 6% | 59% |
-| Area in the model | 12 hours | 78% | 28% | 48% |
-| Area in the model | 24 hours | 99% | 22% | 44% |
-| Straightness (check) | 12 hours | 100% | 4% | 68% |
-| Distance for each day (check) | 12 hours | 100% | 3% | 65% |
+| **Two steps** | **12 hours** | **100%** | **3%** | **64%** |
+| Two steps | 24 hours | 100% | 2% | 55% |
+| Area in the model | 12 hours | 77% | 18% | 49% |
+| Area in the model | 24 hours | 99% | 12% | 39% |
+| Straightness (check) | 12 hours | 100% | 4% | 61% |
+| Distance for each day (check) | 12 hours | 100% | 5% | 57% |
 
 "Found the true difference" is for the 80 sets with a small or medium difference. A set without a result counts as not found.
 
@@ -50,9 +50,13 @@ The chosen method is **two steps with 12 hours**.
 - The area model found a false difference too often. It expects that each value is independent of the value before it. But a whale continues the same movement for days, so the model is too certain.
 - The 24-hour step did not find more differences.
 
+## Correction
+
+The test was repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The choice is the same.
+
 ## Limits
 
-- The method finds a small difference (about 0.10) in 38% of the sets and a medium difference (about 0.22) in 92%. If no difference is found, a small difference can still exist.
+- The method finds a small difference (about 0.09) in 38% of the sets and a medium difference (about 0.21) in 90%. If no difference is found, a small difference can still exist.
 - The measured difference is about 45% of the true difference in the simulation.
 - The simulated whales are simpler than real whales.
 

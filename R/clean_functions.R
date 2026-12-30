@@ -38,40 +38,7 @@ read_blue <- function(path = "data/raw/blue_ne_pacific/locations.csv") {
   locations
 }
 
-# Speed between each pair of locations that follow each other
-speed_kmh <- function(d) {
-  p <- st_as_sf(d, coords = c("lon", "lat"), crs = 4326)
-  n <- nrow(d)
-  km <- as.numeric(st_distance(p[-n, ], p[-1, ], by_element = TRUE)) / 1000
-  km / as.numeric(difftime(d$time[-1], d$time[-n], units = "hours"))
-}
-
-# Speed filter for one whale: remove the worst location, calculate again, repeat.
-# A location is bad if the speed to it AND from it are both too high.
-# The first and last locations have only one speed, so that one decides.
-# The tagging position is known, so it is never removed.
-filter_speed <- function(d, max_speed_kmh) {
-  while (nrow(d) > 2) {
-    v <- speed_kmh(d)
-    lowest <- pmin(c(Inf, v), c(v, Inf))
-    lowest[d$source == "tagging position"] <- 0
-    worst <- which.max(lowest)
-    if (lowest[worst] <= max_speed_kmh) break
-    d <- d[-worst, ]
-  }
-  d
-}
-
-# Speed filter for all whales
-filter_speed_all <- function(locations, max_speed_kmh) {
-  locations |>
-    group_split(whale_id) |>
-    lapply(filter_speed, max_speed_kmh = max_speed_kmh) |>
-    bind_rows()
-}
-
-# A stricter speed filter for one whale. Two wrong locations next to each other can pass filter_speed(),
-# because the speed between them is low. This function keeps the largest set of locations
+# Speed filter for one whale. It keeps the largest set of locations
 # in which no step is faster than the limit.
 # Steps shorter than "tolerance_km" are always possible, because locations have errors of this size.
 # Better locations have a higher weight, so the function keeps them if there is a choice.
@@ -101,6 +68,7 @@ filter_path <- function(d, max_speed_kmh, tolerance_km = 5) {
   d[keep, ]
 }
 
+# Speed filter for all whales
 filter_path_all <- function(locations, max_speed_kmh, tolerance_km = 5) {
   locations |>
     arrange(whale_id, time) |>

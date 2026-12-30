@@ -18,7 +18,7 @@ locations <- read_blue() |>
   ungroup()
 
 results <- lapply(limits, function(limit) {
-  kept <- filter_speed_all(locations, limit)
+  kept <- filter_path_all(locations, limit)
   mutate(locations, limit = limit, removed = !(row %in% kept$row))
 }) |>
   bind_rows()
@@ -78,7 +78,7 @@ box <- st_bbox(points)
 p <- ggplot() +
   geom_sf(data = land, fill = "#e4e3df", colour = "#c9c8c2", linewidth = 0.2) +
   geom_sf(data = filter(points, !removed), colour = "#a9a8a2", size = 0.15) +
-  geom_sf(data = filter(points, removed), colour = "#c2410c", size = 0.7) +
+  geom_sf(data = filter(points, removed), colour = "#c2410c", size = 0.25) +
   facet_wrap(~panel, ncol = 2) +
   coord_sf(xlim = box[c("xmin", "xmax")], ylim = box[c("ymin", "ymax")]) +
   labs(

@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-The first dataset is downloaded, cleaned and mapped, and the first page of the website is online. The dataset has 143 blue whales from the northeast Pacific, 1993-2008. The next step is a model of their behavior.
+The first dataset is downloaded, cleaned and mapped, and the first page of the website is online. The dataset has 143 blue whales from the northeast Pacific, 1993-2008. The next step is to add more species.
 
 ## Run the code
 

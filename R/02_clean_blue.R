@@ -10,7 +10,7 @@ max_speed_kmh <- 15  # a location is removed if it needs a higher speed than thi
 locations <- read_blue()
 steps <- attr(locations, "steps")
 
-clean <- filter_speed_all(locations, max_speed_kmh)
+clean <- filter_path_all(locations, max_speed_kmh)
 steps["Speed filter"] <- nrow(clean)
 
 dir.create("data/processed", recursive = TRUE, showWarnings = FALSE)
