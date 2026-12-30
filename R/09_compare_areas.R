@@ -10,6 +10,7 @@ library(dplyr)
 library(readr)
 library(sf)
 library(ggplot2)
+library(patchwork)
 source("R/font.R")
 source("R/area_functions.R")
 source("R/comparison_functions.R")
@@ -85,3 +86,56 @@ wide <- by_whale |>
   group_by(whale_id) |>
   summarise(change = g[area == "Migration"] - g[area == "Feeding"])
 cat("\nWhales with a higher move persistence in the migration area:", sum(wide$change > 0), "of", nrow(wide), "\n")
+
+# ---- Figure ----
+
+ink <- "#0b0b0b"
+grey <- "#898781"
+blue <- "#1c5cab"
+base <- theme_minimal(base_family = "Lexend Deca Light", base_size = 12) +
+  theme(
+    plot.title = element_text(family = "Lexend Deca Medium", size = 13, colour = ink),
+    plot.title.position = "plot",
+    panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
+    panel.grid.major.y = element_line(colour = "#e1e0d9", linewidth = 0.3),
+    axis.text = element_text(colour = "#52514e"), axis.title = element_text(colour = "#52514e")
+  )
+
+means <- summarise(group_by(by_whale, area), g = mean(g))
+left <- ggplot(by_whale, aes(area, g)) +
+  geom_line(aes(group = whale_id), colour = "#9ec5f4", linewidth = 0.5) +
+  geom_point(colour = "#9ec5f4", size = 1.6) +
+  geom_line(data = means, aes(group = 1), colour = blue, linewidth = 1.3) +
+  geom_point(data = means, colour = blue, size = 4) +
+  geom_text(data = means, aes(label = sprintf("%.2f", g), hjust = ifelse(area == "Feeding", 1.6, -0.6)),
+            family = "Lexend Deca Medium", size = 4, colour = ink) +
+  scale_y_continuous(limits = c(0, 1), breaks = seq(0, 1, 0.25)) +
+  scale_x_discrete(labels = c("Feeding area", "Migration area")) +
+  labs(title = "Each light line is one whale", x = NULL, y = "Move persistence") +
+  base
+
+repeats <- comparison |>
+  filter(measure == "move persistence") |>
+  mutate(label = factor(paste0(test, " (", whales, ")"), rev(paste0(test, " (", whales, ")"))),
+         main = test == "Main result")
+right <- ggplot(repeats, aes(-difference, label, colour = main)) +
+  geom_vline(xintercept = 0, colour = grey, linewidth = 0.4) +
+  geom_segment(aes(x = -high, xend = -low, yend = label), linewidth = 0.8) +
+  geom_point(size = 3) +
+  scale_colour_manual(values = c("TRUE" = blue, "FALSE" = grey), guide = "none") +
+  labs(title = "The main result and eight repeated analyses", x = "Migration minus feeding, with 95% interval", y = NULL) +
+  base
+
+figure <- left + right + plot_layout(widths = c(1, 1.1)) +
+  plot_annotation(
+    title = "Blue whales swim straighter in the migration area",
+    subtitle = "A higher move persistence means a straighter path. The number of whales is in brackets.",
+    caption = "Data: Mate et al. (2019), doi:10.5441/001/1.5ph88fk2 (CC0).",
+    theme = theme(
+      text = element_text(family = "Lexend Deca Light"),
+      plot.title = element_text(family = "Lexend Deca Medium", size = 17, colour = ink),
+      plot.subtitle = element_text(size = 12, colour = "#52514e"),
+      plot.caption = element_text(size = 9, colour = "#52514e", hjust = 0)
+    )
+  ) & theme(plot.background = element_rect(fill = "#fcfcfb", colour = NA))
+ggsave("figures/blue_comparison.png", figure, width = 11, height = 5.6, dpi = 200, device = ragg::agg_png)

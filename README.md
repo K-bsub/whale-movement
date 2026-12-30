@@ -18,10 +18,10 @@ You need R 4.5 or later.
 
 ```r
 install.packages(c("dplyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnaturalearthdata",
-                   "systemfonts", "ragg"))
+                   "systemfonts", "ragg", "patchwork"))
 
-# The movement model package
-install.packages("aniMotum", repos = c("https://ianjonsen.r-universe.dev", "https://cloud.r-project.org"))
+# The movement model packages
+install.packages(c("aniMotum", "mpmm"), repos = c("https://ianjonsen.r-universe.dev", "https://cloud.r-project.org"))
 
 source("R/01_download.R")    # download the data and check the files
 source("R/02_clean_blue.R")  # remove bad locations
@@ -32,11 +32,17 @@ source("R/06_compare_models.R")     # compare three versions of the model (about
 source("R/06b_simulate_tracks.R")   # test the versions on simulated tracks
 source("R/06c_check_residuals.R")   # check the residuals
 source("R/07_final_estimates.R")    # save the estimates of the chosen version
+source("R/08_test_methods.R")       # test how to measure a difference (about 45 minutes, optional)
+source("R/09_compare_areas.R")      # compare the feeding and migration areas
 ```
 
 The scripts save the data in `data/` and the maps in `figures/`.
 
-The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model.
+The [cleaning rules](docs/cleaning_rules.md) explain which locations we remove and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how we measure a difference.
+
+## First result
+
+Blue whales swim straighter and farther each day in the migration area. See the [blue whale result](docs/blue_result.md).
 
 ## Build the website
 
