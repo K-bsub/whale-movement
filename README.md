@@ -1,6 +1,6 @@
 # Whale Movement
 
-This project uses open satellite tracking data to compare how whale species move. The goal is a public story-map website, made in R.
+This project uses open satellite tracking data to compare how whale species move. The result is a public story-map website, made in R.
 
 **Website:** https://k-bsub.github.io/whale-movement/
 
@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for blue whales and short pages for the other species. The next step is version 1.0.
+**Version 1.0, December 31, 2026.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for blue whales and short pages for the other species. The possible next step is to add data from other research groups.
 
 ## Run the Code
 
