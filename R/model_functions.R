@@ -28,6 +28,18 @@ to_model_data <- function(locations) {
     as.data.frame()
 }
 
+# Keep one location in each period. The location with the best class is kept.
+thin <- function(d, hours) {
+  d |>
+    mutate(quality = match(argos_class, c("3", "2", "1", "0", "A", "B")),
+           period = floor(as.numeric(time) / (hours * 3600))) |>
+    group_by(whale_id, part, period) |>
+    slice_min(quality, n = 1, with_ties = FALSE) |>
+    ungroup() |>
+    arrange(whale_id, part, time) |>
+    select(-quality, -period)
+}
+
 # Fit one version to one track part. The result has the estimates and the checks.
 # If the first numerical method does not work, the function tries a second one.
 fit_part <- function(d, version, residuals = FALSE, hours = time_step_hours) {

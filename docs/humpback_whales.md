@@ -2,7 +2,7 @@
 
 The clean data has **50 humpback whales** and 15,375 locations from October 2008 to July 2011. **11 whales have 5 or more days in both areas**, so they can answer the main question.
 
-**Status:** the area rule was fixed on December 30, 2026, before the model ran.
+**Status:** the area rule was fixed on December 30, 2026, before the model ran. See the [result](humpback_result.md).
 
 ## Feeding and migration areas
 

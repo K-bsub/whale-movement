@@ -46,6 +46,9 @@ source("R/15_map_fin_and_blue.R")      # draw the map of these whales
 source("R/16_test_new_whales.R")       # run the model on these whales (about 2 minutes)
 source("R/17_clean_humpback.R")        # clean the humpback whale tracks
 source("R/18_humpback_areas.R")        # set the areas of the humpback whales and draw the map
+source("R/19_model_humpback.R")        # run the model on the humpback whales (about 1 minute)
+source("R/19b_check_humpback_residuals.R")  # check the residuals (about 10 minutes)
+source("R/20_compare_humpback_areas.R")     # compare the areas of the humpback whales
 ```
 
 The scripts save the data in `data/` and the maps in `figures/`. The maps of the story page are in `website/story/`.
@@ -60,7 +63,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 
 - **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale data](docs/sperm_whales.md).
 - **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md).
-- **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md).
+- **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md) and the [first humpback whale result](docs/humpback_result.md), which is not final.
 
 ## Build the website
 
