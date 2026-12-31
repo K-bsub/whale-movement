@@ -5,7 +5,7 @@ The clean data has **24 pygmy blue whales** and **6 southern right whales** from
 - **Pygmy blue whales:** an area rule is possible, but only 5 whales have 5 or more days in both areas.
 - **Southern right whales:** an area rule is not possible with this data.
 
-**Status:** the area rule was fixed on December 30, 2026, before the model ran.
+**Status:** the area rule was fixed on December 30, 2026, before the model ran. See the [result](pygmy_result.md).
 
 ![Tracks of pygmy blue whales and southern right whales](../figures/pygmy_and_right_tracks.png)
 
