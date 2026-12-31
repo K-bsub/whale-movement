@@ -85,9 +85,9 @@ Low move persistence can mean that a whale is searching for food. It can also me
 - Only parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared. These limits were chosen for this project.
 - Most of the whales were tagged off California, so the result can be different for other blue whales.
 
-## What is next
+## Humpback whales
 
-The same comparison will be done with humpback whales.
+The same comparison was done with 11 humpback whales. They also swim straighter and farther each day when they migrate. See the [comparison of the species](species.qmd).
 
 ## Data and methods
 

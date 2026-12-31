@@ -22,7 +22,9 @@ Satellite tags on 143 blue whales show their paths along the west coast of North
 
 **How much do blue and humpback whales change their movement between migration and feeding areas?**
 
-The [blue whale story](blue-whales.qmd) gives the first answer. The [sperm whale page](sperm-whales.qmd) describes how sperm whales move. Humpback whales and other species will be added during 2027.
+Both species swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales. The [comparison page](species.qmd) shows the result and a map of 289 whales of all species.
+
+The [blue whale story](blue-whales.qmd) follows the blue whales. The [sperm whale page](sperm-whales.qmd) describes how sperm whales move. Short pages for the other species will be added.
 
 ## Limits
 

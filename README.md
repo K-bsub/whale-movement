@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-The website has a map of 143 blue whales, a blue whale story and a sperm whale page. The data of fin, humpback, pygmy blue and southern right whales is also cleaned. Pages for these species will be added.
+All 12 open datasets are cleaned, and the main comparison is done. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and a sperm whale page. Short pages for the other species will be added.
 
 ## Run the code
 
@@ -56,6 +56,7 @@ source("R/23_sperm_measures.R")            # calculate the distance for each day
 source("R/24_model_pygmy.R")               # run the model on the pygmy blue whales and show 5 whales
 source("R/25_compare_fin_study.R")          # compare the fin whales with a published study
 source("R/26_model_sperm.R")               # run the model on the sperm whales
+source("R/27_compare_species.R")            # compare the species and draw the map of all datasets
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.

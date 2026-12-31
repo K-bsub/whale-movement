@@ -5,6 +5,7 @@ project:
     - index.qmd
     - blue-whales.qmd
     - sperm-whales.qmd
+    - species.qmd
 
 website:
   title: "Whale movement"
@@ -19,6 +20,8 @@ website:
         href: blue-whales.qmd
       - text: "Sperm whales"
         href: sperm-whales.qmd
+      - text: "Compare species"
+        href: species.qmd
       - text: "Code"
         href: https://github.com/K-bsub/whale-movement
   page-footer:

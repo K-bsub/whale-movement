@@ -33,3 +33,12 @@ figcaption {
   color: #52514e;
   font-size: 0.85rem;
 }
+
+// On a phone, the tables use smaller text so that all columns are visible
+@media (max-width: 575.98px) {
+  table { font-size: 0.78rem; }
+  .table > :not(caption) > * > * { padding: 0.4rem 0.3rem; }
+}
+
+// Long web addresses continue on the next line
+a { overflow-wrap: anywhere; }

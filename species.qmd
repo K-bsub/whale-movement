@@ -1,0 +1,82 @@
+---
+title: "How do the species compare?"
+pagetitle: "Compare species"
+description-meta: "A map of 289 tracked whales and a comparison of blue whales and humpback whales."
+---
+
+::: {.lead}
+Blue whales and humpback whales both swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales.
+:::
+
+## Where were the whales tracked?
+
+The map shows 289 whales from 12 open datasets. The tags sent these locations between 1993 and 2016.
+
+![Locations of 289 whales, with one location for each day. The numbers of whales are in brackets. The small map shows California and the Gulf of California. Select the map to make it larger.](figures/all_datasets.png){fig-alt="Map of the Pacific Ocean. Blue whales are along the west coast of North America and off Central America. Fin whales and sperm whales are in the Gulf of California, with more fin whales off California and more sperm whales in the Gulf of Mexico. Pygmy blue whales go from south Australia to Indonesia. Humpback whales go from east Australia to the Antarctic. Southern right whales are south of Australia and New Zealand."}
+
+| Whales | Number | Place | Use |
+|---|---:|---|---|
+| Blue | 143 | West coast of North America | Comparison |
+| Humpback | 50 | East Australia to the Antarctic | Comparison |
+| Pygmy blue | 24 | Australia to Indonesia | Small check |
+| Fin | 13 | California and the Gulf of California | Small check |
+| Blue, other tracks | 10 | California and the Antarctic | Small check |
+| Sperm | 43 | Gulf of California and Gulf of Mexico | [Description](sperm-whales.qmd) |
+| Southern right | 6 | South of Australia and New Zealand | Map |
+
+## How much does the movement change?
+
+Each whale was compared with itself: the value in the migration area minus the value in the feeding area. Only whales with at least 5 days in both areas were used. These are 24 blue whales and 11 humpback whales.
+
+![Change from the feeding area to the migration area. Each colored dot is one whale. The black dot is the mean, and the black line shows where the true mean probably is. A value above 0 means an increase during migration.](figures/species_comparison.png){fig-alt="Three charts. Distance for each day increases by 17 km for blue whales and by 44 km for humpback whales. Move persistence increases by 0.07 and 0.14. Straightness increases by 0.10 and 0.16. For both species, some whales have a decrease."}
+
+| Mean change | Blue whales | Humpback whales | Clear difference? |
+|---|---:|---:|---|
+| Distance each day | +17 km | +44 km | **Yes** |
+| Move persistence | +0.07 | +0.14 | No |
+| Straightness | +0.10 | +0.16 | No |
+
+- **Move persistence** is a number from 0 to 1. A high number means that the whale swims straight. A low number means that it turns often and usually moves slowly.
+- **Straightness** compares the direct distance over 3 days with the length of the path.
+
+## Is the species the reason?
+
+**This is not known.** The two species were tracked in different oceans, so the reason can be the place.
+
+- The humpback whales cross the open Southern Ocean between Australia and the Antarctic.
+- The blue whales stay near the coast of North America, where they can also feed during migration.
+- The years and the types of tags were also different.
+
+Tracks of both species in the same ocean are necessary to answer this question.
+
+## What do the other whales show?
+
+These checks are weak, because they have few whales. They do not change the main result.
+
+- **Pygmy blue whales:** 5 whales had enough days in both areas. All 5 swam straighter in the migration area, and 4 swam farther each day. Move persistence was higher in only 2 of them.
+- **Fin whales:** 4 whales were compared with a [published study](https://doi.org/10.1186/s40462-025-00542-9). The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. The study probably used the same 4 whales.
+
+## Limits
+
+- 24 and 11 whales are small numbers.
+- The tags give locations only. They do not measure feeding.
+- The size of the change in move persistence depends on the version of the model.
+- A place without dots can still have whales.
+
+## Data and methods
+
+- **Results:** [blue whales](https://github.com/K-bsub/whale-movement/blob/main/docs/blue_result.md), [humpback whales](https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_result.md), [pygmy blue whales](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_result.md) and [fin whales](https://github.com/K-bsub/whale-movement/blob/main/docs/fin_study.md)
+- **Method:** [choice of the model](https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md)
+
+The data is free to use. The Movebank datasets have a CC0 license, and the Australian Antarctic Data Centre datasets have a CC BY 4.0 license. The tracks were cleaned before use.
+
+- **Blue, west coast of North America:** Mate et al. (2019), Movebank Data Repository. <https://doi.org/10.5441/001/1.5ph88fk2>
+- **Blue and fin, California:** Irvine et al. (2019, 2020), Movebank Data Repository. <https://doi.org/10.5441/001/1.47h576f2> and <https://doi.org/10.5441/001/1.98f5r6d0>
+- **Fin, Gulf of California:** Mate et al. (2019), Movebank Data Repository. <https://doi.org/10.5441/001/1.65h5s5p2>
+- **Blue, Antarctic:** Andrews-Goff et al. (2022), Movebank Data Repository. <https://doi.org/10.5441/001/1.vr276ns3>
+- **Humpback, east Australia:** Andrews-Goff et al. (2023), Movebank Data Repository. <https://doi.org/10.5441/001/1.294>
+- **Pygmy blue:** Andrews-Goff et al. (2018, 2020), Australian Antarctic Data Centre. <https://doi.org/10.4225/15/5af3cbf350bf0> and <https://doi.org/10.26179/5e671120e52b4>
+- **Southern right:** Andrews-Goff et al. (2019), Australian Antarctic Data Centre. <https://doi.org/10.26179/5d37c13fe2ff4>
+- **Sperm, Gulf of California:** Irvine et al. (2019), Movebank Data Repository. <https://doi.org/10.5441/001/1.rj857167>
+- **Sperm, Gulf of Mexico:** Irvine et al. (2020), Movebank Data Repository. <https://doi.org/10.5441/001/1.44cb3946> and <https://doi.org/10.5441/001/1.tj291471>
+- **Land on the maps:** Natural Earth
