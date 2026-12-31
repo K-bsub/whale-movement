@@ -1,5 +1,124 @@
 [
   {
+    "objectID": "species.html",
+    "href": "species.html",
+    "title": "How do the species compare?",
+    "section": "",
+    "text": "Blue whales and humpback whales both swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales."
+  },
+  {
+    "objectID": "species.html#where-were-the-whales-tracked",
+    "href": "species.html#where-were-the-whales-tracked",
+    "title": "How do the species compare?",
+    "section": "Where were the whales tracked?",
+    "text": "Where were the whales tracked?\nThe map shows 289 whales from 12 open datasets. The tags sent these locations between 1993 and 2016.\n\n\n\nLocations of 289 whales, with one location for each day. The numbers of whales are in brackets. The small map shows California and the Gulf of California. Select the map to make it larger.\n\n\n\n\n\nWhales\nNumber\nPlace\nUse\n\n\n\n\nBlue\n143\nWest coast of North America\nComparison\n\n\nHumpback\n50\nEast Australia to the Antarctic\nComparison\n\n\nPygmy blue\n24\nAustralia to Indonesia\nSmall check\n\n\nFin\n13\nCalifornia and the Gulf of California\nSmall check\n\n\nBlue, other tracks\n10\nCalifornia and the Antarctic\nSmall check\n\n\nSperm\n43\nGulf of California and Gulf of Mexico\nDescription\n\n\nSouthern right\n6\nSouth of Australia and New Zealand\nMap"
+  },
+  {
+    "objectID": "species.html#how-much-does-the-movement-change",
+    "href": "species.html#how-much-does-the-movement-change",
+    "title": "How do the species compare?",
+    "section": "How much does the movement change?",
+    "text": "How much does the movement change?\nEach whale was compared with itself: the value in the migration area minus the value in the feeding area. Only whales with at least 5 days in both areas were used. These are 24 blue whales and 11 humpback whales.\n\n\n\nChange from the feeding area to the migration area. Each colored dot is one whale. The black dot is the mean, and the black line shows where the true mean probably is. A value above 0 means an increase during migration.\n\n\n\n\n\nMean change\nBlue whales\nHumpback whales\nClear difference?\n\n\n\n\nDistance each day\n+17 km\n+44 km\nYes\n\n\nMove persistence\n+0.07\n+0.14\nNo\n\n\nStraightness\n+0.10\n+0.16\nNo\n\n\n\n\nMove persistence is a number from 0 to 1. A high number means that the whale swims straight. A low number means that it turns often and usually moves slowly.\nStraightness compares the direct distance over 3 days with the length of the path."
+  },
+  {
+    "objectID": "species.html#is-the-species-the-reason",
+    "href": "species.html#is-the-species-the-reason",
+    "title": "How do the species compare?",
+    "section": "Is the species the reason?",
+    "text": "Is the species the reason?\nThis is not known. The two species were tracked in different oceans, so the reason can be the place.\n\nThe humpback whales cross the open Southern Ocean between Australia and the Antarctic.\nThe blue whales stay near the coast of North America, where they can also feed during migration.\nThe years and the types of tags were also different.\n\nTracks of both species in the same ocean are necessary to answer this question."
+  },
+  {
+    "objectID": "species.html#what-do-the-other-whales-show",
+    "href": "species.html#what-do-the-other-whales-show",
+    "title": "How do the species compare?",
+    "section": "What do the other whales show?",
+    "text": "What do the other whales show?\nThese checks are weak, because they have few whales. They do not change the main result.\n\nPygmy blue whales: 5 whales had enough days in both areas. All 5 swam straighter in the migration area, and 4 swam farther each day. Move persistence was higher in only 2 of them.\nFin whales: 4 whales were compared with a published study. The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. The study probably used the same 4 whales."
+  },
+  {
+    "objectID": "species.html#limits",
+    "href": "species.html#limits",
+    "title": "How do the species compare?",
+    "section": "Limits",
+    "text": "Limits\n\n24 and 11 whales are small numbers.\nThe tags give locations only. They do not measure feeding.\nThe size of the change in move persistence depends on the version of the model.\nA place without dots can still have whales."
+  },
+  {
+    "objectID": "species.html#data-and-methods",
+    "href": "species.html#data-and-methods",
+    "title": "How do the species compare?",
+    "section": "Data and methods",
+    "text": "Data and methods\n\nResults: blue whales, humpback whales, pygmy blue whales and fin whales\nMethod: choice of the model\n\nThe data is free to use. The Movebank datasets have a CC0 license, and the Australian Antarctic Data Centre datasets have a CC BY 4.0 license. The tracks were cleaned before use.\n\nBlue, west coast of North America: Mate et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nBlue and fin, California: Irvine et al. (2019, 2020), Movebank Data Repository. https://doi.org/10.5441/001/1.47h576f2 and https://doi.org/10.5441/001/1.98f5r6d0\nFin, Gulf of California: Mate et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.65h5s5p2\nBlue, Antarctic: Andrews-Goff et al. (2022), Movebank Data Repository. https://doi.org/10.5441/001/1.vr276ns3\nHumpback, east Australia: Andrews-Goff et al. (2023), Movebank Data Repository. https://doi.org/10.5441/001/1.294\nPygmy blue: Andrews-Goff et al. (2018, 2020), Australian Antarctic Data Centre. https://doi.org/10.4225/15/5af3cbf350bf0 and https://doi.org/10.26179/5e671120e52b4\nSouthern right: Andrews-Goff et al. (2019), Australian Antarctic Data Centre. https://doi.org/10.26179/5d37c13fe2ff4\nSperm, Gulf of California: Irvine et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.rj857167\nSperm, Gulf of Mexico: Irvine et al. (2020), Movebank Data Repository. https://doi.org/10.5441/001/1.44cb3946 and https://doi.org/10.5441/001/1.tj291471\nLand on the maps: Natural Earth"
+  },
+  {
+    "objectID": "blue-whales.html",
+    "href": "blue-whales.html",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "",
+    "text": "Blue whales swim straighter and farther each day when they migrate south from California. The movement of 24 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales."
+  },
+  {
+    "objectID": "blue-whales.html#is-the-result-reliable",
+    "href": "blue-whales.html#is-the-result-reliable",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Is the result reliable?",
+    "text": "Is the result reliable?\n\nThe analysis was repeated in eight ways. The direction was the same each time. The difference in move persistence was clear in all eight. The difference in distance was not clear in three of them. These tests had only 10 to 13 whales.\nThe true difference is probably larger. In a test with simulated whales, the method measured only about 10% of the true difference. The size also depends on the version of the model.\nIt agrees with five published studies. Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the comparison."
+  },
+  {
+    "objectID": "blue-whales.html#limits",
+    "href": "blue-whales.html#limits",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Limits",
+    "text": "Limits\n\nThe tags give locations only. They do not measure feeding.\nOnly parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared. These limits were chosen for this project.\nMost of the whales were tagged off California, so the result can be different for other blue whales."
+  },
+  {
+    "objectID": "blue-whales.html#humpback-whales",
+    "href": "blue-whales.html#humpback-whales",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Humpback whales",
+    "text": "Humpback whales\nThe same comparison was done with 11 humpback whales. They also swim straighter and farther each day when they migrate. See the comparison of the species."
+  },
+  {
+    "objectID": "blue-whales.html#data-and-methods",
+    "href": "blue-whales.html#data-and-methods",
+    "title": "How blue whales change their movement when they migrate",
+    "section": "Data and methods",
+    "text": "Data and methods\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Where do blue whales go?",
+    "section": "",
+    "text": "Satellite tags on 143 blue whales show their paths along the west coast of North America. Some of these whales swam from California to the waters off Central America.\nRead the blue whale story to see how 24 of these whales change their movement when they migrate."
+  },
+  {
+    "objectID": "index.html#what-the-map-shows",
+    "href": "index.html#what-the-map-shows",
+    "title": "Where do blue whales go?",
+    "section": "What the map shows",
+    "text": "What the map shows\n\nMost of the whales were tagged off California.\nIn summer and early fall, many whales stay off the west coast of the United States. Blue whales feed there.\nIn fall, many whales move south along Baja California.\nIn winter, some whales are in the Gulf of California. Others are far to the south, near an area named the Costa Rica Dome."
+  },
+  {
+    "objectID": "index.html#the-main-question",
+    "href": "index.html#the-main-question",
+    "title": "Where do blue whales go?",
+    "section": "The main question",
+    "text": "The main question\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nBoth species swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales. The comparison page shows the result and a map of 289 whales of all species.\nThe blue whale story follows the blue whales. The sperm whale page describes how sperm whales move. Short pages for the other species will be added."
+  },
+  {
+    "objectID": "index.html#limits",
+    "href": "index.html#limits",
+    "title": "Where do blue whales go?",
+    "section": "Limits",
+    "text": "Limits\n\nSatellite locations can be wrong by kilometers.\nHalf of the tracks are shorter than 57 days, so the map does not show a full year for most whales.\nA place without lines can still have whales."
+  },
+  {
+    "objectID": "index.html#data-and-code",
+    "href": "index.html#data-and-code",
+    "title": "Where do blue whales go?",
+    "section": "Data and code",
+    "text": "Data and code\nThe data is free to use. Bad locations were removed before the map was made. The cleaning rules explain this step, and the code is public.\nMate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2"
+  },
+  {
     "objectID": "sperm-whales.html",
     "href": "sperm-whales.html",
     "title": "Where do sperm whales go?",
@@ -33,75 +152,5 @@
     "title": "Where do sperm whales go?",
     "section": "Data and code",
     "text": "Data and code\nThe data is free to use. Bad locations were removed before the maps were made. The sperm whale data page explains this step.\n\nIrvine LM, Mate BR, Palacios DM, Follett TM (2019), Gulf of California. Movebank Data Repository. https://doi.org/10.5441/001/1.rj857167\nIrvine LM, Winsor MH, Mate BR, Follett TM, Palacios DM (2020), Gulf of Mexico, GPS. Movebank Data Repository. https://doi.org/10.5441/001/1.44cb3946\nIrvine LM, Winsor MH, Follett TM, Mate BR, Palacios DM (2020), Gulf of Mexico, Argos. Movebank Data Repository. https://doi.org/10.5441/001/1.tj291471\nLand on the maps: Natural Earth"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Where do blue whales go?",
-    "section": "",
-    "text": "Satellite tags on 143 blue whales show their paths along the west coast of North America. Some of these whales swam from California to the waters off Central America.\nRead the blue whale story to see how 24 of these whales change their movement when they migrate."
-  },
-  {
-    "objectID": "index.html#what-the-map-shows",
-    "href": "index.html#what-the-map-shows",
-    "title": "Where do blue whales go?",
-    "section": "What the map shows",
-    "text": "What the map shows\n\nMost of the whales were tagged off California.\nIn summer and early fall, many whales stay off the west coast of the United States. Blue whales feed there.\nIn fall, many whales move south along Baja California.\nIn winter, some whales are in the Gulf of California. Others are far to the south, near an area named the Costa Rica Dome."
-  },
-  {
-    "objectID": "index.html#the-main-question",
-    "href": "index.html#the-main-question",
-    "title": "Where do blue whales go?",
-    "section": "The main question",
-    "text": "The main question\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nThe blue whale story gives the first answer. The sperm whale page describes how sperm whales move. Humpback whales and other species will be added during 2027."
-  },
-  {
-    "objectID": "index.html#limits",
-    "href": "index.html#limits",
-    "title": "Where do blue whales go?",
-    "section": "Limits",
-    "text": "Limits\n\nSatellite locations can be wrong by kilometers.\nHalf of the tracks are shorter than 57 days, so the map does not show a full year for most whales.\nA place without lines can still have whales."
-  },
-  {
-    "objectID": "index.html#data-and-code",
-    "href": "index.html#data-and-code",
-    "title": "Where do blue whales go?",
-    "section": "Data and code",
-    "text": "Data and code\nThe data is free to use. Bad locations were removed before the map was made. The cleaning rules explain this step, and the code is public.\nMate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2"
-  },
-  {
-    "objectID": "blue-whales.html",
-    "href": "blue-whales.html",
-    "title": "How blue whales change their movement when they migrate",
-    "section": "",
-    "text": "Blue whales swim straighter and farther each day when they migrate south from California. The movement of 24 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales."
-  },
-  {
-    "objectID": "blue-whales.html#is-the-result-reliable",
-    "href": "blue-whales.html#is-the-result-reliable",
-    "title": "How blue whales change their movement when they migrate",
-    "section": "Is the result reliable?",
-    "text": "Is the result reliable?\n\nThe analysis was repeated in eight ways. The direction was the same each time. The difference in move persistence was clear in all eight. The difference in distance was not clear in three of them. These tests had only 10 to 13 whales.\nThe true difference is probably larger. In a test with simulated whales, the method measured only about 10% of the true difference. The size also depends on the version of the model.\nIt agrees with five published studies. Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the comparison."
-  },
-  {
-    "objectID": "blue-whales.html#limits",
-    "href": "blue-whales.html#limits",
-    "title": "How blue whales change their movement when they migrate",
-    "section": "Limits",
-    "text": "Limits\n\nThe tags give locations only. They do not measure feeding.\nOnly parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared. These limits were chosen for this project.\nMost of the whales were tagged off California, so the result can be different for other blue whales."
-  },
-  {
-    "objectID": "blue-whales.html#what-is-next",
-    "href": "blue-whales.html#what-is-next",
-    "title": "How blue whales change their movement when they migrate",
-    "section": "What is next",
-    "text": "What is next\nThe same comparison will be done with humpback whales."
-  },
-  {
-    "objectID": "blue-whales.html#data-and-methods",
-    "href": "blue-whales.html#data-and-methods",
-    "title": "How blue whales change their movement when they migrate",
-    "section": "Data and methods",
-    "text": "Data and methods\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
   }
 ]
