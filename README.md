@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-All 12 open datasets are cleaned, and the main comparison is done. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and a sperm whale page. Short pages for the other species will be added.
+The 12 datasets of this project are cleaned, and the main comparison is done. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and a sperm whale page. Short pages for the other species will be added.
 
 ## Run the code
 
