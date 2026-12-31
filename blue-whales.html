@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -43,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ce5de54506b17f1f7ad3c781b9c3782f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-287339a7b848ae57a1f42e2cfb9017a0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
 <script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
 <script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
@@ -107,6 +106,10 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./species.html"> 
+<span class="menu-text">Compare species</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link active" href="./blue-whales.html" aria-current="page"> 
 <span class="menu-text">Blue whales</span></a>
   </li>  
@@ -138,10 +141,6 @@ ul.task-list li input[type="checkbox"] {
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="./species.html"> 
-<span class="menu-text">Compare species</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="https://github.com/K-bsub/whale-movement"> 
 <span class="menu-text">Code</span></a>
   </li>  
@@ -162,10 +161,10 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-text-color-overlay: #191919;
+          --cr-narrative-background-color-overlay: #113c65f2;
+--cr-section-background-color: #113c65;
 --cr-narrative-border-radius: 6px;
---cr-narrative-background-color-overlay: #fcfcfbf2;
---cr-section-background-color: #fcfcfb;
+--cr-narrative-text-color-overlay: #eef5fa;
         }
       </style>
     
@@ -192,7 +191,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="lead">
 <p>Blue whales swim straighter and farther each day when they migrate south from California. The movement of 24 whales was compared between their feeding area and their migration area.</p>
 </div>
-<p>Scroll down to follow the whales.</p>
+<p>Scroll down to follow the whales, or go to the <a href="#explore-the-map">interactive map</a>.</p>
 <div class="cr-section cr-column-screen sidebar-left">
 <div class="narrative-col">
 <div class="trigger new-trigger" data-focus-on="cr-all">
@@ -222,7 +221,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-whale1">
 <div class="narrative">
-<p>The color shows <strong>move persistence</strong>, a number from 0 to 1. A low number (dark) means that the whale turns often and usually moves slowly. A high number (light) means that it swims straight.</p>
+<p>The color shows <strong>move persistence</strong>, a number from 0 to 1. A low number (blue) means that the whale turns often and usually moves slowly. A high number (yellow) means that it swims straight.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-whale1">
@@ -258,10 +257,10 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="website/story/map_migration.png" class="img-fluid" alt="The same map with orange dots added along the Pacific side of Baja California, south of the blue dots."></p>
 </div>
 <div id="cr-whale1" class="sticky">
-<p><img src="website/story/map_whale_1.png" class="img-fluid" alt="The path of one whale. Darker dots, which show lower move persistence, are close together off southern California. Light dots, which show high move persistence, are in long lines along Baja California."></p>
+<p><img src="website/story/map_whale_1.png" class="img-fluid" alt="The path of one whale. Blue and green dots, which show lower move persistence, are close together off southern California. Yellow dots, which show high move persistence, are in long lines along Baja California."></p>
 </div>
 <div id="cr-whale2" class="sticky">
-<p><img src="website/story/map_whale_2.png" class="img-fluid" alt="The path of a second whale. Light dots are in lines along California and to the west. Darker dots are close together off northern Baja California."></p>
+<p><img src="website/story/map_whale_2.png" class="img-fluid" alt="The path of a second whale. Yellow dots are in lines along California and to the west. Blue and green dots are close together off northern Baja California."></p>
 </div>
 <div id="cr-persistence" class="sticky">
 <p><img src="website/story/chart_persistence.png" class="img-fluid" alt="Chart of move persistence for 24 whales. The mean increases from 0.80 in the feeding area to 0.87 in the migration area."></p>
@@ -272,6 +271,12 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
+<section id="explore-the-map" class="level2">
+<h2 class="anchored" data-anchor-id="explore-the-map">Explore the map</h2>
+<p>Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.</p>
+<div class="whale-map" data-tracks="blue" data-whales="143 blue whales" data-view="4,208,50,270"></div>
+<script src="website/map/whale-map.js"></script>
+</section>
 <section id="is-the-result-reliable" class="level2">
 <h2 class="anchored" data-anchor-id="is-the-result-reliable">Is the result reliable?</h2>
 <ul>

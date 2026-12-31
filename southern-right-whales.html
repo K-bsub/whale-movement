@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -43,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ce5de54506b17f1f7ad3c781b9c3782f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-287339a7b848ae57a1f42e2cfb9017a0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
 <script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
 <script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
@@ -107,6 +106,10 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./species.html"> 
+<span class="menu-text">Compare species</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./blue-whales.html"> 
 <span class="menu-text">Blue whales</span></a>
   </li>  
@@ -138,10 +141,6 @@ ul.task-list li input[type="checkbox"] {
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="./species.html"> 
-<span class="menu-text">Compare species</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="https://github.com/K-bsub/whale-movement"> 
 <span class="menu-text">Code</span></a>
   </li>  
@@ -162,10 +161,10 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-border-radius: 6px;
---cr-section-background-color: #fcfcfb;
---cr-narrative-text-color-overlay: #191919;
---cr-narrative-background-color-overlay: #fcfcfbf2;
+          --cr-narrative-background-color-overlay: #113c65f2;
+--cr-narrative-text-color-overlay: #eef5fa;
+--cr-narrative-border-radius: 6px;
+--cr-section-background-color: #113c65;
         }
       </style>
     
@@ -192,12 +191,12 @@ ul.task-list li input[type="checkbox"] {
 <div class="lead">
 <p>Satellite tags show the paths of 6 southern right whales. The whales left the coast in different directions, and one went as far as 3,950 km from its first location.</p>
 </div>
-<p>Scroll down to follow the whales.</p>
+<p>Scroll down to follow the whales, or go to the <a href="#explore-the-map">interactive map</a>.</p>
 <div class="cr-section cr-column-screen sidebar-left">
 <div class="narrative-col">
 <div class="trigger new-trigger" data-focus-on="cr-all">
 <div class="narrative">
-<p>These are the paths of 6 southern right whales, tracked between 2009 and 2014. The black dots show the first locations. A gap of more than 3 days has no line.</p>
+<p>These are the paths of 6 southern right whales, tracked between 2009 and 2014. The white dots show the first locations. A gap of more than 3 days has no line.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-auckland">
@@ -241,6 +240,12 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
+<section id="explore-the-map" class="level2">
+<h2 class="anchored" data-anchor-id="explore-the-map">Explore the map</h2>
+<p>Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.</p>
+<div class="whale-map" data-tracks="right" data-whales="6 southern right whales" data-view="-68,95,-28,178"></div>
+<script src="website/map/whale-map.js"></script>
+</section>
 <section id="how-far-do-they-swim-each-day" class="level2">
 <h2 class="anchored" data-anchor-id="how-far-do-they-swim-each-day">How far do they swim each day?</h2>
 <p>This could be measured for only 2 whales. It was 40 km and 45 km.</p>
