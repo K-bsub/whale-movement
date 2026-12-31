@@ -1,18 +1,18 @@
-# Whale movement
+# Whale Movement
 
 This project uses open satellite tracking data to compare how whale species move. The goal is a public story-map website, made in R.
 
 **Website:** https://k-bsub.github.io/whale-movement/
 
-**Main question:** How much do blue and humpback whales change their movement between migration and feeding areas?
+**Study focus:** How much do blue and humpback whales change their movement between migration and feeding areas?
 
 ![Map of 289 whales from 12 open datasets](website/story/species_all.png)
 
 ## Status
 
-The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for blue whales and short pages for the other species. The next steps are a test with readers and version 1.0.
+The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for blue whales and short pages for the other species. The next step is version 1.0.
 
-## Run the code
+## Run the Code
 
 You need R 4.5 or later.
 
@@ -39,7 +39,7 @@ source("R/08_test_methods.R")       # test how to measure a difference (about 45
 source("R/08b_test_one_step.R")     # test the one-step version of the model (about 25 minutes, optional)
 source("R/09_compare_areas.R")      # compare the feeding and migration areas
 source("R/10_compare_studies.R")    # calculate numbers to compare with published studies
-source("R/11_story_figures.R")      # draw the maps and charts of the blue whale story
+source("R/11_story_figures.R")      # draw the maps and charts of the blue whale page
 source("R/12_clean_sperm.R")          # clean the sperm whale tracks
 source("R/13_map_sperm.R")            # draw the sperm whale map
 source("R/14_clean_fin_and_blue.R")    # clean the fin whale tracks and the other blue whale tracks
@@ -66,20 +66,20 @@ Three datasets are downloaded by hand, because their website asks for an email a
 
 The scripts save the data in `data/` and the maps in `figures/`. The maps and charts of the scroll pages are in `website/story/`. The data and the code of the interactive maps are in `website/map/`. The colors of all maps on the website are in `R/colors.R`.
 
-The [cleaning rules](docs/cleaning_rules.md) explain which locations are removed and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how a difference is measured.
+The [cleaning steps](docs/cleaning_rules.md) show which locations are removed and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how a difference is measured.
 
-## First result
+## Results
 
-Blue whales swim straighter and farther each day in the migration area. Read the [blue whale story](https://k-bsub.github.io/whale-movement/blue-whales.html), the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
+Blue whales swim straighter and farther each day in the migration area. See the [blue whale page](https://k-bsub.github.io/whale-movement/blue-whales.html), the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
 
-## Other species
+## Other Species
 
 - **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale page](https://k-bsub.github.io/whale-movement/sperm-whales.html) and the [sperm whale data](docs/sperm_whales.md).
 - **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin whale page](https://k-bsub.github.io/whale-movement/fin-whales.html), the [fin and blue whale data](docs/fin_and_blue_whales.md) and the [comparison with a published study](docs/fin_study.md).
 - **Humpback whales:** 50 whales from east Australia. See the [humpback whale page](https://k-bsub.github.io/whale-movement/humpback-whales.html), the [humpback whale data and areas](docs/humpback_whales.md) and the [humpback whale result](docs/humpback_result.md). They also swim straighter and farther each day in the migration area.
 - **Pygmy blue whales and southern right whales:** 24 and 6 whales from the waters near Australia and New Zealand. See the [pygmy blue whale page](https://k-bsub.github.io/whale-movement/pygmy-blue-whales.html), the [southern right whale page](https://k-bsub.github.io/whale-movement/southern-right-whales.html), the [data and the areas](docs/pygmy_and_right_whales.md) and the [pygmy blue whale result](docs/pygmy_result.md).
 
-## Build the website
+## Build the Website
 
 The website uses [Quarto](https://quarto.org), which RStudio includes. The scroll pages use the Quarto extension [Closeread](https://closeread.netlify.app) (MIT License), which is in the folder `_extensions/`. The interactive maps use [Leaflet](https://leafletjs.com) (BSD 2-Clause License). Run these commands in the RStudio terminal.
 
@@ -96,7 +96,7 @@ The first command shows the website on your computer. The second command puts it
 - The tracks are approximate.
 - Most of the 143 blue whales were tagged off California.
 
-## Data source
+## Data Source
 
 Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2 (CC0 1.0)
 

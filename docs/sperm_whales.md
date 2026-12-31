@@ -1,4 +1,4 @@
-# Sperm whale data
+# Sperm Whale Data
 
 The clean data has **43 sperm whales** from two places. The tracks are short, so they describe where the whales move. They are not part of the comparison of feeding and migration.
 
@@ -9,16 +9,16 @@ The clean data has **43 sperm whales** from two places. The tracks are short, so
 | Gulf of California | 2007 to 2008 | 26 | 4,495 | 2 days | 9 |
 | Gulf of Mexico | 2011 to 2013 | 17 | 7,727 | 25 days | 16 |
 
-## Two types of location
+## Location Types
 
 - **GPS:** errors are usually small.
 - **Argos:** errors are often several kilometers. For the lowest class (B), [Irvine et al. (2020)](https://doi.org/10.1186/s40317-020-00207-x) found that 68% of the errors for sperm whales were smaller than 10.6 km.
 
 The two datasets from the Gulf of Mexico contain the same 17 whales. One has the GPS locations and the other has the Argos locations. They are put together into one track for each whale.
 
-## Cleaning rules
+## Cleaning Steps
 
-1. Remove the locations that the data owners marked as wrong.
+1. Remove the locations that the data owners marked as outliers.
 2. Remove Argos class Z.
 3. Keep one location for each whale and time.
 4. Remove GPS locations that need a speed of more than 11 km/h.
@@ -37,13 +37,13 @@ The two datasets from the Gulf of Mexico contain the same 17 whales. One has the
 
 The numbers show the locations that are left after each step.
 
-## The speed rule
+## Speed Limit
 
 **Why 11 km/h:** [Irvine et al. (2017)](https://doi.org/10.1002/ece3.3322) used the same tags from the Gulf of California. The highest speed between two dives was 10.9 km/h. This paper was found through PubMed.
 
-**How it works:** the rule keeps the largest set of locations in which no step is faster than the limit. Short steps are always possible, because small errors can look like a high speed. The length is 1 km for GPS and 5 km for the complete track.
+**How it works:** this step keeps the largest set of locations in which no step is faster than the limit. Short steps are always possible, because small errors can look like a high speed. The length is 1 km for GPS and 5 km for the complete track.
 
-**Example:** a whale is at point A. The next two locations are 50 km away and near each other. Then the whale is at point A again. All of this happens in two hours. The rule removes the two locations in the middle.
+**Example:** a whale is at point A. The next two locations are 50 km away and near each other. Then the whale is at point A again. All of this happens in two hours. The two locations in the middle are removed.
 
 | Limit | Gulf of California | Gulf of Mexico |
 |---|---:|---:|
@@ -54,7 +54,7 @@ The numbers show the locations that are left after each step.
 
 The limits give similar numbers of locations.
 
-## Distance for each day
+## Daily Distance
 
 The mean distance is **31 km each day**. The lowest mean of one whale is 7 km and the highest is 50 km.
 
@@ -64,9 +64,9 @@ The mean distance is **31 km each day**. The lowest mean of one whale is 7 km an
 - **Measure:** a day starts at the time of the first location. The distance is the straight line between the locations nearest to the start and the end of the day. Each location must be within 3 hours of this time.
 - The true path is longer than the straight line.
 
-## Move persistence
+## Move Persistence
 
-Move persistence is a value from 0 to 1. A higher value means a straighter path. The [model of all species](model_choice.md) gives a result for 25 of the 43 whales. The other tracks are too short.
+Move persistence is a value from 0 to 1. A higher value indicates a straighter path. The [model of all species](model_choice.md) gives a result for 25 of the 43 whales. The other tracks are too short.
 
 - The mean is **0.71**. The lowest mean of one whale is 0.32 and the highest is 0.93.
 - The two places have almost the same mean: 0.72 in the Gulf of California (9 whales) and 0.71 in the Gulf of Mexico (16 whales).
@@ -78,7 +78,7 @@ The code is in [26_model_sperm.R](../R/26_model_sperm.R).
 - The tracks are short. They do not show the movement of a full year.
 - 27 whales were tagged in the Gulf of California. One of them has no locations, so 26 whales are left.
 - The limit of 3 hours and the short steps of 1 km and 5 km were chosen for this project.
-- Some Argos locations can still be wrong by kilometers.
+- Some Argos locations can still be inaccurate by kilometers.
 
 ## Data
 

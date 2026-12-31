@@ -1,12 +1,12 @@
-# Does the blue whale result agree with published studies?
+# Published Studies
 
-**Yes.** The result agrees with three studies of the same population and two studies of blue whales near Australia. But the three studies of the same population used many of the same tracks as this project. Only the Australian studies are independent evidence.
+**The blue whale result agrees with five published studies.** They are three studies of the same population and two studies of blue whales near Australia. The three studies of the same population used many of the same tracks as this project. Only the Australian studies are independent evidence.
 
-## The result
+## Main Result
 
 24 blue whales swim straighter and farther each day in the migration area than in the feeding area ([details](blue_result.md)).
 
-## Studies of the same population
+## Same Population
 
 These studies used tags from the same research group. This project uses the published data of Bailey et al. (2009), with the tags of 2008 added.
 
@@ -18,7 +18,7 @@ These studies used tags from the same research group. This project uses the publ
 
 The comparison uses tagging years. Lists of the tags in each study were not available.
 
-### Distance for each day
+### Daily Distance
 
 The distance was calculated from one location for each day, as in Palacios et al.
 
@@ -30,7 +30,7 @@ The distance was calculated from one location for each day, as in Palacios et al
 
 All locations north of 32 degrees were used, so the two areas are similar but not identical. The values in the [main result](blue_result.md) are higher because they come from two locations for each day and only from the 24 whales.
 
-### Move persistence from south to north
+### Persistence by Latitude
 
 | Latitude | Whales | Move persistence |
 |---|---|---|
@@ -44,14 +44,14 @@ All locations north of 32 degrees were used, so the two areas are similar but no
 - The values are lower north of 32 degrees. Irvine et al. found the same pattern.
 - Between October and December, move persistence was 0.95 at 25 to 28 degrees. It was lower to the north (0.89) and to the south (0.90). Bailey et al. found search movement in these two places, but mainly in winter and spring. The difference is small and was not tested.
 
-## Studies of other whales
+## Other Whales
 
 These whales are pygmy blue whales, a different subspecies near Australia. None of them is in the data of this project.
 
 - **Möller et al. (2020), 13 whales:** the whales mostly searched in the feeding area. The chance of search movement decreased greatly when they left it to migrate.
 - **Thums et al. (2022), 16 tracks with move persistence:** the whales mostly moved fast and straight during migration near northwest Australia. They had short periods of low move persistence, with a middle length of 28 hours.
 
-## What is different in this project
+## Project Differences
 
 - Each whale is compared with itself in two areas. The areas come from a rule that was set before the analysis.
 - The method was tested with simulated whales.
@@ -60,10 +60,10 @@ These whales are pygmy blue whales, a different subspecies near Australia. None 
 ## Limits
 
 - Agreement with the first three studies shows that the method works. It does not give new evidence about the whales.
-- Move persistence values from different studies are not comparable, because the models are different. Only the direction is compared.
+- Move persistence values from different studies are not comparable, because the models are different. Only the trend is compared.
 - Irvine et al. measured feeding dives. This supports low move persistence as a sign of feeding. The tags in this data did not measure dives.
 
-## New data
+## New Data
 
 Blue whales that were tagged off California in 2014 and 2015 cannot repeat the comparison. Their tracks end in August, before the migration months. In the feeding area, they swim a similar distance each day as the older whales. For move persistence, the result depends on the type of tag ([details](fin_and_blue_whales.md)).
 

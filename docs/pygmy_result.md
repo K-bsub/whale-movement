@@ -1,14 +1,14 @@
-# Do pygmy blue whales move differently in the feeding and migration areas?
+# Pygmy Blue Whale Results
 
-**The result is mixed.** All 5 whales swam straighter in the migration area, and 4 of them swam farther each day. Move persistence was clearly higher in only 2 of the 5 whales.
+**The result is mixed.** All 5 whales swam straighter in the migration area, and 4 of them swam farther each day. Move persistence was higher in 2 of the 5 whales, lower in 2 and almost equal in 1.
 
-These whales are a check of the direction. No mean is calculated, because 5 whales are too few. They are not part of the main comparison.
+The sample size is too small to calculate a mean, so each whale is shown. These whales are not part of the main comparison.
 
 ![Five pygmy blue whales in the two areas](../figures/pygmy_whales.png)
 
-## Results for each whale
+## Results
 
-The first number is the feeding area and the second number is the migration area.
+The first number is the feeding area and the second number is the migration area. The whales have the numbers of their tags. On the website, they are Whale 20, 9, 3, 5 and 6, in the same order as in the table.
 
 | Whale | Days | Move persistence | Straightness | Distance (km each day) |
 |---|---|---|---|---|
@@ -22,16 +22,16 @@ The first number is the feeding area and the second number is the migration area
 - **Whale 53734** stayed near 30°S during its days in the migration area. It probably did not start its migration there.
 - **Whale 98134** has only 5 and 6 days, so its values are uncertain.
 
-## Comparison with the main results
+## Main Comparison
 
 | Whales with a higher value in the migration area | Blue whales, northeast Pacific | Humpback whales | Pygmy blue whales |
 |---|---:|---:|---:|
 | Move persistence | 18 of 24 | 9 of 11 | 2 of 5 |
 
-- **Straightness and distance** agree with the direction of the main results.
-- **Move persistence** does not clearly agree.
+- **Straightness and distance** agree with the trend of the main results.
+- **Move persistence** agrees in only 2 of the 5 whales.
 
-## Does the model fit?
+## Model Fit
 
 The one-step version of the model is used, as for the other species.
 
@@ -55,9 +55,9 @@ The main version was chosen before this run, and it does not change after the re
 
 ## Limits
 
-- Five whales cannot show what is typical for pygmy blue whales.
-- Three of the 5 whales have 6 days or less, or no clear migration, in the migration area.
-- The tags give locations only. Feeding was not measured.
+- 5 pygmy blue whales are a small sample size.
+- Three of the 5 whales have 6 days or less in the migration area, or probably did not start their migration.
+- The tags provide locations only. Feeding was not measured.
 
 ## Methods
 

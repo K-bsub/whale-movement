@@ -85,7 +85,7 @@ figure <- panel(add_pygmy_area(pygmy), "area", c("Feeding" = "#257de0", "Migrati
   panel(right, "region", c("Auckland Islands" = "#257de0", "Head of Bight" = "#f47230", "Tasmania" = "#1a8a6a"),
         "Southern right whales", "6 whales, 2009-2014\nColors: places where the tags were attached", 137, -50, 5000, 5600) +
   plot_annotation(
-    caption = paste("Gray lines: approximate paths. A gap of more than 3 days has no line. Both maps have the same scale.",
+    caption = paste("Gray: approximate tracks, not shown for gaps of more than 3 days. Both maps have the same scale.",
                     "Data: Andrews-Goff et al. (2018, 2019, 2020), Australian Antarctic Data Centre (CC BY 4.0). Land: Natural Earth.", sep = "\n"),
     theme = theme(plot.caption = element_text(family = "Lexend Deca Light", colour = "#52514e", size = 8, hjust = 0),
                   plot.background = element_rect(fill = "#fcfcfb", colour = NA)))

@@ -1,4 +1,4 @@
-# Pygmy blue whales and southern right whales
+# Pygmy and Right Whale Data
 
 The clean data has **24 pygmy blue whales** and **6 southern right whales** from the waters near Australia and New Zealand.
 
@@ -17,7 +17,7 @@ The clean data has **24 pygmy blue whales** and **6 southern right whales** from
 | Longest track | 384 days | 169 days |
 | Whales with a track part that is long enough for the model | 21 | 6 |
 
-## Area rule for pygmy blue whales
+## Pygmy Blue Whale Areas
 
 | Area | Place | Months |
 |---|---|---|
@@ -46,11 +46,11 @@ All other locations are not used.
 
 **How the rule can be used**
 
-- Five whales are too few for a reliable mean difference. The result can show the direction for each whale.
+- The sample size of 5 whales is too small to calculate a mean difference. The result can show the trend for each whale.
 - One of the 5 whales stayed near 30°S during its days in the migration area.
 - Only 1 of the 13 whales from south Australia has both areas. Most of the other tags stopped before the whales left the feeding area.
 
-## Southern right whales
+## Southern Right Whales
 
 - The six whales were tagged in three places in winter, and they swam in different directions.
 - [Mackay et al. (2020)](https://doi.org/10.1371/journal.pone.0231577) named several possible feeding places for these whales, from southwest Australia to the Antarctic.
@@ -58,7 +58,7 @@ All other locations are not used.
 
 These whales can be used for a map and for simple measures.
 
-## Cleaning rules
+## Cleaning Steps
 
 | Step | Pygmy blue whales | Southern right whales |
 |---|---:|---:|
@@ -73,8 +73,8 @@ The file from south Australia is the result of a model. It also has the measured
 
 **Speed limits**
 
-- **Pygmy blue whales, 15 km/h:** this is the limit for the other blue whales. Between good locations (class 2 or 3) that are 1 to 12 hours apart, the highest speed is 9.1 km/h (412 steps).
-- **Southern right whales, 10 km/h:** [Sprogis et al. (2026)](https://doi.org/10.1002/ece3.74741) tracked 14 whales near southwest Australia. 99% of the speeds were lower than 9.6 km/h. In this data, the highest speed between good locations is 6.9 km/h.
+- **Pygmy blue whales, 15 km/h:** this is the limit for the other blue whales. Between accurate locations (class 2 or 3) that are 1 to 12 hours apart, the highest speed is 9.1 km/h (412 steps).
+- **Southern right whales, 10 km/h:** [Sprogis et al. (2026)](https://doi.org/10.1002/ece3.74741) tracked 14 whales near southwest Australia. 99% of the speeds were lower than 9.6 km/h. In this data, the highest speed between accurate locations is 6.9 km/h.
 
 | Speed limit | Pygmy blue whales | Speed limit | Southern right whales |
 |---|---:|---|---:|
@@ -88,13 +88,13 @@ The authors of the data from west Australia used 7.2 km/h in their filter. The n
 
 ## Limits
 
-- The number of whales is small.
-- Some locations are clearly wrong. One pygmy blue whale location is far inside Australia. The model will estimate these errors.
+- 24 pygmy blue whales and 6 southern right whales are a small sample size.
+- Some locations are inaccurate. One pygmy blue whale location is far inside Australia. The model will estimate these errors.
 - Some tracks of the pygmy blue whales have long gaps. The longest gap is 180 days.
-- The rule removes 29% of the locations of the whale from Tasmania. Most of its locations have a low quality.
+- The speed limit removes 29% of the locations of the whale from Tasmania. Most of its locations have a low quality.
 - The data page gives the year 2015 for the tags at Head of Bight. The dates in the file are from 2014.
 
-## Other open tracks
+## Other Open Datasets
 
 These datasets are free to use. They are not downloaded.
 

@@ -124,13 +124,13 @@ right <- ggplot(repeats, aes(-difference, label, colour = main)) +
   geom_segment(aes(x = -high, xend = -low, yend = label), linewidth = 0.8) +
   geom_point(size = 3) +
   scale_colour_manual(values = c("TRUE" = blue, "FALSE" = grey), guide = "none") +
-  labs(title = "The main result and eight repeated analyses", x = "Migration minus feeding, with 95% interval", y = NULL) +
+  labs(title = "The main result and eight repeated analyses", x = "Migration minus feeding, with 95% confidence interval", y = NULL) +
   base
 
 figure <- left + right + plot_layout(widths = c(1, 1.1)) +
   plot_annotation(
     title = "Movement of blue whales in the feeding and migration areas",
-    subtitle = "A higher move persistence means a straighter path. The number of whales is in brackets.",
+    subtitle = "A higher move persistence indicates a straighter path. The number of whales is in brackets.",
     caption = "Data: Mate et al. (2019), doi:10.5441/001/1.5ph88fk2 (CC0).",
     theme = theme(
       text = element_text(family = "Lexend Deca Light"),

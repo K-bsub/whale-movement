@@ -1,10 +1,10 @@
-# Which model is used?
+# Model Choice
 
 The model estimates one location every 12 hours and a value of **move persistence** from 0 to 1. A whale that swims straight has a value near 1. A whale that turns often has a lower value.
 
 Three versions were compared on all suitable blue whale tracks. The first version was chosen before feeding was compared with migration. It was changed on December 30, 2026, as explained below.
 
-## The versions
+## Versions
 
 - **Correlated random walk, two steps:** expects that a whale continues at a similar speed and direction. Irvine et al. (2025) used this type for the locations.
 - **Random walk, two steps:** has no such expectation.
@@ -24,16 +24,16 @@ Three versions were compared on all suitable blue whale tracks. The first versio
 - **Residuals** are the differences between the real locations and the locations that the model expects. They are good when they do not follow a pattern.
 - **Simulated tracks** have a known answer. In the last row, 50% is chance and 100% is always correct.
 
-## The choice
+## Choice
 
 The version is the **move persistence model with one step**, for all species.
 
 - **First choice:** the random walk with two steps. It gave usable results for the most blue whale tracks and usually had the best fit.
-- **Problem:** the random walk fits the [humpback whales](humpback_result.md) badly. The residuals are good in 24% of the track parts, and the one-step version has the lowest AICc in 31 of 40 parts.
-- **Rule:** if a version fits one species badly, it changes for all species. Then a difference between species does not come from the model.
+- **Problem:** the random walk does not fit the [humpback whales](humpback_result.md) well. The residuals are good in 24% of the track parts, and the one-step version has the lowest AICc in 31 of 40 parts.
+- **Rule:** if a version does not fit one species well, it changes for all species. Then a difference between species does not come from the model.
 - **Test:** the one-step version passed a [test with simulated whales](method_choice.md). The pass rule was written before the test.
 
-This change came after the results of both versions were known. The conclusion is the same with both.
+This change came after the results of both versions were known. The trend is the same with both.
 
 Only track parts with 20 or more locations are used. This number was chosen for this project. For the blue whales, it gives 115 usable track parts from 81 whales. Of these, 24 whales have at least 5 days in each area.
 
@@ -46,9 +46,9 @@ Only track parts with 20 or more locations are used. This number was chosen for 
 
 ## Correction
 
-The checks were repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The first choice did not change.
+The checks were repeated on December 29, 2026, after a correction of the [cleaning steps](cleaning_rules.md). The first choice did not change.
 
-## Repeats of the comparison
+## Sensitivity Check
 
 The comparison of feeding and migration is repeated with:
 

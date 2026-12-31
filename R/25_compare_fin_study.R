@@ -122,7 +122,7 @@ figure <- ggplot(plot_data, aes(g, species, colour = species)) +
   scale_colour_manual(values = c("Fin whales (4)" = "#f47230", "Blue whales (8)" = "#257de0"), guide = "none") +
   scale_x_continuous(limits = c(0, 1), breaks = c(0, 0.5, 1)) +
   labs(title = "Move persistence of fin and blue whales off California, 2014 to 2015",
-       subtitle = "Each point is one whale. The black line is the mean. A higher value means a straighter path.",
+       subtitle = "Each point is one whale. The black line is the mean. A higher value indicates a straighter path.",
        caption = "Data: Irvine et al. (2019, 2020), doi:10.5441/001/1.47h576f2 and doi:10.5441/001/1.98f5r6d0 (CC0).",
        x = "Move persistence", y = NULL) +
   theme_minimal(base_size = 12, base_family = "Lexend Deca Light") +

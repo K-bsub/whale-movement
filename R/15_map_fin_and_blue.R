@@ -63,7 +63,7 @@ antarctic <- panel("Antarctic", "Antarctic", "2 blue whales, 2013", laea(128, -6
 figure <- (gulf + california) / antarctic +
   plot_layout(heights = c(1.45, 1), guides = "collect") +
   plot_annotation(
-    caption = paste("Black dots: tagging positions. The lines are approximate paths, with no line in gaps of more than 3 days.",
+    caption = paste("Black dots: tagging positions. The tracks are approximate and are not shown for gaps of more than 3 days.",
                     "The Antarctic map has a different scale.",
                     "Data: Mate et al. (2019), Irvine et al. (2019, 2020), Andrews-Goff et al. (2022), Movebank Data Repository (CC0).",
                     "Land: Natural Earth.", sep = "\n"),

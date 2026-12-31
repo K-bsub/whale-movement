@@ -1,4 +1,4 @@
-# Feeding and migration areas of the blue whales
+# Blue Whale Areas
 
 The movement of each whale is compared between a feeding area and a migration area. The rule uses only place and month. It was set before the model runs and does not change after the results.
 
@@ -18,7 +18,7 @@ All other locations are not used. This includes the Gulf of California and the C
 
 The migration limits were chosen for this project. The months were chosen from the direction of movement in the data.
 
-## Suitable tracks
+## Suitable Tracks
 
 - A track is split where a gap is longer than 3 days.
 - Parts that are longer than 6 days and have 10 or more locations are kept.
@@ -27,7 +27,7 @@ The migration limits were chosen for this project. The months were chosen from t
 
 The limits of 3 days and 6 days come from [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9). The limits of 10 locations and 5 days were chosen for this project.
 
-## Test of the limits
+## Sensitivity Check
 
 The limits were moved, and the whales with 5 or more days in each area were counted again. The [blue whale result](blue_result.md) gives the model results of these tests.
 
@@ -39,7 +39,7 @@ The limits were moved, and the whales with 5 or more days in each area were coun
 | 1 month earlier | 20 |
 | 1 month later | 19 |
 
-## Limits of this method
+## Limits
 
 - Whales possibly feed during the migration. [Bailey et al. (2009)](https://doi.org/10.3354/esr00239) found search movement off northern Baja California and near its southern tip. The measured difference can be too small.
 - The dates of migration are different for each whale. Some whales leave US waters in July and others in January.

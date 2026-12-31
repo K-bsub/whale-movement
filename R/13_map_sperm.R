@@ -47,7 +47,7 @@ panel <- function(name, lon, lat, width = 640, height = 560) {
 }
 figure <- panel("Gulf of California", -111.8, 28.1) + panel("Gulf of Mexico", -89.4, 28.1) +
   plot_annotation(
-    caption = paste("Blue lines: approximate paths. Black dots: tagging positions. Both maps have the same scale.",
+    caption = paste("Blue: approximate tracks. Black dots: tagging positions. Both maps have the same scale.",
                     "Data: Irvine et al. (2019, 2020), Movebank Data Repository (CC0). Land: Natural Earth.", sep = "\n"),
     theme = theme(plot.caption = element_text(family = "Lexend Deca Light", colour = "#52514e", size = 8, hjust = 0),
                   plot.background = element_rect(fill = "#fcfcfb", colour = NA))) &

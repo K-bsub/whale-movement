@@ -1,4 +1,4 @@
-# Fin whales and more blue whales
+# Fin and Blue Whale Data
 
 The clean data has **13 fin whales and 10 blue whales** from three places.
 
@@ -11,9 +11,9 @@ The clean data has **13 fin whales and 10 blue whales** from three places.
 | California | 2014 to 2015 | Blue | 8 | 15,149 | 22 days | 29 days |
 | Antarctic | 2013 | Blue | 2 | 595 | 44 days | 74 days |
 
-## Can the new blue whales test the main result?
+## New Blue Whales
 
-**No.** The [blue whale result](blue_result.md) compares the feeding area with the migration area. The new blue whales have no locations in the migration area.
+**These whales cannot test the main result.** The [blue whale result](blue_result.md) compares the feeding area with the migration area. The new blue whales have no locations in the migration area.
 
 - **California:** the 8 whales have 16 to 30 days in the feeding area. The last locations are from August. The migration months start in October.
 - **Antarctic:** the 2 whales were tracked on their feeding ground, from February to April.
@@ -28,20 +28,20 @@ The [area rule](area_rule.md) is the same as before.
 | New whales, 2014 to 2015 | 8 | 0.76 | 57 km |
 | New whales, Argos locations only | 8 | 0.61 | 59 km |
 
-- **Distance:** no clear difference was found.
-- **Move persistence:** with all locations, no clear difference was found. The new whales are 0.04 lower, with a 95% interval from 0.14 lower to 0.06 higher.
-- **With Argos locations only, the new whales are clearly lower:** 0.19 lower (0.08 to 0.29). The older tags also used Argos, but they sent fewer locations each day. The reason is not known. It can be the tags, the years or the whales.
-- Thus this test does not confirm the values of the older whales. With 8 whales, it is also weak.
+- **Distance:** the mean of the new whales is 2 km higher. The 95% confidence interval is from 12 km lower to 15 km higher, so the new whales can have a lower or a higher distance.
+- **Move persistence:** with all locations, the mean of the new whales is 0.04 lower. The 95% confidence interval is from 0.14 lower to 0.06 higher, so the new whales can have a lower or a higher value.
+- **Move persistence with Argos locations only:** the mean of the new whales is 0.19 lower. All values in the 95% confidence interval are lower (0.08 to 0.29 lower). The older tags also used Argos, but they sent fewer locations each day. The reason is not known. It can be the tags, the years or the whales.
+- Thus this test does not confirm the values of the older whales. 8 whales are also a small sample size.
 - The 24 whales of the main result have 0.80 and 48 km, but from July to October.
 
-## Can the fin whales test the method?
+## Fin Whales
 
-**Only partly.** The [comparison with the published study](fin_study.md) gives the result. 8 of the 13 fin whales have a track part that is long enough for the model (more than 6 days and 20 or more locations). The model gives a usable result for 7 of them: 4 from California and 3 from the Gulf of California.
+**These whales can test only a part of the method.** The [comparison with the published study](fin_study.md) gives the result. 8 of the 13 fin whales have a track part that is long enough for the model (more than 6 days and 20 or more locations). The model gives a usable result for 7 of them: 4 from California and 3 from the Gulf of California.
 
 - [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) studied blue and fin whales off the US west coast. Only the 4 whales from California are from the same area. The same 4 whales are in the data of the study.
 - According to [Jiménez López et al. (2019)](https://doi.org/10.1371/journal.pone.0209324), the fin whales of the Gulf of California are probably a resident population. No tagged whale left the Gulf.
 
-## Cleaning rules
+## Cleaning Steps
 
 The steps are the same as for the [sperm whales](sperm_whales.md). Each species has its own speed limit.
 
@@ -60,7 +60,7 @@ The steps are the same as for the [sperm whales](sperm_whales.md). Each species 
 
 The numbers show the locations that are left after each step. The data has no locations of Argos class Z.
 
-**New step:** 6 fin whale locations are west of the middle of the Baja California peninsula. They were removed, because a whale cannot cross the land. The path around the peninsula is too long for the time between the locations.
+**Additional step:** 6 fin whale locations are west of the middle of the Baja California peninsula. They were removed, because a whale cannot cross the land. The distance around the peninsula is too long for the time between the locations.
 
 | Speed limit | Fin, Gulf of California | Fin, California | Blue, California | Blue, Antarctic |
 |---|---:|---:|---:|---:|
@@ -72,9 +72,9 @@ The numbers show the locations that are left after each step. The data has no lo
 
 The bold numbers show the chosen limits.
 
-## Were correct fin whale locations removed?
+## Fin Whale Speed Limit
 
-**Possibly, with the first limit.** The first version used 15 km/h for both species. This was corrected on December 29, 2026.
+**The first limit possibly removed correct fin whale locations.** It was 15 km/h for both species. This was corrected on December 29, 2026.
 
 - With 25 km/h, 32 fin whale locations return (12 in the Gulf of California, 20 off California).
 - These locations are not always correct. An Argos error can also look like a high speed.
@@ -82,7 +82,7 @@ The bold numbers show the chosen limits.
 - In the GPS data, no fin whale was faster than 12 km/h in steps of 15 minutes or more.
 - The other steps do not use the speed of blue whales. The 5 km allowance is for Argos errors, which come from the tag.
 
-The rule removes 20% of the Antarctic locations. [Andrews-Goff et al. (2022)](https://doi.org/10.3897/BDJ.10.e94228) removed 15% and 22% of the locations of the same two whales with a different method.
+The speed limit removes 20% of the Antarctic locations. [Andrews-Goff et al. (2022)](https://doi.org/10.3897/BDJ.10.e94228) removed 15% and 22% of the locations of the same two whales with a different method.
 
 ## Limits
 

@@ -1,8 +1,8 @@
-# How is the difference between feeding and migration measured?
+# Method Choice
 
 The movement model makes differences smaller. In a simulation, the correct values of move persistence were 0.9 and 0.3, but the model gave 0.80 and 0.67. So a test shows which method measures a difference best.
 
-## The methods
+## Methods
 
 - **Two steps:** calculate one mean value for each whale and area. Then compare each whale with itself.
 - **Area in the model:** one model estimates the difference from all whales together. The R package is mpmm (Jonsen et al. 2019).
@@ -13,7 +13,7 @@ Two simple measures are a second check. They do not use move persistence.
 - **Straightness:** the direct distance over 3 days divided by the length of the path. A straight path has the value 1.
 - **Distance for each day:** in km.
 
-## The test
+## Simulation Test
 
 The test uses 180 simulated sets of 27 whales. The times, gaps, location classes and areas come from the 27 real whales with both areas. The movement is simulated, so the correct answer is known.
 
@@ -21,7 +21,7 @@ The test uses 180 simulated sets of 27 whales. The times, gaps, location classes
 - 40 sets have a small difference.
 - 40 sets have a medium difference.
 
-## The rule for the choice
+## Selection Rule
 
 This rule was written before the test and before the real whales were compared.
 
@@ -40,21 +40,21 @@ These results are for the random walk, which was the first version of the model.
 | Two steps | 24 hours | 100% | 2% | 55% |
 | Area in the model | 12 hours | 77% | 18% | 49% |
 | Area in the model | 24 hours | 99% | 12% | 39% |
-| Straightness (check) | 12 hours | 100% | 4% | 61% |
-| Distance for each day (check) | 12 hours | 100% | 5% | 57% |
+| Straightness (second check) | 12 hours | 100% | 4% | 61% |
+| Distance for each day (second check) | 12 hours | 100% | 5% | 57% |
 
 "Found the true difference" is for the 80 sets with a small or medium difference. A set without a result counts as not found.
 
-## The choice
+## Choice
 
 The chosen method is **two steps with 12 hours**.
 
 - The area model found a false difference too often. It expects that each value is independent of the value before it. But a whale continues the same movement for days, so the model is too certain.
 - The 24-hour step did not find more differences.
 
-## Test of the one-step version
+## One-Step Version
 
-The random walk fits the [humpback whales](humpback_result.md) badly in one check. For this reason, the one-step version of the model is tested with the same 180 simulated sets.
+The random walk does not fit the [humpback whales](humpback_result.md) well in one check. For this reason, the one-step version of the model is tested with the same 180 simulated sets.
 
 **The pass rule.** It was written on December 30, 2026, before the test ran.
 
@@ -81,7 +81,7 @@ The code is in [08b_test_one_step.R](../R/08b_test_one_step.R).
 
 ## Correction
 
-The test was repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The choice is the same.
+The test was repeated on December 29, 2026, after a correction of the [cleaning steps](cleaning_rules.md). The choice is the same.
 
 ## Limits
 

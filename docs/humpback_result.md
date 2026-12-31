@@ -1,12 +1,12 @@
-# Do humpback whales move differently in the feeding and migration areas?
+# Humpback Whale Results
 
-**Yes. The whales swim straighter and farther each day in the migration area.** The analysis includes 11 humpback whales of east Australia that have at least 5 days in both areas. Each whale is compared with itself.
+**Humpback whales swim straighter and farther each day in the migration area.** The analysis includes 11 humpback whales of east Australia that have at least 5 days in both areas. Each whale is compared with itself.
 
 ![Move persistence of 11 humpback whales in the two areas](../figures/humpback_comparison.png)
 
 ## Results
 
-| Measure | Feeding area | Migration area | Difference (95% interval) |
+| Measure | Feeding area | Migration area | Difference (95% confidence interval) |
 |---|---|---|---|
 | Move persistence (0 to 1) | 0.78 | 0.92 | 0.14 (0.02 to 0.26) |
 | Straightness (0 to 1) | 0.73 | 0.89 | 0.16 (0.07 to 0.26) |
@@ -16,13 +16,13 @@
 - When one whale is removed, the difference is 0.11 to 0.16.
 - The differences were calculated before the numbers were rounded.
 
-**Check with the migration area from 45 to 60°S:** the difference in move persistence is 0.19 (0.08 to 0.29), and all 11 whales have a higher value. The distance is 73 km more each day (50 to 96). The change is larger because the feeding places in the north are not included.
+**Sensitivity check with the migration area from 45 to 60°S:** the difference in move persistence is 0.19 (0.08 to 0.29), and all 11 whales have a higher value. The distance is 73 km more each day (50 to 96). The change is larger because the feeding places in the north are not included.
 
-The analysis was repeated in eight ways. The direction was the same in all eight. In one of them, the limits 5 degrees south, the difference is not clear. This test has only 4 whales.
+**Repeated analysis:** the analysis was repeated in eight ways, with other areas, other months, fewer locations and other versions of the model. The trend was the same in all eight. The test with the limits 5 degrees south has only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.
 
-## Does the model fit?
+## Model Fit
 
-The first run used the random walk, which was the version for the blue whales. It fits the humpback whales badly in two checks. For this reason, the one-step version was [tested](method_choice.md), and it is now used for all species.
+The first run used the random walk, which was the version for the blue whales. It does not fit the humpback whales well in two checks. For this reason, the one-step version was [tested](method_choice.md), and it is now used for all species.
 
 | Check of the humpback tracks | Correlated random walk | Random walk | One step |
 |---|---|---|---|
@@ -38,24 +38,26 @@ The difference with each version:
 | Random walk | 0.16 (0.06 to 0.25) | 0.25 (0.14 to 0.35) |
 | Correlated random walk | 0.07 (0.01 to 0.12) | 0.38 (0.24 to 0.52) |
 
-The direction is reliable. The size is less reliable, because it depends on the version.
+The trend is reliable. The size is less reliable, because it depends on the version.
 
-## Which species changes more?
+## Species Comparison
 
-| Measure | Blue whales | Humpback whales | Humpback minus blue (95% interval) |
+| Measure | Blue whales | Humpback whales | Humpback minus blue (95% confidence interval) |
 |---|---|---|---|
 | Move persistence | 0.07 | 0.14 | 0.07 (-0.05 to 0.20) |
 | Straightness | 0.10 | 0.16 | 0.07 (-0.05 to 0.18) |
 | Distance for each day (km) | 17 | 44 | 26 (3 to 50) |
 
-- **Path:** there is no clear difference between the species.
-- **Distance:** the humpback whales change more. The reason can be the place and not the species. These whales cross the Southern Ocean, and the blue whales stay near the coast of North America.
+A negative value in the last column indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales.
+
+- **Move persistence and straightness:** the intervals have negative and positive values, so either species can have the larger change.
+- **Distance:** all values in the interval are positive, so the change is larger for the humpback whales. The reason can be the place and not the species. These whales cross the Southern Ocean, and the blue whales stay near the coast of North America.
 
 ## Limits
 
-- 11 whales is a small number, and 8 of them were tagged off Eden in 2008.
+- 11 humpback whales are a small sample size, and 8 of them were tagged off Eden in 2008.
 - The migration area includes places where some whales feed.
-- The tags give locations only. Feeding was not measured.
+- The tags provide locations only. Feeding was not measured.
 - The two species were tracked in different oceans and years, with different tags.
 - The humpback tags sent about 6 locations each day, and the blue whale tags sent 1.5. With 1.5 locations each day, the humpback difference is 0.11 (0.06 to 0.15).
 
