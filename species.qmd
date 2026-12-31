@@ -27,7 +27,7 @@ This map shows 289 whales from 12 open datasets. Each dot is the location of one
 
 **Blue whales.** 143 whales were tracked along the west coast of North America. 24 of them had at least 5 days in their feeding area and in their migration area. @cr-blue
 
-**Humpback whales.** 50 whales were tracked from east Australia to the Antarctic. 11 of them had at least 5 days in both areas. @cr-humpback
+**Humpback whales.** 50 whales were tracked between east Australia and the Antarctic. 11 of them had at least 5 days in both areas. @cr-humpback
 
 **Distance.** Each colored dot is one whale. A dot to the right of 0 means that the whale swam farther each day during migration. @cr-distance
 
@@ -71,7 +71,7 @@ The black dots are the means. The increase was **17 km** each day for blue whale
 
 ## The result in numbers
 
-Each whale was compared with itself: the value in the migration area minus the value in the feeding area.
+Each whale was compared with itself: the value in the migration area minus the value in the feeding area. The changes were calculated before the numbers were rounded.
 
 | Mean change | Blue whales | Humpback whales | Clear difference? |
 |---|---:|---:|---|

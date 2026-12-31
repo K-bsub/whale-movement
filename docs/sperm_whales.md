@@ -12,7 +12,7 @@ The clean data has **43 sperm whales** from two places. The tracks are short, so
 ## Two types of location
 
 - **GPS:** errors are usually small.
-- **Argos:** errors are often several kilometers. For the lowest class (B), [Irvine et al. (2020)](https://doi.org/10.1186/s40317-020-00207-x) found a typical error of 10.6 km for sperm whales.
+- **Argos:** errors are often several kilometers. For the lowest class (B), [Irvine et al. (2020)](https://doi.org/10.1186/s40317-020-00207-x) found that 68% of the errors for sperm whales were smaller than 10.6 km.
 
 The two datasets from the Gulf of Mexico contain the same 17 whales. One has the GPS locations and the other has the Argos locations. They are put together into one track for each whale.
 

@@ -39,7 +39,7 @@ The [area rule](area_rule.md) is the same as before.
 **Only partly.** The [comparison with the published study](fin_study.md) gives the result. 8 of the 13 fin whales have a track part that is long enough for the model (more than 6 days and 20 or more locations). The model gives a usable result for 7 of them: 4 from California and 3 from the Gulf of California.
 
 - [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) studied blue and fin whales off the US west coast. Only the 4 whales from California are from the same area. The study probably used the same 4 whales.
-- According to [Jiménez-López et al. (2019)](https://doi.org/10.1371/journal.pone.0209324), the fin whales of the Gulf of California are probably a resident population. No tagged whale left the Gulf.
+- According to [Jiménez López et al. (2019)](https://doi.org/10.1371/journal.pone.0209324), the fin whales of the Gulf of California are probably a resident population. No tagged whale left the Gulf.
 
 ## Cleaning rules
 
@@ -92,7 +92,7 @@ The rule removes 20% of the Antarctic locations. [Andrews-Goff et al. (2022)](ht
 
 ## Data
 
-All data is free to use (CC0). The studies of Clark et al., Jiménez-López et al. and Andrews-Goff et al. were found through PubMed.
+All data is free to use (CC0). The studies of Clark et al., Jiménez López et al. and Andrews-Goff et al. were found through PubMed.
 
 - Mate BR, Palacios DM, Follett T (2019), fin whales, Gulf of California, [doi:10.5441/001/1.65h5s5p2](https://doi.org/10.5441/001/1.65h5s5p2)
 - Irvine LM, Palacios DM, Lagerquist BA, Mate BR, Follett TM (2019), California, GPS, [doi:10.5441/001/1.47h576f2](https://doi.org/10.5441/001/1.47h576f2)

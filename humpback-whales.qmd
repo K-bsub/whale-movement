@@ -23,7 +23,7 @@ Scroll down to follow the whales.
 
 :::::: {.cr-section layout="sidebar-left"}
 
-These are the paths of 50 humpback whales. Satellite tags were attached to the whales off east Australia between 2008 and 2011. Half of the tracks are shorter than 26 days, and the longest is 286 days. @cr-all
+These are the paths of 50 humpback whales. Satellite tags were attached between 2008 and 2010, to 36 whales off east Australia and to 14 whales near the Antarctic. Half of the tracks are shorter than 26 days, and the longest is 286 days. @cr-all
 
 **The migration area.** From October to December, the whales swim south from Australia. The orange dots show their locations in this area. @cr-migration
 

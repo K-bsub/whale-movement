@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-The 12 datasets of this project are cleaned, and the main comparison is done. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and short pages for the other species. The next steps are a check of the full website and version 1.0.
+The 12 datasets of this project are cleaned, and the main comparison is done. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and short pages for the other species. The next steps are a new design with an interactive map, a test with readers and version 1.0.
 
 ## Run the code
 
@@ -93,7 +93,7 @@ The first command shows the website on your computer. The second command puts it
 
 - Satellite locations can be wrong by kilometers.
 - The lines on the map are approximate paths.
-- Most of these whales were tagged off California.
+- Most of the 143 blue whales were tagged off California.
 
 ## Data source
 
