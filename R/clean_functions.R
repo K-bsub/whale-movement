@@ -70,6 +70,7 @@ filter_path <- function(d, max_speed_kmh, tolerance_km = 5) {
 
 # Speed filter for all whales
 filter_path_all <- function(locations, max_speed_kmh, tolerance_km = 5) {
+  if (nrow(locations) == 0) return(locations)
   locations |>
     arrange(whale_id, time) |>
     group_split(whale_id) |>

@@ -51,3 +51,21 @@ add_humpback_area <- function(d, rule = humpback_rule, move_south = 0, move_mont
     d$month %in% move_months(rule$mig_months, move_month)
   mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
 }
+
+# ---- Pygmy blue whales of west Australia (docs/pygmy_and_right_whales.md) ----
+
+# This rule is a proposal. Latitudes are in degrees south.
+pygmy_rule <- list(
+  feed_north = 31, feed_south = 36, feed_months = 3:5,
+  mig_north = 10, mig_south = 31, mig_months = 4:6
+)
+
+# "move_south" moves the limit between the two areas
+add_pygmy_area <- function(d, rule = pygmy_rule, move_south = 0, move_month = 0) {
+  south <- -d$lat
+  feeding <- south >= rule$feed_north + move_south & south < rule$feed_south &
+    d$month %in% move_months(rule$feed_months, move_month)
+  migration <- south >= rule$mig_north & south < rule$mig_south + move_south &
+    d$month %in% move_months(rule$mig_months, move_month)
+  mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
+}
