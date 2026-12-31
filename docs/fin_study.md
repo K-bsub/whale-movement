@@ -1,6 +1,6 @@
 # Do the fin whales agree with the published study?
 
-**The check is too weak to confirm the study.** Nothing disagrees with it, but only 4 fin whales can be compared. The study probably used the same 4 whales, so this is a check of the method and gives no independent evidence.
+**The check is too weak to confirm the study.** Nothing disagrees with it, but only 4 fin whales can be compared. The same 4 whales are in the data of the study, so this is a check of the method and gives no independent evidence.
 
 The study is [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9), found through PubMed. It used 97 fin whales and 171 blue whales off the west coast of North America.
 
@@ -8,13 +8,14 @@ The study is [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9),
 
 ## Are they the same whales?
 
-**Probably yes.** The study does not give a list of the tags, but three facts support this:
+**Yes.** The study does not give a list of the tag numbers, but the counts of the tags agree:
 
-- Both datasets have fin whales from the tagging groups 2014CA and 2015CA. The same research group tagged them.
-- The study needed a track part longer than 6 days. The 4 fin whales of this project have such a part.
-- For these groups, the study has a very large variation in the number of locations each day. This fits tags that also send GPS locations, such as the tags in this project.
+- The study names a [dataset](https://doi.org/10.24431/rw1k463) as its source for 2014 to 2017. Its description says that 5 fin whales in California had tags with GPS, 3 in 2014 and 2 in 2015. This project has the same numbers of whales with GPS tags, from the same research group.
+- The research group tagged 6 fin whales in 2014. The study also has 6 tracks for the group 2014CA, so no fin whale is missing.
+- In 2015, the group tagged 11 fin whales and 1 hybrid of a blue and a fin whale. The study has 12 tracks for the group 2015CA, so the hybrid is probably included and no fin whale is missing.
+- The study used track parts longer than 6 days. The 4 fin whales of this project have such a part.
 
-The 8 blue whales of the same years are probably also in the study.
+The 8 blue whales have GPS tags from the same dataset. The study has fewer blue whale tracks than tags for these years, so the 8 whales are probably in the study.
 
 ## Is the model comparable?
 

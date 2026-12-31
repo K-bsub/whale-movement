@@ -19,7 +19,7 @@ website:
   description: "Open satellite tracking data shows how whales move."
   site-url: https://k-bsub.github.io/whale-movement/
   open-graph:
-    image: figures/blue_ne_pacific_tracks.png
+    image: website/story/species_all.png
   navbar:
     search: false
     pinned: true

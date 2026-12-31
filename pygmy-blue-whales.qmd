@@ -1,5 +1,5 @@
 ---
-title: "Where do pygmy blue whales go?"
+title: "Pygmy Blue Whales"
 pagetitle: "Pygmy blue whales"
 description-meta: "Maps and simple measures of 24 pygmy blue whales that were tracked off Australia."
 format:
@@ -16,14 +16,14 @@ format:
 ---
 
 ::: {.lead}
-Pygmy blue whales are a smaller type of blue whale. Satellite tags show the paths of 24 of them. Some swam from Australia to Indonesia.
+Pygmy blue whales are a smaller type of blue whale. Satellite tags show the tracks of 24 of them. Some swam from Australia to Indonesia.
 :::
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
-These are the paths of 24 pygmy blue whales. They were tracked between 2009 and 2016. Half of the tracks are shorter than 50 days, and the longest is 384 days. @cr-all
+These are the tracks of 24 pygmy blue whales. They were tracked between 2009 and 2016. Half of the tracks are shorter than 50 days, and the longest is 384 days. @cr-all
 
 **The feeding areas.** The whales were near Perth in March and April, and off south Australia from January to July. The blue dots show their locations in these areas. @cr-feeding
 
@@ -33,28 +33,28 @@ These are the paths of 24 pygmy blue whales. They were tracked between 2009 and 
 
 **Distance.** Each dot is one whale. The mean distance was **35 km each day**. The lowest mean was 17 km and the highest was 69 km. This was measured for the 15 whales with enough locations. @cr-day
 
-**Does their movement change when they migrate?** Only 5 whales had enough days in both areas, so the result is weak. For this reason, each whale is shown and no mean was calculated. @cr-straightness
+**Feeding and migration.** Only 5 whales had enough days in both areas. This sample size is too small to calculate a mean, so the chart shows each whale. @cr-straightness
 
 **Straightness** compares the direct distance over 3 days with the length of the path. It was higher in the migration area for all 5 whales. @cr-straightness
 
 **Distance each day** was higher in the migration area for 4 of the 5 whales. @cr-distance
 
-**Move persistence** is a number from 0 to 1. A high number means that the whale swims straight. It was clearly higher in the migration area for only 2 of the 5 whales. @cr-persistence
+**Move persistence** is a number from 0 to 1. A high number indicates that the whale swims straight. It was higher in the migration area for 2 of the 5 whales, lower for 2 and almost equal for 1. @cr-persistence
 
 ::: {#cr-all}
-![](website/story/pygmy_all.png){fig-alt="Map of Australia and Indonesia. The paths go from south Australia along west Australia to the south and east of Indonesia."}
+![](website/story/pygmy_all.png){fig-alt="Map of Australia and Indonesia. The tracks go from south Australia along west Australia to the south and east of Indonesia."}
 :::
 
 ::: {#cr-feeding}
-![](website/story/pygmy_feeding.png){fig-alt="The same map with blue dots off south Australia and near Perth. The other paths are gray."}
+![](website/story/pygmy_feeding.png){fig-alt="The same map with blue dots off south Australia and near Perth. The other tracks are gray."}
 :::
 
 ::: {#cr-migration}
-![](website/story/pygmy_migration.png){fig-alt="The same map with orange dots along west Australia, from the south to the water near Indonesia. The other paths are gray."}
+![](website/story/pygmy_migration.png){fig-alt="The same map with orange dots along west Australia, from the south to the water near Indonesia. The other tracks are gray."}
 :::
 
 ::: {#cr-indonesia}
-![](website/story/pygmy_indonesia.png){fig-alt="The same map with the paths of 5 whales in light blue. They go along west Australia to Indonesia."}
+![](website/story/pygmy_indonesia.png){fig-alt="The same map with the tracks of 5 whales in light blue. They go along west Australia to Indonesia."}
 :::
 
 ::: {#cr-day}
@@ -70,34 +70,35 @@ These are the paths of 24 pygmy blue whales. They were tracked between 2009 and 
 :::
 
 ::: {#cr-persistence}
-![](website/story/pygmy_persistence.png){fig-alt="Chart with one row for each of 5 whales. Move persistence is clearly higher in the migration area for 2 of them, almost equal for 1 and lower for 2."}
+![](website/story/pygmy_persistence.png){fig-alt="Chart with one row for each of 5 whales. Move persistence is higher in the migration area for 2 of them, almost equal for 1 and lower for 2."}
 :::
 
 ::::::
 
-## Explore the map
+## Explore the Map
 
-Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map. The numbers of the whales are the same as in the charts.
+Zoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map. The numbers of the whales are the same as in the charts.
 
 ```{=html}
 <div class="whale-map" data-tracks="pygmy" data-whales="24 pygmy blue whales" data-view="-45,100,0,150"></div>
 <script src="website/map/whale-map.js"></script>
 ```
 
-## How was the distance measured?
+## Distance Measurement
 
 The distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 5 whales with both areas, the distance comes from the path that the model estimated.
 
 ## Limits
 
+- 5 whales are a small sample size for the comparison of feeding and migration.
 - Most tags stopped before the whales left the feeding area.
 - One of the 5 whales stayed near 30°S and probably did not start its migration.
-- Some locations are wrong. One location is far inside Australia.
-- The tags give locations only. They do not measure feeding.
+- Some locations are inaccurate. One location is far inside Australia.
+- The tags provide locations only. They do not measure feeding.
 
-## Data and methods
+## Data and Methods
 
-The data is free to use (CC BY 4.0). Bad locations were removed for this project.
+The data is free to use (CC BY 4.0). The data was cleaned before the maps were made.
 
 - **Methods:** [data and areas](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md) and [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_result.md)
 - **Feeding places and months:** Double et al. (2014), <https://doi.org/10.1371/journal.pone.0093578>, and Möller et al. (2020), <https://doi.org/10.1038/s41598-020-78143-2>

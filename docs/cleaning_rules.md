@@ -1,6 +1,6 @@
-# Cleaning rules for the blue whale data
+# Data cleaning for the blue whales
 
-Satellite tags send locations through the Argos system. Some of these locations are wrong. Four rules remove the bad locations. The rules run in this order.
+Satellite tags send locations through the Argos system. Some of these locations are inaccurate. Four cleaning steps remove the most inaccurate locations. The steps run in this order.
 
 | Step | Locations removed | Locations left |
 |---|---:|---:|
@@ -14,7 +14,7 @@ All 143 whales stay in the data.
 
 ## 1. Remove owner outliers
 
-The data owners marked some locations as wrong. These locations are removed because the owners know the data best.
+The data owners marked some locations as outliers. These locations are removed because the owners know the data best.
 
 ## 2. Remove class Z
 

@@ -1,5 +1,5 @@
 ---
-title: "Where do southern right whales go?"
+title: "Southern Right Whales"
 pagetitle: "Southern right whales"
 description-meta: "Maps and simple measures of 6 southern right whales that were tracked near Australia and New Zealand."
 format:
@@ -16,14 +16,14 @@ format:
 ---
 
 ::: {.lead}
-Satellite tags show the paths of 6 southern right whales. The whales left the coast in different directions, and one went as far as 3,950 km from its first location.
+Satellite tags show the tracks of 6 southern right whales. The whales left the coast in different directions, and one went as far as 3,950 km from its first location.
 :::
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
-These are the paths of 6 southern right whales, tracked between 2009 and 2014. The white dots show the first locations. A gap of more than 3 days has no line. @cr-all
+These are the tracks of 6 southern right whales, tracked between 2009 and 2014. The white dots show the first locations. The track is not shown for gaps of more than 3 days. @cr-all
 
 **Auckland Islands, south of New Zealand.** 2 whales stayed near the islands for more than two months in 2009. Then they swam west to the ocean south of Australia. @cr-auckland
 
@@ -34,19 +34,19 @@ These are the paths of 6 southern right whales, tracked between 2009 and 2014. T
 **Farthest distance.** Each dot is one whale. The farthest distances from the first location go from 520 to 3,953 km. The text next to each dot shows the length of the track and the place. @cr-farthest
 
 ::: {#cr-all}
-![](website/story/right_all.png){fig-alt="Map of the ocean south of Australia and New Zealand. Paths start at the Auckland Islands, Head of Bight and Tasmania. They go west and south."}
+![](website/story/right_all.png){fig-alt="Map of the ocean south of Australia and New Zealand. Tracks start at the Auckland Islands, Head of Bight and Tasmania. They go west and south."}
 :::
 
 ::: {#cr-auckland}
-![](website/story/right_auckland.png){fig-alt="The same map with 2 paths in color. They go from the Auckland Islands to the west."}
+![](website/story/right_auckland.png){fig-alt="The same map with 2 tracks in color. They go from the Auckland Islands to the west."}
 :::
 
 ::: {#cr-bight}
-![](website/story/right_bight.png){fig-alt="The same map with 3 paths in color. They go from Head of Bight to the south and west."}
+![](website/story/right_bight.png){fig-alt="The same map with 3 tracks in color. They go from Head of Bight to the south and west."}
 :::
 
 ::: {#cr-tasmania}
-![](website/story/right_tasmania.png){fig-alt="The same map with 1 path in color. It goes from Tasmania to the Antarctic."}
+![](website/story/right_tasmania.png){fig-alt="The same map with 1 track in color. It goes from Tasmania to the Antarctic."}
 :::
 
 ::: {#cr-farthest}
@@ -55,28 +55,28 @@ These are the paths of 6 southern right whales, tracked between 2009 and 2014. T
 
 ::::::
 
-## Explore the map
+## Explore the Map
 
-Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.
+Zoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map.
 
 ```{=html}
 <div class="whale-map" data-tracks="right" data-whales="6 southern right whales" data-view="-68,95,-28,178"></div>
 <script src="website/map/whale-map.js"></script>
 ```
 
-## How far do they swim each day?
+## Daily Distance
 
-This could be measured for only 2 whales. It was 40 km and 45 km.
+The distance could be measured for only 2 whales. The means were 40 km and 45 km each day.
 
 ## Limits
 
-- 6 whales cannot show where all southern right whales go.
+- 6 southern right whales are a small sample size.
 - The tracks have gaps. The path in a gap is not known.
 - These whales have [several possible feeding places](https://doi.org/10.1371/journal.pone.0231577), from southwest Australia to the Antarctic. For this reason, no feeding area was set, and the whales are not part of the comparison of feeding and migration.
 
-## Data and methods
+## Data and Methods
 
-The data is free to use (CC BY 4.0). Bad locations were removed for this project.
+The data is free to use (CC BY 4.0). The data was cleaned before the maps were made.
 
 - **Methods:** [southern right whale data](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md)
 - Andrews-Goff V, Double M, McKay A, Bailleul F (2019). Australian Antarctic Data Centre. <https://doi.org/10.26179/5d37c13fe2ff4>

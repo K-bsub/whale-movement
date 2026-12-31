@@ -50,8 +50,8 @@ p <- ggplot() +
            ylim = box[c("ymin", "ymax")] + c(-pad, pad), expand = FALSE) +
   labs(
     title = "Satellite tracking of 143 blue whales, 1993-2008",
-    subtitle = paste("Blue lines: cleaned tracks. White dots: tagging positions.",
-                     "The lines are approximate paths."),
+    subtitle = paste("Blue: cleaned tracks. White dots: tagging positions.",
+                     "The tracks are approximate."),
     caption = paste("Data: Mate et al. (2019), Movebank Data Repository,",
                     "doi:10.5441/001/1.5ph88fk2 (CC0). Land: Natural Earth.")
   ) +

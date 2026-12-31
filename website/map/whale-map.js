@@ -12,7 +12,7 @@
     <ul class="map-key" aria-label="Colors of the map"></ul>`;
   const controls = box.querySelector(".map-controls"), mapBox = box.querySelector("#map");
   const facts = box.querySelector("#whale-facts"), key = box.querySelector(".map-key");
-  mapBox.setAttribute("aria-label", "Interactive map of the paths of " + allWhales);
+  mapBox.setAttribute("aria-label", "Interactive map of the tracks of " + allWhales);
 
   const addList = (id, label, first) => {
     const name = Object.assign(document.createElement("label"), { htmlFor: id, textContent: label });
@@ -130,7 +130,7 @@
         w.line.setStyle(picked ? { color: "#a9c4d9", weight: 1, opacity: 0.22 } : calm(w));
       });
       if (!picked) {
-        facts.textContent = "The lines are approximate paths. Select a line or use the list to see one whale.";
+        facts.textContent = "The tracks are approximate. Select a track or use the list to see one whale.";
         if (move) chosen ? map.fitBounds(all.getBounds().pad(0.1), { maxZoom: 7 }) : map.fitBounds(home);
         return;
       }

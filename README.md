@@ -6,11 +6,11 @@ This project uses open satellite tracking data to compare how whale species move
 
 **Main question:** How much do blue and humpback whales change their movement between migration and feeding areas?
 
-![Satellite tracking of 143 blue whales](figures/blue_ne_pacific_tracks.png)
+![Map of 289 whales from 12 open datasets](website/story/species_all.png)
 
 ## Status
 
-The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and short pages for the other species. The next steps are a test on a phone, a test with readers and version 1.0.
+The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for blue whales and short pages for the other species. The next steps are a test with readers and version 1.0.
 
 ## Run the code
 
@@ -27,7 +27,7 @@ install.packages("rnaturalearthhires", repos = "https://ropensci.r-universe.dev"
 install.packages(c("aniMotum", "mpmm"), repos = c("https://ianjonsen.r-universe.dev", "https://cloud.r-project.org"))
 
 source("R/01_download.R")    # download the data and check the files
-source("R/02_clean_blue.R")  # remove bad locations
+source("R/02_clean_blue.R")  # clean the blue whale tracks
 source("R/03_map_blue.R")    # draw the map
 source("R/04_tracks_and_areas.R")  # find suitable tracks and set the areas
 source("R/05_model_five_whales.R") # test the movement model on 5 whales
@@ -92,8 +92,8 @@ The first command shows the website on your computer. The second command puts it
 
 ## Limits
 
-- Satellite locations can be wrong by kilometers.
-- The lines on the map are approximate paths.
+- Satellite locations can be inaccurate by kilometers.
+- The tracks are approximate.
 - Most of the 143 blue whales were tagged off California.
 
 ## Data source
