@@ -10,7 +10,7 @@
 library(readr)
 source("R/model_functions.R")
 
-chosen_version <- "rw, two steps"
+source("R/model_version.R")
 read_locations <- function(file) {
   read_csv(file, show_col_types = FALSE, col_types = cols(whale_id = "c", argos_class = "c"))
 }

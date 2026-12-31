@@ -14,6 +14,7 @@ library(patchwork)
 source("R/font.R")
 source("R/area_functions.R")
 source("R/comparison_functions.R")
+source("R/model_version.R")
 
 min_area_days <- 5  # a whale needs this number of days in each area
 
@@ -29,7 +30,7 @@ estimates$x <- km[, 1]
 estimates$y <- km[, 2]
 
 # Get the estimates of the whales with enough days in both areas
-select_whales <- function(version = "rw, two steps", minimum = 20, move_lat = 0, move_month = 0) {
+select_whales <- function(version = chosen_version, minimum = 20, move_lat = 0, move_month = 0) {
   usable <- checks$id[checks$version == version & checks$usable & checks$locations >= minimum]
   whales <- add_area(filter(locations, id %in% usable), rule, move_lat, move_month) |>
     group_by(whale_id) |>
@@ -46,7 +47,7 @@ tests <- list(
   "Minimum of 10 locations" = list(minimum = 10),
   "Minimum of 30 locations" = list(minimum = 30),
   "Correlated random walk" = list(version = "crw, two steps"),
-  "One-step model" = list(version = "mp, one step"),
+  "Random walk" = list(version = "rw, two steps"),
   "Limits 5 degrees north" = list(move_lat = 5),
   "Limits 5 degrees south" = list(move_lat = -5),
   "Months 1 month earlier" = list(move_month = -1),
@@ -128,7 +129,7 @@ right <- ggplot(repeats, aes(-difference, label, colour = main)) +
 
 figure <- left + right + plot_layout(widths = c(1, 1.1)) +
   plot_annotation(
-    title = "Blue whales swim straighter in the migration area",
+    title = "Movement of blue whales in the feeding and migration areas",
     subtitle = "A higher move persistence means a straighter path. The number of whales is in brackets.",
     caption = "Data: Mate et al. (2019), doi:10.5441/001/1.5ph88fk2 (CC0).",
     theme = theme(

@@ -50,7 +50,7 @@ A [study of two Antarctic blue whales](https://doi.org/10.3897/bdj.10.e94228) re
 
 Most of the removed locations have class B, the class with the largest errors.
 
-**Test of the 5 km:** the blue whale analysis was repeated with 15 km. The rule then removes 990 locations. The [main result](blue_result.md) is almost the same. But with the correlated random walk, one of the repeated analyses, the difference is then not clear.
+**Test of the 5 km:** the blue whale analysis was repeated with 15 km. The rule then removes 990 locations. The [main result](blue_result.md) is almost the same. But with the correlated random walk, one of the repeated analyses, the difference is then not clear. This test used the random walk, the first version of the model.
 
 ![Locations removed by each speed limit](../figures/speed_limit_comparison.png)
 

@@ -14,6 +14,7 @@ library(patchwork)
 source("R/font.R")
 source("R/area_functions.R")
 source("R/comparison_functions.R")
+source("R/model_version.R")
 
 min_area_days <- 5  # a whale needs this number of days in each area
 
@@ -30,7 +31,7 @@ estimates$x <- km[, 1]
 estimates$y <- km[, 2]
 
 # Get the estimates of the whales with enough days in both areas
-select_whales <- function(version = "rw, two steps", tracks = "all locations", area_rule = humpback_rule,
+select_whales <- function(version = chosen_version, tracks = "all locations", area_rule = humpback_rule,
                           move_south = 0, move_month = 0, whales = NULL) {
   usable <- checks$id[checks$version == version & checks$tracks == tracks & checks$usable]
   days <- add_humpback_area(filter(locations, id %in% usable), area_rule, move_south, move_month) |>
@@ -50,7 +51,7 @@ tests <- list(
   "Check: migration from 45\u00b0S" = list(area_rule = humpback_check_rule),
   "Fewer locations each day" = list(tracks = "thin"),
   "Correlated random walk" = list(version = "crw, two steps"),
-  "One-step model" = list(version = "mp, one step"),
+  "Random walk" = list(version = "rw, two steps"),
   "Limits 5 degrees north" = list(move_south = -5),
   "Limits 5 degrees south" = list(move_south = 5),
   "Months 1 month earlier" = list(move_month = -1),

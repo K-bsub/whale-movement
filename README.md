@@ -36,6 +36,7 @@ source("R/06b_simulate_tracks.R")   # test the versions on simulated tracks
 source("R/06c_check_residuals.R")   # check the residuals
 source("R/07_final_estimates.R")    # save the estimates of the chosen version
 source("R/08_test_methods.R")       # test how to measure a difference (about 45 minutes, optional)
+source("R/08b_test_one_step.R")     # test the one-step version of the model (about 25 minutes, optional)
 source("R/09_compare_areas.R")      # compare the feeding and migration areas
 source("R/10_compare_studies.R")    # calculate numbers to compare with published studies
 source("R/11_story_figures.R")      # draw the maps and charts of the blue whale story
@@ -63,7 +64,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 
 - **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale data](docs/sperm_whales.md).
 - **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md).
-- **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md) and the [first humpback whale result](docs/humpback_result.md), which is not final.
+- **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md) and the [humpback whale result](docs/humpback_result.md). They also swim straighter and farther each day in the migration area.
 
 ## Build the website
 

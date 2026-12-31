@@ -6,7 +6,7 @@
 library(dplyr)
 library(readr)
 
-chosen_version <- "rw, two steps"
+source("R/model_version.R")
 minimum_locations <- 20  # our choice. We repeat the comparison of areas with 10 and 30.
 
 usable_parts <- read_csv("data/processed/blue_model_checks.csv", show_col_types = FALSE) |>

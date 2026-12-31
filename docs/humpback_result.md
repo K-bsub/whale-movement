@@ -2,28 +2,27 @@
 
 **Yes. The whales swim straighter and farther each day in the migration area.** The analysis includes 11 humpback whales of east Australia that have at least 5 days in both areas. Each whale is compared with itself.
 
-**Status:** this result is not final. One check of the model is bad, so the size of the change in move persistence is uncertain.
-
 ![Move persistence of 11 humpback whales in the two areas](../figures/humpback_comparison.png)
 
 ## Results
 
 | Measure | Feeding area | Migration area | Difference (95% interval) |
 |---|---|---|---|
-| Move persistence (0 to 1) | 0.56 | 0.81 | 0.25 (0.14 to 0.35) |
-| Straightness (0 to 1) | 0.76 | 0.90 | 0.14 (0.05 to 0.23) |
-| Distance for each day (km) | 42 | 87 | 45 (26 to 64) |
+| Move persistence (0 to 1) | 0.78 | 0.92 | 0.14 (0.02 to 0.26) |
+| Straightness (0 to 1) | 0.73 | 0.89 | 0.16 (0.07 to 0.26) |
+| Distance for each day (km) | 44 | 87 | 44 (24 to 63) |
 
-- All 11 whales had a higher move persistence in the migration area. In one of them, the difference is almost zero.
-- The result does not depend on one whale. When one whale is removed, the difference is 0.21 to 0.27.
+- 9 of the 11 whales had a higher move persistence in the migration area. The change is large in 4 whales and small in the others.
+- When one whale is removed, the difference is 0.11 to 0.16.
+- The differences were calculated before the numbers were rounded.
 
-**Check with the migration area from 45 to 60°S:** the difference in move persistence is 0.29 (0.19 to 0.40). The distance is 75 km more each day (52 to 97). The change is larger because the feeding places in the north are not included.
+**Check with the migration area from 45 to 60°S:** the difference in move persistence is 0.19 (0.08 to 0.29), and all 11 whales have a higher value. The distance is 73 km more each day (50 to 96). The change is larger because the feeding places in the north are not included.
 
-The analysis was repeated in eight ways. The direction was the same in all eight, and no interval for move persistence includes zero.
+The analysis was repeated in eight ways. The direction was the same in all eight. In one of them, the limits 5 degrees south, the difference is not clear. This test has only 4 whales.
 
 ## Does the model fit?
 
-The version of the model is the same as for the blue whales: the random walk with two steps.
+The first run used the random walk, which was the version for the blue whales. It fits the humpback whales badly in two checks. For this reason, the one-step version was [tested](method_choice.md), and it is now used for all species.
 
 | Check of the humpback tracks | Correlated random walk | Random walk | One step |
 |---|---|---|---|
@@ -31,27 +30,23 @@ The version of the model is the same as for the blue whales: the random walk wit
 | Lowest AICc (40 parts) | 0 | 9 | 31 |
 | Residuals are good (parts with 20 to 200 locations) | 76% | 24% | 75% |
 
-- **Good:** all track parts give a usable result. The estimated track is usually 2 km from the good locations (class 2 or 3).
-- **Bad:** the residuals follow a pattern in most parts. For the blue whales, 80% of the parts were good. Example: when a whale swims in one direction for many days, the random walk does not expect this.
-- **The number of locations is not the reason.** The humpback tags sent about 6 locations each day, and the blue whale tags sent 1.5. With 1.5 locations each day, the residuals of the humpback whales were good in only 11% of the parts.
-
 The difference with each version:
 
 | Version | Blue whales | Humpback whales |
 |---|---|---|
-| Random walk (main) | 0.16 (0.06 to 0.25) | 0.25 (0.14 to 0.35) |
+| **One step (main)** | **0.07 (0.02 to 0.12)** | **0.14 (0.02 to 0.26)** |
+| Random walk | 0.16 (0.06 to 0.25) | 0.25 (0.14 to 0.35) |
 | Correlated random walk | 0.07 (0.01 to 0.12) | 0.38 (0.24 to 0.52) |
-| One step | 0.07 (0.02 to 0.12) | 0.14 (0.02 to 0.26) |
 
-The direction is reliable. The size is not, because it depends on the version.
+The direction is reliable. The size is less reliable, because it depends on the version.
 
 ## Which species changes more?
 
 | Measure | Blue whales | Humpback whales | Humpback minus blue (95% interval) |
 |---|---|---|---|
-| Move persistence | 0.16 | 0.25 | 0.09 (-0.04 to 0.23) |
-| Straightness | 0.14 | 0.14 | 0.00 (-0.11 to 0.12) |
-| Distance for each day (km) | 19 | 45 | 26 (4 to 48) |
+| Move persistence | 0.07 | 0.14 | 0.07 (-0.05 to 0.20) |
+| Straightness | 0.10 | 0.16 | 0.07 (-0.05 to 0.18) |
+| Distance for each day (km) | 17 | 44 | 26 (3 to 50) |
 
 - **Path:** there is no clear difference between the species.
 - **Distance:** the humpback whales change more. The reason can be the place and not the species. These whales cross the Southern Ocean, and the blue whales stay near the coast of North America.
@@ -62,6 +57,7 @@ The direction is reliable. The size is not, because it depends on the version.
 - The migration area includes places where some whales feed.
 - The tags give locations only. Feeding was not measured.
 - The two species were tracked in different oceans and years, with different tags.
+- The humpback tags sent about 6 locations each day, and the blue whale tags sent 1.5. With 1.5 locations each day, the humpback difference is 0.11 (0.06 to 0.15).
 
 ## Methods
 

@@ -4,15 +4,15 @@
 
 ## The result
 
-25 blue whales swim straighter and farther each day in the migration area than in the feeding area ([details](blue_result.md)).
+24 blue whales swim straighter and farther each day in the migration area than in the feeding area ([details](blue_result.md)).
 
 ## Studies of the same population
 
 These studies used tags from the same research group. This project uses the published data of Bailey et al. (2009), with the tags of 2008 added.
 
-| Study | Tagging years | Whales of this project (of 25) from the same years | What they found | Agrees? |
+| Study | Tagging years | Whales of this project (of 24) from the same years | What they found | Agrees? |
 |---|---|---|---|---|
-| Bailey et al. (2009) | 1993 to 2007 | 20 | Whales travelled a mostly direct route south. They also searched off Baja California. | Yes |
+| Bailey et al. (2009) | 1993 to 2007 | 19 | Whales travelled a mostly direct route south. They also searched off Baja California. | Yes |
 | Palacios et al. (2019) | 1998 to 2008 | 21 | Whales off the US west coast travelled a mean of 40 km each day from July to November. | Yes, 37 km in this project |
 | Irvine et al. (2025) | 1998 to 2017 | 21 | Move persistence was lowest near the coast in the north. It was lower when whales made more feeding dives. | Yes |
 
@@ -24,25 +24,25 @@ The distance was calculated from one location for each day, as in Palacios et al
 
 | July to November, US west coast | Palacios et al. | This project |
 |---|---|---|
-| Whales | 72 | 63 |
+| Whales | 72 | 58 |
 | Mean distance for each day | 39.9 km | 37.2 km |
-| Middle distance for each day | 25.7 km | 23.7 km |
+| Middle distance for each day | 25.7 km | 22.8 km |
 
-All locations north of 32 degrees were used, so the two areas are similar but not identical. The values in the [main result](blue_result.md) are higher because they come from two locations for each day and only from the 25 whales.
+All locations north of 32 degrees were used, so the two areas are similar but not identical. The values in the [main result](blue_result.md) are higher because they come from two locations for each day and only from the 24 whales.
 
 ### Move persistence from south to north
 
 | Latitude | Whales | Move persistence |
 |---|---|---|
-| 22 to 25 (southern Baja California) | 23 | 0.63 |
-| 25 to 28 | 27 | 0.69 |
-| 28 to 32 (northern Baja California) | 36 | 0.62 |
-| 32 to 35 (southern California) | 61 | 0.45 |
-| 35 to 40 (central California) | 40 | 0.55 |
-| 40 to 49 (northern California to Washington) | 18 | 0.51 |
+| 22 to 25 (southern Baja California) | 22 | 0.89 |
+| 25 to 28 | 24 | 0.90 |
+| 28 to 32 (northern Baja California) | 33 | 0.90 |
+| 32 to 35 (southern California) | 56 | 0.81 |
+| 35 to 40 (central California) | 38 | 0.86 |
+| 40 to 49 (northern California to Washington) | 17 | 0.81 |
 
 - The values are lower north of 32 degrees. Irvine et al. found the same pattern.
-- Between October and December, move persistence was 0.73 at 25 to 28 degrees. It was lower to the north (0.62) and to the south (0.61). Bailey et al. found search movement in these two places, but mainly in winter and spring. The difference is small and was not tested.
+- Between October and December, move persistence was 0.95 at 25 to 28 degrees. It was lower to the north (0.89) and to the south (0.90). Bailey et al. found search movement in these two places, but mainly in winter and spring. The difference is small and was not tested.
 
 ## Studies of other whales
 
@@ -65,7 +65,7 @@ These whales are pygmy blue whales, a different subspecies near Australia. None 
 
 ## New data
 
-Blue whales that were tagged off California in 2014 and 2015 cannot repeat the comparison. Their tracks end in August, before the migration months. In the feeding area, no clear difference from the older whales was found ([details](fin_and_blue_whales.md)).
+Blue whales that were tagged off California in 2014 and 2015 cannot repeat the comparison. Their tracks end in August, before the migration months. In the feeding area, they swim a similar distance each day as the older whales. For move persistence, the result depends on the type of tag ([details](fin_and_blue_whales.md)).
 
 ## Sources
 

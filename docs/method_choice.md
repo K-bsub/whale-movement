@@ -32,6 +32,8 @@ This rule was written before the test and before the real whales were compared.
 
 ## Results
 
+These results are for the random walk, which was the first version of the model.
+
 | Method | Time step | Gave a result | Found a false difference | Found the true difference |
 |---|---|---|---|---|
 | **Two steps** | **12 hours** | **100%** | **3%** | **64%** |
@@ -64,14 +66,27 @@ The random walk fits the [humpback whales](humpback_result.md) badly in one chec
 
 The test also reports how often the one-step version finds the true difference. This number is not in the pass rule.
 
+**The result: pass.**
+
+| Version | Gave a result | Found a false difference | Found the true difference |
+|---|---|---|---|
+| Random walk | 100% | 3% | 64% |
+| **One step** | **100%** | **2%** | **49%** |
+
+- The one-step version is now used for all species.
+- **It is less sensitive.** It finds a true difference less often than the random walk. If it finds no difference, a real difference can still exist.
+- 89% of the simulated track parts were usable.
+
+The code is in [08b_test_one_step.R](../R/08b_test_one_step.R).
+
 ## Correction
 
 The test was repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The choice is the same.
 
 ## Limits
 
-- The method finds a small difference (about 0.09) in 38% of the sets and a medium difference (about 0.21) in 90%. If no difference is found, a small difference can still exist.
-- The measured difference is about 45% of the true difference in the simulation.
+- With the one-step version, the method finds a small difference (about 0.09) in 22% of the sets and a medium difference (about 0.21) in 75%. If no difference is found, a small difference can still exist.
+- The measured difference is about 10% of the true difference in the simulation with the one-step version, and about 45% with the random walk.
 - The simulated whales are simpler than real whales.
 
 ## Sources

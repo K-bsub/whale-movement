@@ -11,7 +11,8 @@ source("R/area_functions.R")
 source("R/model_functions.R")
 source("R/comparison_functions.R")
 
-version <- "rw, two steps"
+source("R/model_version.R")
+version <- chosen_version
 min_area_days <- 5
 
 # Run the model on each track part of a clean dataset

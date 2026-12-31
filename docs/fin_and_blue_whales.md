@@ -24,14 +24,15 @@ The [area rule](area_rule.md) is the same as before.
 
 | Feeding area, July and August | Whales | Move persistence | Distance each day |
 |---|---:|---:|---:|
-| Older whales, 1994 to 2008 | 37 | 0.48 | 51 km |
-| New whales, 2014 to 2015 | 8 | 0.54 | 56 km |
-| New whales, Argos locations only | 7 | 0.47 | 60 km |
+| Older whales, 1994 to 2008 | 34 | 0.80 | 55 km |
+| New whales, 2014 to 2015 | 8 | 0.76 | 57 km |
+| New whales, Argos locations only | 8 | 0.61 | 59 km |
 
-- **No clear difference was found.** The new whales have a move persistence that is 0.06 higher, with a 95% interval from 0.07 lower to 0.18 higher.
-- With 8 whales, this test is weak. A difference as large as the main result (0.16) is still possible.
-- The Argos row shows that the type of tag also changes the value.
-- The 25 whales of the main result have 0.43 and 49 km, but from July to October.
+- **Distance:** no clear difference was found.
+- **Move persistence:** with all locations, no clear difference was found. The new whales are 0.04 lower, with a 95% interval from 0.14 lower to 0.06 higher.
+- **With Argos locations only, the new whales are clearly lower:** 0.19 lower (0.08 to 0.29). The older tags also used Argos, but they sent fewer locations each day. The reason is not known. It can be the tags, the years or the whales.
+- Thus this test does not confirm the values of the older whales. With 8 whales, it is also weak.
+- The 24 whales of the main result have 0.80 and 48 km, but from July to October.
 
 ## Can the fin whales test the method?
 
@@ -77,7 +78,7 @@ The bold numbers show the chosen limits.
 
 - With 25 km/h, 32 fin whale locations return (12 in the Gulf of California, 20 off California).
 - These locations are not always correct. An Argos error can also look like a high speed.
-- **The model results change little.** Move persistence changes by 0.05 or less for each whale between 15 and 25 km/h.
+- **The model results change little.** Move persistence changes by 0.06 or less between 15 and 25 km/h. One more whale gives a usable result only with 15 km/h.
 - In the GPS data, no fin whale was faster than 12 km/h in steps of 15 minutes or more.
 - The other steps do not use the speed of blue whales. The 5 km allowance is for Argos errors, which come from the tag.
 

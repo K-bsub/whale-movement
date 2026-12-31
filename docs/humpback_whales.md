@@ -76,7 +76,7 @@ Other studies used 18 km/h ([Derville et al. 2020](https://doi.org/10.1038/s4159
 
 ## Limits
 
-- 11 whales is a small number. The blue whale result has 25.
+- 11 whales is a small number. The blue whale result has 24.
 - 8 of the 11 whales were tagged off Eden in 2008.
 - One of the 11 whales has only 5 days in the feeding area.
 - Some whales feed in the migration area. The measured difference can be too small.

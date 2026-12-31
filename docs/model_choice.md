@@ -2,7 +2,7 @@
 
 The model estimates one location every 12 hours and a value of **move persistence** from 0 to 1. A whale that swims straight has a value near 1. A whale that turns often has a lower value.
 
-Three versions were compared on all suitable blue whale tracks. The version was chosen before feeding was compared with migration.
+Three versions were compared on all suitable blue whale tracks. The first version was chosen before feeding was compared with migration. It was changed on December 30, 2026, as explained below.
 
 ## The versions
 
@@ -26,20 +26,27 @@ Three versions were compared on all suitable blue whale tracks. The version was 
 
 ## The choice
 
-The chosen version is the **random walk with two steps**. It gives usable results for the most tracks and usually has the best fit. The one-step version has better residuals, but it gives fewer usable tracks.
+The version is the **move persistence model with one step**, for all species.
 
-Only track parts with 20 or more locations are used. This number was chosen for this project. It gives 129 usable track parts from 84 whales. Of these, 25 whales have at least 5 days in each area.
+- **First choice:** the random walk with two steps. It gave usable results for the most blue whale tracks and usually had the best fit.
+- **Problem:** the random walk fits the [humpback whales](humpback_result.md) badly. The residuals are good in 24% of the track parts, and the one-step version has the lowest AICc in 31 of 40 parts.
+- **Rule:** if a version fits one species badly, it changes for all species. Then a difference between species does not come from the model.
+- **Test:** the one-step version passed a [test with simulated whales](method_choice.md). The pass rule was written before the test.
+
+This change came after the results of both versions were known. The conclusion is the same with both.
+
+Only track parts with 20 or more locations are used. This number was chosen for this project. For the blue whales, it gives 115 usable track parts from 81 whales. Of these, 24 whales have at least 5 days in each area.
 
 ## Limits
 
-- **The values depend on the version.** The middle value is 0.49 with the random walk and 0.80 with the correlated random walk. Only values from the same version are compared.
-- **The model makes differences smaller.** In the simulated tracks, the correct values were 0.9 for travel and 0.3 for turns. The model gave 0.80 and 0.67. A real difference between feeding and migration will look smaller than it is.
-- **Two steps do not include the location error in move persistence.** The errors of the values are too small.
+- **The values depend on the version.** The middle value for the blue whales is 0.91 with one step, 0.80 with the correlated random walk and 0.49 with the random walk. Only values from the same version are compared.
+- **The model makes differences smaller.** In the [simulation](method_choice.md), the one-step version measured about 10% of the true difference. The random walk measured 45%.
+- **Fewer blue whale tracks are usable:** 84% with one step and 94% with the random walk.
 - **Residuals were checked only for parts with 20 to 100 locations.** The check is slow for longer parts.
 
 ## Correction
 
-The checks were repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The choice is the same.
+The checks were repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The first choice did not change.
 
 ## Repeats of the comparison
 
