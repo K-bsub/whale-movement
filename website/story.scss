@@ -4,7 +4,7 @@
   display: block;
   width: auto;
   max-width: 100%;
-  max-height: 96vh;
+  max-height: calc(97vh - var(--menu));
   margin: auto;
 }
 .cr-section .sticky-col-stack .sticky p,
@@ -27,7 +27,7 @@ a { overflow-wrap: anywhere; }
 // On a phone, the map stays at the top and the text moves below it
 @media (max-width: 575.98px) {
   .cr-section .sticky-col .sticky-col-stack .sticky { margin: 0 auto !important; align-self: start; }
-  .cr-section .sticky-col-stack .sticky img { max-height: 58svh; }
+  .cr-section .sticky-col-stack .sticky img { max-height: calc(60svh - var(--menu)); }
   .cr-section .narrative-col .trigger .narrative {
     transform: translateY(28svh);
     font-size: 1.1rem;
@@ -36,5 +36,9 @@ a { overflow-wrap: anywhere; }
   }
 }
 #title-block-header { padding-top: 2.5rem; }
-// The menu stays at the top of the page, so it does not cover the maps
-#quarto-header.fixed-top { position: absolute; }
+// The menu is always visible, so the maps start below it
+.cr-section.sidebar-left .sticky-col .sticky-col-stack { top: var(--menu); height: calc(100dvh - var(--menu)); }
+.cr-section .narrative, .cr-section .narrative-col { color: #eef5fa !important; }
+// The first map shows at once, without a slow change
+#cr-all { transition: none !important; }
+.cr-section .sticky-col .sticky-col-stack:not(:has(.cr-active)) #cr-all { opacity: 1; }

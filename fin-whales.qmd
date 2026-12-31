@@ -4,28 +4,28 @@ pagetitle: "Fin whales"
 description-meta: "Maps and simple measures of 13 fin whales that were tracked with satellite tags."
 format:
   closeread-html:
-    theme: [cosmo, website/style.scss, website/story.scss]
+    theme: [cosmo, website/style.scss, website/story.scss, website/map/map.scss]
     lightbox: false
     toc: false
     lang: en
     cr-style:
-      narrative-background-color-overlay: "#fcfcfbf2"
-      narrative-text-color-overlay: "#191919"
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
       narrative-border-radius: 6px
-      section-background-color: "#fcfcfb"
+      section-background-color: "#113c65"
 ---
 
 ::: {.lead}
 Satellite tags show the paths of 13 fin whales in the Gulf of California and off California. During the tracking, all of them stayed within 700 km of the place where their track started.
 :::
 
-Scroll down to follow the whales.
+Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the paths of 13 fin whales in two places. The whales were tracked in 2001, 2014 and 2015. The lines are approximate paths. @cr-all
 
-**Gulf of California.** 8 whales were tracked in 2001, for up to 158 days. No whale left the gulf. The black dots show where the tracks start. @cr-gulf
+**Gulf of California.** 8 whales were tracked in 2001, for up to 158 days. No whale left the gulf. The white dots show where the tracks start. @cr-gulf
 
 These whales are [probably a resident population](https://doi.org/10.1371/journal.pone.0209324), which means that they stay in the gulf all year. Some lines cross the land because of location errors and gaps. @cr-gulf
 
@@ -56,6 +56,15 @@ These whales are [probably a resident population](https://doi.org/10.1371/journa
 :::
 
 ::::::
+
+## Explore the map
+
+Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.
+
+```{=html}
+<div class="whale-map" data-tracks="fin" data-whales="13 fin whales" data-view="22,233,42,254"></div>
+<script src="website/map/whale-map.js"></script>
+```
 
 ## How far do they swim each day?
 

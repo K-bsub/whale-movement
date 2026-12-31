@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "website/map/*.json"
+    - "website/map/*.js"
   render:
     - index.qmd
     - blue-whales.qmd
@@ -19,7 +22,10 @@ website:
     image: figures/blue_ne_pacific_tracks.png
   navbar:
     search: false
+    pinned: true
     right:
+      - text: "Compare species"
+        href: species.qmd
       - text: "Blue whales"
         href: blue-whales.qmd
       - text: "Humpback whales"
@@ -34,8 +40,6 @@ website:
             href: southern-right-whales.qmd
           - text: "Sperm whales"
             href: sperm-whales.qmd
-      - text: "Compare species"
-        href: species.qmd
       - text: "Code"
         href: https://github.com/K-bsub/whale-movement
   page-footer:

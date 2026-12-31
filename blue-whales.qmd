@@ -4,22 +4,22 @@ pagetitle: "Blue whale story"
 description-meta: "A story with maps about 24 blue whales that were tracked with satellite tags."
 format:
   closeread-html:
-    theme: [cosmo, website/style.scss, website/story.scss]
+    theme: [cosmo, website/style.scss, website/story.scss, website/map/map.scss]
     lightbox: false
     toc: false
     lang: en
     cr-style:
-      narrative-background-color-overlay: "#fcfcfbf2"
-      narrative-text-color-overlay: "#191919"
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
       narrative-border-radius: 6px
-      section-background-color: "#fcfcfb"
+      section-background-color: "#113c65"
 ---
 
 ::: {.lead}
 Blue whales swim straighter and farther each day when they migrate south from California. The movement of 24 whales was compared between their feeding area and their migration area.
 :::
 
-Scroll down to follow the whales.
+Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
@@ -33,7 +33,7 @@ The two areas were set by place and month before the whales were compared. The w
 
 **One whale.** This whale was tagged off southern California in September 2007. Its tag sent locations for almost six months. The dots show the parts of its path with enough locations. @cr-whale1
 
-The color shows **move persistence**, a number from 0 to 1. A low number (dark) means that the whale turns often and usually moves slowly. A high number (light) means that it swims straight. @cr-whale1
+The color shows **move persistence**, a number from 0 to 1. A low number (blue) means that the whale turns often and usually moves slowly. A high number (yellow) means that it swims straight. @cr-whale1
 
 Low move persistence can mean that a whale is searching for food. It can also mean rest. In the feeding area, the mean for this whale was 0.59. In the migration area, it was 0.80. @cr-whale1
 
@@ -56,11 +56,11 @@ Low move persistence can mean that a whale is searching for food. It can also me
 :::
 
 ::: {#cr-whale1}
-![](website/story/map_whale_1.png){fig-alt="The path of one whale. Darker dots, which show lower move persistence, are close together off southern California. Light dots, which show high move persistence, are in long lines along Baja California."}
+![](website/story/map_whale_1.png){fig-alt="The path of one whale. Blue and green dots, which show lower move persistence, are close together off southern California. Yellow dots, which show high move persistence, are in long lines along Baja California."}
 :::
 
 ::: {#cr-whale2}
-![](website/story/map_whale_2.png){fig-alt="The path of a second whale. Light dots are in lines along California and to the west. Darker dots are close together off northern Baja California."}
+![](website/story/map_whale_2.png){fig-alt="The path of a second whale. Yellow dots are in lines along California and to the west. Blue and green dots are close together off northern Baja California."}
 :::
 
 ::: {#cr-persistence}
@@ -72,6 +72,15 @@ Low move persistence can mean that a whale is searching for food. It can also me
 :::
 
 ::::::
+
+## Explore the map
+
+Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.
+
+```{=html}
+<div class="whale-map" data-tracks="blue" data-whales="143 blue whales" data-view="4,208,50,270"></div>
+<script src="website/map/whale-map.js"></script>
+```
 
 ## Is the result reliable?
 

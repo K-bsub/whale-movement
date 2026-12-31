@@ -38,13 +38,14 @@ pointer <- st_cast(summarise(place(data.frame(lon = c(-111.0, -109.6), lat = c(2
 overview <- ggplot() +
   geom_sf(data = overview_land, fill = land_fill, colour = land_line, linewidth = 0.2) +
   geom_sf(data = as_tracks(sperm_points, crs), colour = color, alpha = 0.6, linewidth = 0.35) +
-  geom_sf_text(data = names_of_places, aes(label = name), family = "Lexend Deca Light", size = 4.6, colour = gray_text, lineheight = 1) +
-  geom_sf(data = pointer, colour = gray_text, linewidth = 0.4) +
+  geom_sf_text(data = names_of_places, aes(label = name), family = "Lexend Deca Light", size = 4.6, lineheight = 1,
+               colour = c(land_text, land_text, gray_text, land_text)) +
+  geom_sf(data = pointer, colour = land_text, linewidth = 0.4) +
   coord_sf(crs = crs, xlim = c(-2000, 2000), ylim = c(-1500, 1500), expand = FALSE) +
   map_theme + labs(title = "43 sperm whales", subtitle = "2007 to 2013")
 save_figure(overview, "sperm_all", 8, 6.7)
 
-# One gulf. If a whale is given, its track is green and the other tracks are gray.
+# One gulf. If a whale is given, its track is in the species color and the other tracks are gray.
 gulf <- function(name, years, lon, lat, whale = NULL, title = name) {
   crs <- sprintf("+proj=laea +lat_0=%s +lon_0=%s +datum=WGS84 +units=km", lat, lon)
   p <- filter(sperm_points, region == name)
@@ -58,6 +59,7 @@ gulf <- function(name, years, lon, lat, whale = NULL, title = name) {
   if (!is.null(whale)) plot <- plot + geom_sf(data = filter(tracks, whale_id == whale), colour = color, linewidth = 0.9)
   plot +
     geom_sf(data = st_transform(tags, crs), shape = 21, colour = background, fill = ink, size = 2.6, stroke = 0.5) +
+    annotate("rect", xmin = 158, xmax = 282, ymin = -252, ymax = -212, fill = background) +
     annotate("segment", x = 170, xend = 270, y = -240, yend = -240, colour = ink, linewidth = 0.8) +
     annotate("text", x = 220, y = -226, label = "100 km", family = "Lexend Deca Light", size = 4.2, colour = ink) +
     coord_sf(crs = crs, xlim = c(-310, 310), ylim = c(-260, 260), expand = FALSE) +
@@ -100,7 +102,8 @@ species_map <- function(shown, labels, title) {
   if (!all(shown)) p <- p + geom_sf(data = daily[!shown, ], colour = other_tracks, size = 0.4)
   p +
     geom_sf(data = daily[shown, ], aes(colour = species), size = 0.6, alpha = 0.7) +
-    geom_sf_text(data = to_map(labels), aes(label = label, colour = species), family = "Lexend Deca Medium", size = 5) +
+    geom_sf_label(data = to_map(labels), aes(label = label, colour = species), family = "Lexend Deca Medium", size = 5,
+                  fill = background, border.colour = NA, label.padding = unit(3, "pt")) +
     scale_colour_manual(values = species_colors, guide = "none") +
     coord_sf(crs = crs, xlim = edges[1:2, 1], ylim = edges[3:4, 2], expand = FALSE) +
     map_theme + labs(title = title)

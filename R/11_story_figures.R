@@ -9,13 +9,12 @@ library(sf)
 library(ggplot2)
 library(rnaturalearth)
 source("R/font.R")
+source("R/colors.R")
 source("R/area_functions.R")
 
 folder <- "website/story"
 dir.create(folder, showWarnings = FALSE, recursive = TRUE)
-ink <- "#191919"
-grey <- "#52514e"
-colours <- c("Feeding" = "#1c5cab", "Migration" = "#eb6834")
+colours <- c("Feeding" = blue, "Migration" = orange)
 
 tracks <- read_csv("data/processed/blue_ne_pacific.csv", show_col_types = FALSE) |> arrange(whale_id, time)
 located <- read_csv("data/processed/blue_suitable_locations.csv", show_col_types = FALSE)
@@ -51,12 +50,12 @@ places <- data.frame(
 
 base_map <- function(...) {
   ggplot() +
-    geom_sf(data = land, fill = "#e4e3df", colour = "#c9c8c2", linewidth = 0.25) +
+    geom_sf(data = land, fill = land_fill, colour = land_line, linewidth = 0.25) +
     list(...) +
-    geom_sf_text(data = places, aes(label = name), family = "Lexend Deca Light", size = 4, colour = grey) +
+    geom_sf_text(data = places, aes(label = name), family = "Lexend Deca Light", size = 4, colour = land_text) +
     coord_sf(xlim = c(-1700, 1900), ylim = c(-2300, 2350), expand = FALSE) +
     theme_void(base_family = "Lexend Deca Light", base_size = 14) +
-    theme(plot.background = element_rect(fill = "#fcfcfb", colour = NA),
+    theme(plot.background = element_rect(fill = background, colour = NA),
           legend.position = "inside", legend.position.inside = c(0.03, 0.04), legend.justification = c(0, 0),
           legend.title = element_text(size = 13, colour = ink), legend.text = element_text(size = 12, colour = ink))
 }
@@ -65,8 +64,8 @@ save_map <- function(plot, name) {
 }
 
 all_lines <- to_lines(tracks, whale_id)
-light <- geom_sf(data = all_lines, colour = "#c3c2b7", alpha = 0.5, linewidth = 0.25)
-save_map(base_map(geom_sf(data = all_lines, colour = "#2a78d6", alpha = 0.45, linewidth = 0.35)), "map_all.png")
+light <- geom_sf(data = all_lines, colour = other_dots, alpha = 0.5, linewidth = 0.25)
+save_map(base_map(geom_sf(data = all_lines, colour = blue, alpha = 0.45, linewidth = 0.35)), "map_all.png")
 
 area_points <- function(name) {
   geom_sf(data = to_map(filter(located, area == name)), colour = colours[[name]], size = 0.7, alpha = 0.5)
@@ -81,10 +80,10 @@ one_whale <- function(whale) {
                        labels = c("0 to 0.25 (turns often)", "0.25 to 0.5", "0.5 to 0.75", "0.75 to 1 (swims straight)")))
   base_map(
     light,
-    geom_sf(data = to_lines(d, id), colour = grey, linewidth = 0.3),
-    geom_sf(data = to_map(d), aes(colour = class), size = 2, show.legend = "point"),
-    scale_colour_manual(values = c("#0d2f57", "#1c5cab", "#5598e7", "#9ec5f4"), name = "Move persistence", drop = FALSE),
-    guides(colour = guide_legend(override.aes = list(size = 4)))
+    geom_sf(data = to_lines(d, id), colour = gray_text, linewidth = 0.3),
+    geom_sf(data = to_map(d), aes(fill = class), shape = 21, colour = background, stroke = 0.35, size = 2.7, show.legend = "point"),
+    scale_fill_manual(values = c("#5a9be6", "#53b8c4", "#a8dfa6", "#fdf6b2"), name = "Move persistence", drop = FALSE),
+    guides(fill = guide_legend(override.aes = list(size = 4)))
   )
 }
 # Example 1 has the most days in both areas. Example 2 has the largest decrease.
@@ -108,10 +107,10 @@ panel <- function(column, title, limits, format) {
   d <- mutate(by_whale, value = .data[[column]])
   means <- summarise(group_by(d, area), value = mean(value))
   ggplot(d, aes(area, value)) +
-    geom_line(aes(group = whale_id), colour = "#9ec5f4", linewidth = 0.5) +
-    geom_point(colour = "#9ec5f4", size = 1.6) +
-    geom_line(data = means, aes(group = 1), colour = "#1c5cab", linewidth = 1.4) +
-    geom_point(data = means, colour = "#1c5cab", size = 4.5) +
+    geom_line(aes(group = whale_id), colour = "#7ba3c6", linewidth = 0.5) +
+    geom_point(colour = "#7ba3c6", size = 1.6) +
+    geom_line(data = means, aes(group = 1), colour = blue, linewidth = 1.4) +
+    geom_point(data = means, colour = blue, size = 4.5) +
     geom_text(data = means, aes(label = sprintf(format, value), hjust = ifelse(area == "Feeding", 1.45, -0.45)),
               family = "Lexend Deca Medium", size = 5, colour = ink) +
     scale_y_continuous(limits = limits) +
@@ -120,8 +119,8 @@ panel <- function(column, title, limits, format) {
     theme_minimal(base_family = "Lexend Deca Light", base_size = 14) +
     theme(plot.title = element_text(family = "Lexend Deca Medium", size = 14, colour = ink),
           plot.title.position = "plot", panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
-          panel.grid.major.y = element_line(colour = "#e1e0d9", linewidth = 0.3), axis.text = element_text(colour = grey),
-          plot.background = element_rect(fill = "#fcfcfb", colour = NA))
+          panel.grid.major.y = element_line(colour = grid_line, linewidth = 0.3), axis.text = element_text(colour = gray_text),
+          plot.background = element_rect(fill = background, colour = NA))
 }
 save_chart <- function(plot, name) ggsave(file.path(folder, name), plot, width = 5, height = 5, dpi = 200, device = ragg::agg_png)
 save_chart(panel("g", "Move persistence (0 to 1)", c(0, 1), "%.2f"), "chart_persistence.png")

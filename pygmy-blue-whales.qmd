@@ -4,22 +4,22 @@ pagetitle: "Pygmy blue whales"
 description-meta: "Maps and simple measures of 24 pygmy blue whales that were tracked off Australia."
 format:
   closeread-html:
-    theme: [cosmo, website/style.scss, website/story.scss]
+    theme: [cosmo, website/style.scss, website/story.scss, website/map/map.scss]
     lightbox: false
     toc: false
     lang: en
     cr-style:
-      narrative-background-color-overlay: "#fcfcfbf2"
-      narrative-text-color-overlay: "#191919"
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
       narrative-border-radius: 6px
-      section-background-color: "#fcfcfb"
+      section-background-color: "#113c65"
 ---
 
 ::: {.lead}
 Pygmy blue whales are a smaller type of blue whale. Satellite tags show the paths of 24 of them. Some swam from Australia to Indonesia.
 :::
 
-Scroll down to follow the whales.
+Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
@@ -54,7 +54,7 @@ These are the paths of 24 pygmy blue whales. They were tracked between 2009 and 
 :::
 
 ::: {#cr-indonesia}
-![](website/story/pygmy_indonesia.png){fig-alt="The same map with the paths of 5 whales in dark blue. They go along west Australia to Indonesia."}
+![](website/story/pygmy_indonesia.png){fig-alt="The same map with the paths of 5 whales in light blue. They go along west Australia to Indonesia."}
 :::
 
 ::: {#cr-day}
@@ -74,6 +74,15 @@ These are the paths of 24 pygmy blue whales. They were tracked between 2009 and 
 :::
 
 ::::::
+
+## Explore the map
+
+Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map. The numbers of the whales are the same as in the charts.
+
+```{=html}
+<div class="whale-map" data-tracks="pygmy" data-whales="24 pygmy blue whales" data-view="-45,100,0,150"></div>
+<script src="website/map/whale-map.js"></script>
+```
 
 ## How was the distance measured?
 

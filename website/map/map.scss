@@ -1,0 +1,21 @@
+/*-- scss:rules --*/
+// Rules for the interactive map
+.whale-map { margin: 1.5rem 0 2.5rem; }
+.map-controls { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; margin-bottom: .8rem; }
+.map-controls div { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: center; max-width: 100%; }
+.map-controls select, .map-controls button { font: inherit; font-size: 1rem; min-height: 44px; padding: .4rem .8rem; border-radius: 6px; border: 1px solid #7ba3c6; background: #0c2d4d; color: #eef5fa; max-width: 100%; }
+.map-controls select option, .map-controls select optgroup { background: #0c2d4d; color: #eef5fa; }
+.map-controls button:hover { background: #1d4f7f; }
+.map-controls :focus-visible, #map:focus-visible { outline: 3px solid #8fc8ff; outline-offset: 2px; }
+#map { height: min(72vh, 680px); min-height: 380px; border-radius: 6px; background: #113c65; border: 1px solid #7ba3c6; z-index: 0; }
+#map .leaflet-bar a { width: 44px; height: 44px; line-height: 44px; font-size: 22px; background: #0c2d4d; color: #eef5fa; border-color: #35597d; }
+#map .leaflet-bar a:hover { background: #1d4f7f; }
+#map .leaflet-bar a.leaflet-disabled { background: #0c2d4d; color: #7f9bb1; }
+#map .leaflet-control-attribution { background: #0c2d4d; color: #d5e3ee; }
+#map .leaflet-control-attribution a { color: #8fc8ff; }
+#map .leaflet-tooltip { background: #eef5fa; color: #0a2540; border: 0; font: 400 14px "Lexend Deca", sans-serif; }
+#map .leaflet-tooltip::before { display: none; }
+#whale-facts { margin: .8rem 0 .4rem; min-height: 3.2em; }
+.map-key { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; padding: 0; margin: 0; color: #d5e3ee; font-size: .9rem; }
+.map-key span { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: .45rem; }
+.map-key .first { background: #113c65; border: 3px solid #ffffff; }

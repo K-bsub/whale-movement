@@ -67,13 +67,14 @@ starts <- function(d, v) {
   first <- slice_head(group_by(d, whale_id), n = 1)
   geom_sf(data = to_points(first, v), shape = 21, colour = background, fill = ink, size = 2.8, stroke = 0.5)
 }
-names_on_map <- function(d, v) {
-  geom_sf_text(data = to_points(d, v), aes(label = name), family = "Lexend Deca Light", size = 4.6, colour = gray_text, lineheight = 1)
+names_on_map <- function(d, v, colour = land_text) {
+  geom_sf_text(data = to_points(d, v), aes(label = name), family = "Lexend Deca Light", size = 4.6, colour = colour, lineheight = 1)
 }
 scale_bar <- function(v, km) {
   x <- v$width / 2 * 0.94
   y <- -v$height / 2 * 0.93
-  list(annotate("segment", x = x - km, xend = x, y = y, yend = y, colour = ink, linewidth = 0.8),
+  list(annotate("rect", xmin = x - km - v$width * 0.02, xmax = x + v$width * 0.02, ymin = y - v$height * 0.02, ymax = y + v$height * 0.05, fill = background),
+       annotate("segment", x = x - km, xend = x, y = y, yend = y, colour = ink, linewidth = 0.8),
        annotate("text", x = x - km / 2, y = y + v$height * 0.025, label = paste(scales::comma(km), "km"),
                 family = "Lexend Deca Light", size = 4.2, colour = ink))
 }
@@ -104,13 +105,13 @@ farthest_chart <- function(m, colour) {
 
 color <- species_colors[["Humpback"]]
 v <- view(152, -45, 5600, 6900)
-places <- names_on_map(data.frame(lon = c(139, 170.5, 135), lat = c(-27, -39, -70.5), name = c("Australia", "New\nZealand", "Antarctica")), v)
+places <- names_on_map(data.frame(lon = c(139, 167, 135), lat = c(-27, -38.5, -70.5), name = c("Australia", "New\nZealand", "Antarctica")), v, c(land_text, gray_text, land_text))
 areas <- read_clean("humpback_suitable_locations")
 latitude <- function(degrees) {
   lines <- lapply(degrees, function(y) st_linestring(cbind(seq(90, 230, 1), -y)))
   list(geom_sf(data = st_transform(st_sfc(lines, crs = 4326), v$crs), colour = middle_line, linetype = "dashed", linewidth = 0.4),
        names_on_map(data.frame(lon = c("25" = 132, "45" = 126, "60" = 116)[as.character(degrees)], lat = -degrees + 1.4,
-                               name = paste0(degrees, "\u00b0S")), v))
+                               name = paste0(degrees, "\u00b0S")), v, ifelse(degrees == 25, land_text, gray_text)))
 }
 area_map <- function(name, title, subtitle, shown, colour, degrees) {
   save_map(name, v, title, subtitle, latitude(degrees), paths(humpback, v, other_tracks, alpha = 1),
@@ -163,7 +164,8 @@ color <- species_colors[["Fin"]]
 fine_land <- st_make_valid(st_geometry(ne_countries(scale = 10, returnclass = "sf")))
 v <- view(-115.5, 31.5, 2300, 2200)
 save_map("fin_all", v, "13 fin whales", "2001, 2014 and 2015", paths(fin, v, color), scale_bar(v, 500),
-         names_on_map(data.frame(lon = c(-113, -105.5, -117.6), lat = c(37, 27, 29), name = c("United States", "Mexico", "Pacific\nOcean")), v))
+         names_on_map(data.frame(lon = c(-113, -105.5, -117.6), lat = c(37, 27, 29), name = c("United States", "Mexico", "Pacific\nOcean")), v,
+                      c(land_text, land_text, gray_text)))
 farthest <- slice_max(measures$Fin, farthest_km, n = 1)
 gulf <- view(-110.6, 27.2, 1000, 1000, fine_land)
 california <- view(-121, 35.8, 1000, 1000, fine_land)
@@ -183,7 +185,7 @@ save_figure(farthest_chart(measures$Fin, color), "fin_farthest", 7.2, 6)
 
 color <- species_colors[["Pygmy blue"]]
 v <- view(125, -21, 5000, 5000)
-places <- names_on_map(data.frame(lon = c(134, 107), lat = c(-24, -4), name = c("Australia", "Indonesia")), v)
+places <- names_on_map(data.frame(lon = c(134, 107), lat = c(-24, -11.5), name = c("Australia", "Indonesia")), v, c(land_text, gray_text))
 areas <- add_pygmy_area(pygmy)
 pygmy_map <- function(name, title, subtitle, shown, colour) {
   save_map(name, v, title, subtitle, paths(pygmy, v, other_tracks, alpha = 1),
@@ -200,7 +202,9 @@ save_figure(day_chart(measures$`Pygmy blue`, color, 75), "pygmy_day", 6.6, 5.8)
 five <- read_csv("data/processed/pygmy_whales.csv", show_col_types = FALSE, col_types = cols(whale_id = "c")) |>
   filter(version == source("R/model_version.R")$value, tracks == "all locations")
 stopifnot(n_distinct(five$whale_id) == 5, nrow(five) == 10)
-order <- five |> group_by(whale_id) |> summarise(change = diff(g[order(area)])) |> arrange(change)
+order <- five |> group_by(whale_id) |> summarise(change = diff(g[order(area)])) |> arrange(change) |>
+  left_join(number_whales(pygmy), by = "whale_id")
+stopifnot(!anyNA(order$number))
 five_chart <- function(column, limit) {
   d <- mutate(five, value = .data[[column]], row = match(whale_id, order$whale_id))
   wide <- d |> group_by(row) |> summarise(from = value[area == "Feeding"], to = value[area == "Migration"])
@@ -209,7 +213,7 @@ five_chart <- function(column, limit) {
     geom_point(aes(colour = area), size = 5.5) +
     scale_colour_manual(values = c(Feeding = blue, Migration = orange), labels = c("Feeding area", "Migration area"), name = NULL) +
     scale_x_continuous(limits = c(0, limit), expand = expansion(mult = c(0.02, 0.03))) +
-    scale_y_continuous(breaks = 1:5, labels = paste("Whale", 5:1), expand = expansion(add = 0.6)) +
+    scale_y_continuous(breaks = 1:5, labels = paste("Whale", order$number), expand = expansion(add = 0.6)) +
     labs(title = titles[[column]], x = NULL, y = NULL) +
     chart_theme +
     theme(legend.position = "top", legend.justification = "left", legend.text = element_text(size = 14, colour = ink))
@@ -222,7 +226,7 @@ save_figure(five_chart("g", 1), "pygmy_persistence", 6.6, 5.4)
 
 color <- species_colors[["Southern right"]]
 v <- view(139, -49.5, 5700, 4900)
-places <- names_on_map(data.frame(lon = c(133, 164.5, 137), lat = c(-29.5, -42, -68.3), name = c("Australia", "New\nZealand", "Antarctica")), v)
+places <- names_on_map(data.frame(lon = c(133, 164.5, 137), lat = c(-29.5, -42, -68.3), name = c("Australia", "New\nZealand", "Antarctica")), v, c(land_text, gray_text, land_text))
 right_map <- function(name, title, subtitle, place) {
   shown <- filter(right, region == place)
   save_map(name, v, title, subtitle, paths(filter(right, region != place), v, other_tracks, alpha = 1),

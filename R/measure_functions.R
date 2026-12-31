@@ -29,3 +29,13 @@ measure_all <- function(d) {
   d <- arrange(d, whale_id, time)
   bind_rows(lapply(split(d, d$whale_id), measure_whale))
 }
+
+# Number the whales of one species in the order of their first day.
+# The interactive maps and the chart of the pygmy blue whales use the same numbers.
+number_whales <- function(d) {
+  d |>
+    group_by(whale_id) |>
+    summarise(first_day = as.Date(min(time)), .groups = "drop") |>
+    arrange(first_day, whale_id) |>
+    mutate(number = row_number())
+}

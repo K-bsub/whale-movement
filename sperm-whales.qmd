@@ -4,28 +4,28 @@ pagetitle: "Sperm whales"
 description-meta: "Maps and simple measures of 43 sperm whales that were tracked with satellite tags."
 format:
   closeread-html:
-    theme: [cosmo, website/style.scss, website/story.scss]
+    theme: [cosmo, website/style.scss, website/story.scss, website/map/map.scss]
     lightbox: false
     toc: false
     lang: en
     cr-style:
-      narrative-background-color-overlay: "#fcfcfbf2"
-      narrative-text-color-overlay: "#191919"
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
       narrative-border-radius: 6px
-      section-background-color: "#fcfcfb"
+      section-background-color: "#113c65"
 ---
 
 ::: {.lead}
 Satellite tags show the paths of 43 sperm whales in the Gulf of California and the Gulf of Mexico. During the tracking, all of them stayed within 250 km of the place where their track started.
 :::
 
-Scroll down to follow the whales.
+Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the paths of 43 sperm whales. Satellite tags were attached to the whales between 2007 and 2013. The lines are approximate paths. @cr-all
 
-**Gulf of California.** 26 whales were tracked in 2007 and 2008. Most paths are in the middle of the gulf. The black dots show where the tags were attached. @cr-california
+**Gulf of California.** 26 whales were tracked in 2007 and 2008. Most paths are in the middle of the gulf. The white dots show where the tags were attached. @cr-california
 
 **Gulf of Mexico.** 17 whales were tracked from 2011 to 2013. Most paths are south and southeast of the Mississippi Delta. @cr-mexico
 
@@ -60,6 +60,15 @@ These are the paths of 43 sperm whales. Satellite tags were attached to the whal
 :::
 
 ::::::
+
+## Explore the map
+
+Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.
+
+```{=html}
+<div class="whale-map" data-tracks="sperm" data-whales="43 sperm whales" data-view="20,243,33,279"></div>
+<script src="website/map/whale-map.js"></script>
+```
 
 ## How was the distance measured?
 

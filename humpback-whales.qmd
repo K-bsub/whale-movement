@@ -4,22 +4,22 @@ pagetitle: "Humpback whales"
 description-meta: "Maps and results of 50 humpback whales that were tracked off east Australia."
 format:
   closeread-html:
-    theme: [cosmo, website/style.scss, website/story.scss]
+    theme: [cosmo, website/style.scss, website/story.scss, website/map/map.scss]
     lightbox: false
     toc: false
     lang: en
     cr-style:
-      narrative-background-color-overlay: "#fcfcfbf2"
-      narrative-text-color-overlay: "#191919"
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
       narrative-border-radius: 6px
-      section-background-color: "#fcfcfb"
+      section-background-color: "#113c65"
 ---
 
 ::: {.lead}
 Humpback whales swim straighter and farther each day when they migrate from east Australia to the Antarctic. The movement of 11 whales was compared between their feeding area and their migration area.
 :::
 
-Scroll down to follow the whales.
+Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
@@ -68,6 +68,15 @@ In the check, the change is larger. The distance increased to **117 km** each da
 :::
 
 ::::::
+
+## Explore the map
+
+Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map.
+
+```{=html}
+<div class="whale-map" data-tracks="humpback" data-whales="50 humpback whales" data-view="-71,95,-12,185"></div>
+<script src="website/map/whale-map.js"></script>
+```
 
 ## The result in numbers
 

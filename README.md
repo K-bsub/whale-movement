@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-The 12 datasets of this project are cleaned, and the main comparison is done. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and short pages for the other species. The next steps are a new design with an interactive map, a test with readers and version 1.0.
+The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a blue whale story and short pages for the other species. The next steps are a test on a phone, a test with readers and version 1.0.
 
 ## Run the code
 
@@ -18,7 +18,7 @@ You need R 4.5 or later.
 
 ```r
 install.packages(c("dplyr", "tidyr", "readr", "ggplot2", "sf", "rnaturalearth", "rnaturalearthdata",
-                   "systemfonts", "ragg", "patchwork"))
+                   "systemfonts", "ragg", "patchwork", "jsonlite"))
 
 # Detailed land for the sperm whale map
 install.packages("rnaturalearthhires", repos = "https://ropensci.r-universe.dev")
@@ -59,11 +59,12 @@ source("R/26_model_sperm.R")               # run the model on the sperm whales
 source("R/27_compare_species.R")            # compare the species and draw the map of all datasets
 source("R/28_species_pages.R")             # draw the maps and charts of the humpback, fin, pygmy blue and southern right whale pages
 source("R/29_scroll_figures.R")            # draw the maps and charts of the sperm whale page and the comparison page
+source("R/30_map_data.R")                 # make the data files of the interactive maps
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
 
-The scripts save the data in `data/` and the maps in `figures/`. The maps and charts of the scroll pages are in `website/story/`. Their colors are in `R/colors.R`.
+The scripts save the data in `data/` and the maps in `figures/`. The maps and charts of the scroll pages are in `website/story/`. The data and the code of the interactive maps are in `website/map/`. The colors of all maps on the website are in `R/colors.R`.
 
 The [cleaning rules](docs/cleaning_rules.md) explain which locations are removed and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how a difference is measured.
 
@@ -80,7 +81,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 
 ## Build the website
 
-The website uses [Quarto](https://quarto.org), which RStudio includes. The scroll pages use the Quarto extension [Closeread](https://closeread.netlify.app) (MIT License), which is in the folder `_extensions/`. Run these commands in the RStudio terminal.
+The website uses [Quarto](https://quarto.org), which RStudio includes. The scroll pages use the Quarto extension [Closeread](https://closeread.netlify.app) (MIT License), which is in the folder `_extensions/`. The interactive maps use [Leaflet](https://leafletjs.com) (BSD 2-Clause License). Run these commands in the RStudio terminal.
 
 ```
 quarto preview

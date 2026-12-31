@@ -1,20 +1,19 @@
-# Colors of the maps and charts on the species pages. You do not run this file directly.
-# Change a color here, then run scripts 28 and 29 again.
+# Colors of the maps and charts on the website. You do not run this file directly.
+# Change a color here, then run scripts 03, 11, 28, 29 and 30 again.
+# The colors of the pages are in website/style.scss.
 
-ink <- "#191919"             # text and important marks
-gray_text <- "#52514e"       # small text
-background <- "#fcfcfb"
-land_fill <- "#e4e3df"
-land_line <- "#c9c8c2"
-grid_line <- "#e9e8e4"
-chart_line <- "#d9d8d3"
-other_tracks <- "#cfcec6"    # tracks that are not the subject of the map
-other_dots <- "#b9b8b2"
-middle_line <- "#898781"
-blue <- "#257de0"
-dark_blue <- "#1c5cab"
-light_blue <- "#9ec5f4"
-orange <- "#f47230"
-green <- "#1a8a6a"
-species_colors <- c("Blue" = "#257de0", "Pygmy blue" = "#0d2f57", "Humpback" = "#d9560f",
-                    "Fin" = "#c22f86", "Sperm" = "#1a8a6a", "Southern right" = "#8a6d00")
+ink <- "#eef5fa"             # text and important marks
+gray_text <- "#d5e3ee"       # small text
+background <- "#113c65"
+land_fill <- "#c5d3dc"
+land_line <- "#8ba0ae"
+land_text <- "#1d3548"       # names on the land
+grid_line <- "#35597d"
+chart_line <- "#5d7f9f"
+other_tracks <- "#5f86a8"    # tracks that are not the subject of the map
+other_dots <- "#8fb0ca"
+middle_line <- "#a9c4d9"
+blue <- "#5cb0ff"            # feeding area
+orange <- "#ff9a5c"          # migration area
+species_colors <- c("Blue" = "#5cb0ff", "Pygmy blue" = "#9ff0ff", "Humpback" = "#ff9a5c",
+                    "Fin" = "#ff86cf", "Sperm" = "#3fc48a", "Southern right" = "#f5dc5a")

@@ -4,34 +4,36 @@ pagetitle: "Compare species"
 description-meta: "A map of 289 tracked whales and a comparison of blue whales and humpback whales."
 format:
   closeread-html:
-    theme: [cosmo, website/style.scss, website/story.scss]
+    theme: [cosmo, website/style.scss, website/story.scss, website/map/map.scss]
     lightbox: false
     toc: false
     lang: en
     cr-style:
-      narrative-background-color-overlay: "#fcfcfbf2"
-      narrative-text-color-overlay: "#191919"
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
       narrative-border-radius: 6px
-      section-background-color: "#fcfcfb"
+      section-background-color: "#113c65"
 ---
 
 ::: {.lead}
 Blue whales and humpback whales both swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales.
 :::
 
-Scroll down to compare the species.
+Scroll down to compare the species, or go to the [interactive map](#explore-the-map).
 
 :::::: {.cr-section layout="sidebar-left"}
 
 This map shows 289 whales from 12 open datasets. Each dot is the location of one whale on one day. The tags sent these locations between 1993 and 2016. @cr-all
 
-**Blue whales.** 143 whales were tracked along the west coast of North America. 24 of them had at least 5 days in their feeding area and in their migration area. @cr-blue
+**Blue whales.** 143 whales were tracked along the west coast of North America. From July to October, many of them feed off the west coast of the United States. From October to December, many migrate south along Baja California. @cr-blue
 
-**Humpback whales.** 50 whales were tracked between east Australia and the Antarctic. 11 of them had at least 5 days in both areas. @cr-humpback
+**Humpback whales.** 50 whales were tracked between east Australia and the Antarctic. From October to December, they migrate south from Australia. From November to May, they feed near the Antarctic. @cr-humpback
+
+**The comparison.** For each species, a feeding area and a migration area were set by place and month. 24 blue whales and 11 humpback whales had at least 5 days in both of their areas. Only these whales were compared. @cr-humpback
 
 **Distance.** Each colored dot is one whale. A dot to the right of 0 means that the whale swam farther each day during migration. @cr-distance
 
-The black dots are the means. The increase was **17 km** each day for blue whales and **44 km** for humpback whales. This difference between the species is clear. The black lines show where the true means probably are. @cr-distance
+The white dots are the means. The increase was **17 km** each day for blue whales and **44 km** for humpback whales. This difference between the species is clear. The white lines show where the true means probably are. @cr-distance
 
 **Move persistence** is a number from 0 to 1. A high number means that the whale swims straight. The mean increased for both species. The difference between the species is not clear. @cr-persistence
 
@@ -68,6 +70,15 @@ The black dots are the means. The increase was **17 km** each day for blue whale
 :::
 
 ::::::
+
+## Explore the map
+
+Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map. Each species has its own color.
+
+```{=html}
+<div class="whale-map" data-tracks="species" data-whales="289 whales" data-view="-70,75,55,285"></div>
+<script src="website/map/whale-map.js"></script>
+```
 
 ## The result in numbers
 

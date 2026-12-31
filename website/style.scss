@@ -1,26 +1,34 @@
 /*-- scss:defaults --*/
 // The font is Lexend Deca. The body uses the Light weight (300).
+// The background is ocean blue. The colors of the maps are in R/colors.R.
 $web-font-path: "https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600&display=swap";
 $font-family-sans-serif: "Lexend Deca", system-ui, sans-serif;
 $font-weight-base: 300;
-$font-weight-bold: 500;
+$font-weight-bold: 600;
 $headings-font-weight: 500;
 
-$primary: #1c5cab;
-$body-bg: #fcfcfb;
-$body-color: #191919;
-$navbar-bg: #0d2f57;
+$primary: #8fc8ff;
+$link-color: #8fc8ff;
+$body-bg: #113c65;
+$body-color: #eef5fa;
+$navbar-bg: #0c2d4d;
 $navbar-fg: #ffffff;
-$footer-bg: #f1f0ec;
-$footer-fg: #52514e;
+$footer-bg: #0c2d4d;
+$footer-fg: #d5e3ee;
 $font-size-root: 17px;
 
 /*-- scss:rules --*/
+// --menu is the height of the menu
+:root { --menu: 61px; }
+html { color-scheme: dark; scroll-padding-top: calc(var(--menu) + 0.5rem); }
+a:hover { color: #cfe7ff; }
+.nav-footer { border-top: 1px solid #ffffff33; }
+
 // The website has no italics. Text that is usually italic gets the Regular weight and a blue color.
 em, i, cite, dfn, var, address {
   font-style: normal;
   font-weight: 400;
-  color: #1c5cab;
+  color: #8fc8ff;
 }
 
 .lead {
@@ -30,7 +38,7 @@ em, i, cite, dfn, var, address {
 }
 
 figcaption {
-  color: #52514e;
+  color: #d5e3ee;
   font-size: 0.85rem;
 }
 
