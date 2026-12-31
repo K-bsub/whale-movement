@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://k-bsub.github.io/whale-movement/blue-whales.html</loc>
-    <lastmod>2026-12-31T03:00:35.978Z</lastmod>
+    <loc>https://k-bsub.github.io/whale-movement/sperm-whales.html</loc>
+    <lastmod>2026-12-31T03:22:01.833Z</lastmod>
   </url>
   <url>
     <loc>https://k-bsub.github.io/whale-movement/index.html</loc>
+    <lastmod>2026-12-31T03:29:35.142Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/blue-whales.html</loc>
     <lastmod>2026-12-31T03:00:35.978Z</lastmod>
   </url>
 </urlset>
