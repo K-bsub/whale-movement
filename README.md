@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-The first dataset is downloaded, cleaned and mapped, and the first page of the website is online. The dataset has 143 blue whales from the northeast Pacific, 1993-2008. The next step is to add more species.
+The website has a map of 143 blue whales, a blue whale story and a sperm whale page. The data of fin, humpback, pygmy blue and southern right whales is also cleaned. Pages for these species will be added.
 
 ## Run the code
 
@@ -52,6 +52,7 @@ source("R/19b_check_humpback_residuals.R")  # check the residuals (about 10 minu
 source("R/20_compare_humpback_areas.R")     # compare the areas of the humpback whales
 source("R/21_clean_pygmy_and_right.R")       # clean the pygmy blue whale and southern right whale tracks
 source("R/22_map_pygmy_and_right.R")         # draw the map of these whales
+source("R/23_sperm_measures.R")            # calculate the distance for each day of the sperm whales
 ```
 
 Two datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
@@ -66,7 +67,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 
 ## Other species
 
-- **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale data](docs/sperm_whales.md).
+- **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale page](https://k-bsub.github.io/whale-movement/sperm-whales.html) and the [sperm whale data](docs/sperm_whales.md).
 - **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md).
 - **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md) and the [humpback whale result](docs/humpback_result.md). They also swim straighter and farther each day in the migration area.
 - **Pygmy blue whales and southern right whales:** 11 and 6 whales from the waters near Australia and New Zealand. See the [data and the proposed areas](docs/pygmy_and_right_whales.md).

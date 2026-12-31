@@ -4,6 +4,7 @@ project:
   render:
     - index.qmd
     - blue-whales.qmd
+    - sperm-whales.qmd
 
 website:
   title: "Whale movement"
@@ -16,6 +17,8 @@ website:
     right:
       - text: "Blue whales"
         href: blue-whales.qmd
+      - text: "Sperm whales"
+        href: sperm-whales.qmd
       - text: "Code"
         href: https://github.com/K-bsub/whale-movement
   page-footer:

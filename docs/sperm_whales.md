@@ -54,6 +54,16 @@ The numbers show the locations that are left after each step.
 
 The limits give similar numbers of locations.
 
+## Distance for each day
+
+The mean distance is **31 km each day**. The lowest mean of one whale is 7 km and the highest is 50 km.
+
+![Distance for each day](../figures/sperm_distance.png)
+
+- **Whales:** 22 of the 43 whales have 5 or more measured days.
+- **Measure:** a day starts at the time of the first location. The distance is the straight line between the locations nearest to the start and the end of the day. Each location must be within 3 hours of this time.
+- The true path is longer than the straight line.
+
 ## Limits
 
 - The tracks are short. They do not show the movement of a full year.
@@ -69,4 +79,4 @@ All data is free to use (CC0).
 - Irvine LM, Winsor MH, Mate BR, Follett TM, Palacios DM (2020), Gulf of Mexico, GPS, [doi:10.5441/001/1.44cb3946](https://doi.org/10.5441/001/1.44cb3946)
 - Irvine LM, Winsor MH, Follett TM, Mate BR, Palacios DM (2020), Gulf of Mexico, Argos, [doi:10.5441/001/1.tj291471](https://doi.org/10.5441/001/1.tj291471)
 
-The code is in [12_clean_sperm.R](../R/12_clean_sperm.R) and [13_map_sperm.R](../R/13_map_sperm.R).
+The code is in [12_clean_sperm.R](../R/12_clean_sperm.R), [13_map_sperm.R](../R/13_map_sperm.R) and [23_sperm_measures.R](../R/23_sperm_measures.R).
