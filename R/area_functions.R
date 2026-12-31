@@ -54,7 +54,7 @@ add_humpback_area <- function(d, rule = humpback_rule, move_south = 0, move_mont
 
 # ---- Pygmy blue whales of Australia (docs/pygmy_and_right_whales.md) ----
 
-# This rule is a proposal. Latitudes are in degrees south. There are two feeding areas.
+# Do not change this rule after the model runs. Latitudes are in degrees south. There are two feeding areas.
 pygmy_rule <- list(
   perth_north = 31, perth_south = 36, perth_east = 116, perth_months = 3:4,  # near the Perth Canyon
   south_west = 125, south_north = 31, south_months = 1:7,                    # off south Australia

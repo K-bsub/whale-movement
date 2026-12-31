@@ -5,7 +5,7 @@ The clean data has **24 pygmy blue whales** and **6 southern right whales** from
 - **Pygmy blue whales:** an area rule is possible, but only 5 whales have 5 or more days in both areas.
 - **Southern right whales:** an area rule is not possible with this data.
 
-**Status:** the area rule is a proposal. The movement model has not been used on these whales.
+**Status:** the area rule was fixed on December 30, 2026, before the model ran.
 
 ![Tracks of pygmy blue whales and southern right whales](../figures/pygmy_and_right_tracks.png)
 
@@ -17,7 +17,7 @@ The clean data has **24 pygmy blue whales** and **6 southern right whales** from
 | Longest track | 384 days | 169 days |
 | Whales with a track part that is long enough for the model | 21 | 6 |
 
-## Proposed area rule for pygmy blue whales
+## Area rule for pygmy blue whales
 
 | Area | Place | Months |
 |---|---|---|
@@ -36,7 +36,7 @@ All other locations are not used.
 
 | Test | Whales with both areas |
 |---|---:|
-| Proposed rule | 5 |
+| Rule as given | 5 |
 | Perth limit 1 degree north | 5 |
 | Perth limit 1 degree south | 3 |
 | South Australia limit 5 degrees west | 6 |
