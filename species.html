@@ -83,10 +83,10 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="site_libs\quarto-contrib\quarto-project\qmd-lab\closeread\closeread.css">
 <meta property="og:title" content="Compare species">
 <meta property="og:description" content="Open satellite tracking data shows how whales move.">
-<meta property="og:image" content="https://k-bsub.github.io/whale-movement/figures/blue_ne_pacific_tracks.png">
+<meta property="og:image" content="https://k-bsub.github.io/whale-movement/website/story/species_all.png">
 <meta property="og:site_name" content="Whale movement">
-<meta property="og:image:height" content="1440">
-<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1360">
+<meta property="og:image:width" content="1680">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -161,17 +161,17 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-border-radius: 6px;
---cr-narrative-text-color-overlay: #eef5fa;
+          --cr-section-background-color: #113c65;
 --cr-narrative-background-color-overlay: #113c65f2;
---cr-section-background-color: #113c65;
+--cr-narrative-border-radius: 6px;
+--cr-narrative-text-color-overlay: #eef5fa;
         }
       </style>
     
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">How do the species compare?</h1>
+<h1 class="title">Species Comparison</h1>
 </div>
 
 
@@ -216,22 +216,32 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-distance">
 <div class="narrative">
-<p><strong>Distance.</strong> Each colored dot is one whale. A dot to the right of 0 means that the whale swam farther each day during migration.</p>
+<p><strong>Distance.</strong> Each colored dot is one whale. A dot to the right of 0 indicates that the whale swam farther each day during migration.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-distance">
 <div class="narrative">
-<p>The white dots are the means. The increase was <strong>17 km</strong> each day for blue whales and <strong>44 km</strong> for humpback whales. This difference between the species is clear. The white lines show where the true means probably are.</p>
+<p>The white dots are the means. The increase was <strong>17 km</strong> each day for blue whales and <strong>44 km</strong> for humpback whales. The white lines are the 95% confidence intervals of the means.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-distance">
+<div class="narrative">
+<p>The increase was larger for the humpback whales. The 95% confidence interval of the difference between the species is 3 to 50 km.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-persistence">
 <div class="narrative">
-<p><strong>Move persistence</strong> is a number from 0 to 1. A high number means that the whale swims straight. The mean increased for both species. The difference between the species is not clear.</p>
+<p><strong>Move persistence</strong> is a number from 0 to 1. A high number indicates that the whale swims straight. The mean increased for both species.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-persistence">
+<div class="narrative">
+<p>The mean change was larger for humpback whales, but the number of whales is small and the whales differ from each other. The 95% confidence interval of the difference is -0.05 to 0.20. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. Both are possible, so the difference is not clear.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-straightness">
 <div class="narrative">
-<p><strong>Straightness</strong> compares the direct distance over 3 days with the length of the path. The mean also increased for both species. The difference between the species is not clear.</p>
+<p><strong>Straightness</strong> compares the direct distance over 3 days with the length of the path. The mean also increased for both species. The result is similar for straightness. The 95% confidence interval of the difference is -0.05 to 0.18, so either species can have the larger change.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-other">
@@ -267,21 +277,27 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <section id="explore-the-map" class="level2">
-<h2 class="anchored" data-anchor-id="explore-the-map">Explore the map</h2>
-<p>Zoom with the + and - buttons, and select a whale to see its path. On a phone, use two fingers to move the map. Each species has its own color.</p>
+<h2 class="anchored" data-anchor-id="explore-the-map">Explore the Map</h2>
+<p>Zoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map. Each species has its own color.</p>
 <div class="whale-map" data-tracks="species" data-whales="289 whales" data-view="-70,75,55,285"></div>
 <script src="website/map/whale-map.js"></script>
 </section>
-<section id="the-result-in-numbers" class="level2">
-<h2 class="anchored" data-anchor-id="the-result-in-numbers">The result in numbers</h2>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
 <p>Each whale was compared with itself: the value in the migration area minus the value in the feeding area. The changes were calculated before the numbers were rounded.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Mean change</th>
 <th style="text-align: right;">Blue whales</th>
 <th style="text-align: right;">Humpback whales</th>
-<th>Clear difference?</th>
+<th style="text-align: right;">Difference (95% confidence interval)</th>
 </tr>
 </thead>
 <tbody>
@@ -289,35 +305,36 @@ ul.task-list li input[type="checkbox"] {
 <td>Distance each day</td>
 <td style="text-align: right;">+17 km</td>
 <td style="text-align: right;">+44 km</td>
-<td><strong>Yes</strong></td>
+<td style="text-align: right;"><strong>26 km (3 to 50)</strong></td>
 </tr>
 <tr class="even">
 <td>Move persistence</td>
 <td style="text-align: right;">+0.07</td>
 <td style="text-align: right;">+0.14</td>
-<td>No</td>
+<td style="text-align: right;">0.07 (-0.05 to 0.20)</td>
 </tr>
 <tr class="odd">
 <td>Straightness</td>
 <td style="text-align: right;">+0.10</td>
 <td style="text-align: right;">+0.16</td>
-<td>No</td>
+<td style="text-align: right;">0.07 (-0.05 to 0.18)</td>
 </tr>
 </tbody>
 </table>
+<p>The last column is the humpback whales minus the blue whales. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. For move persistence and straightness, the interval has negative and positive values, so either species can have the larger change.</p>
 </section>
-<section id="is-the-species-the-reason" class="level2">
-<h2 class="anchored" data-anchor-id="is-the-species-the-reason">Is the species the reason?</h2>
-<p><strong>This is not known.</strong> The two species were tracked in different oceans, so the reason can be the place.</p>
+<section id="confounding-factors" class="level2">
+<h2 class="anchored" data-anchor-id="confounding-factors">Confounding Factors</h2>
+<p>The species is not the only possible reason for the difference in distance. Other factors were also different:</p>
 <ul>
-<li>The humpback whales cross the open Southern Ocean between Australia and the Antarctic.</li>
-<li>The blue whales stay near the coast of North America, where they can also feed during migration.</li>
-<li>The years and the types of tags were also different.</li>
+<li><strong>Place:</strong> the humpback whales cross the open Southern Ocean between Australia and the Antarctic. The blue whales stay near the coast of North America.</li>
+<li><strong>Food:</strong> the blue whales can also feed during migration.</li>
+<li><strong>Years and tags:</strong> the two species were tracked in different years with different types of tags.</li>
 </ul>
-<p>Tracks of both species in the same ocean are necessary to answer this question.</p>
+<p>Tracks of both species in the same ocean are necessary to separate these factors.</p>
 </section>
-<section id="which-whales-are-on-the-map" class="level2">
-<h2 class="anchored" data-anchor-id="which-whales-are-on-the-map">Which whales are on the map?</h2>
+<section id="data-summary" class="level2">
+<h2 class="anchored" data-anchor-id="data-summary">Data Summary</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -373,25 +390,23 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="what-do-the-other-whales-show" class="level2">
-<h2 class="anchored" data-anchor-id="what-do-the-other-whales-show">What do the other whales show?</h2>
-<p>These checks are weak, because they have few whales. They do not change the main result.</p>
+<section id="other-whales" class="level2">
+<h2 class="anchored" data-anchor-id="other-whales">Other Whales</h2>
 <ul>
 <li><strong>Pygmy blue whales:</strong> 5 whales had enough days in both areas. All 5 swam straighter in the migration area, and 4 swam farther each day. Move persistence was higher in only 2 of them.</li>
-<li><strong>Fin whales:</strong> 4 whales were compared with a <a href="https://doi.org/10.1186/s40462-025-00542-9">published study</a>. The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. The study probably used the same 4 whales.</li>
+<li><strong>Fin whales:</strong> 4 whales were compared with a <a href="https://doi.org/10.1186/s40462-025-00542-9">published study</a>. The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. These 4 whales are also in the data of the study.</li>
 </ul>
 </section>
 <section id="limits" class="level2">
 <h2 class="anchored" data-anchor-id="limits">Limits</h2>
 <ul>
-<li>24 and 11 whales are small numbers.</li>
-<li>The tags give locations only. They do not measure feeding.</li>
+<li>24 blue whales and 11 humpback whales are a small sample size.</li>
+<li>The tags provide locations only. They do not measure feeding.</li>
 <li>The size of the change in move persistence depends on the version of the model.</li>
-<li>A place without dots can still have whales.</li>
 </ul>
 </section>
 <section id="data-and-methods" class="level2">
-<h2 class="anchored" data-anchor-id="data-and-methods">Data and methods</h2>
+<h2 class="anchored" data-anchor-id="data-and-methods">Data and Methods</h2>
 <ul>
 <li><strong>Results:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/blue_result.md">blue whales</a>, <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_result.md">humpback whales</a>, <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_result.md">pygmy blue whales</a> and <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/fin_study.md">fin whales</a></li>
 <li><strong>Method:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md">choice of the model</a></li>
