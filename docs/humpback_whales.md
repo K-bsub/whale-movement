@@ -2,7 +2,7 @@
 
 The clean data has **50 humpback whales** and 15,375 locations from October 2008 to July 2011. **11 whales have 5 or more days in both areas**, so they can answer the main question.
 
-**Status:** the area rule is a proposal. The model has not run yet.
+**Status:** the area rule was fixed on December 30, 2026, before the model ran.
 
 ## Feeding and migration areas
 
@@ -11,7 +11,8 @@ The rule uses only place and month, as for the [blue whales](area_rule.md). It d
 | Area | Place | Months |
 |---|---|---|
 | Feeding | south of 60°S | November to May |
-| Migration | 45 to 60°S | October to December |
+| Migration (main result) | 25 to 60°S | October to December |
+| Migration (check) | 45 to 60°S | October to December |
 
 All other locations are not used.
 
@@ -20,10 +21,11 @@ All other locations are not used.
 **Reasons**
 
 - **Feeding:** [Andrews-Goff et al. (2018)](https://doi.org/10.1038/s41598-018-30748-4) used the line of 60°S for the Antarctic feeding grounds of these whales. The first whales arrived in November, and the last locations are from May.
-- **Migration:** the same study found search movement in 10 of 21 whales north of this zone: off Eden, near Tasmania and near New Zealand. Seven whales were seen feeding off Eden. The zone from 45 to 60°S is between these places and the Antarctic.
+- **Migration, main result:** the area includes places where some whales stop to feed. The migration area of the blue whales has the same property, because it includes Baja California. Thus the two species are treated in the same way.
+- **Migration, check:** the same study found search movement in 10 of 21 whales north of 60°S: off Eden, near Tasmania and near New Zealand. Seven whales were seen feeding off Eden. The zone from 45 to 60°S is south of these places. This check shows how much the feeding stops change the result.
 - **Months:** the whales swim south from October to December. The tracks of the whales that swim north in June and July start near 29°S, so they have no feeding area.
 
-**Check of the data**
+**Movement in each zone**
 
 | Zone, October to December | Movement to the south each day |
 |---|---:|
@@ -31,17 +33,17 @@ All other locations are not used.
 | 45 to 60°S | 88 km |
 | South of 60°S | 12 km |
 
-These are middle values. They were calculated before the rule was final, so the rule is not fully independent of the data. For this reason, the comparison will be repeated with a migration area from 25 to 60°S.
+These are middle values. They were calculated before the rule was final. The limit of 45°S was proposed after this step, so it is used only for the check.
 
 ## Whales with both areas
 
 | Test | Whales |
 |---|---:|
 | Rule as given | 11 |
-| Migration from 25 to 60°S | 11 |
+| Check: migration from 45 to 60°S | 11 |
 | Limits 5 degrees north | 11 |
 | Limits 5 degrees south | 4 |
-| Months 1 month earlier | 7 |
+| Months 1 month earlier | 11 |
 | Months 1 month later | 9 |
 
 A whale must have 5 or more days in each area. The track parts must be longer than 6 days, have 20 or more locations and have no gap longer than 3 days. 40 of the 50 whales have a suitable part.
@@ -77,7 +79,8 @@ Other studies used 18 km/h ([Derville et al. 2020](https://doi.org/10.1038/s4159
 - 11 whales is a small number. The blue whale result has 25.
 - 8 of the 11 whales were tagged off Eden in 2008.
 - One of the 11 whales has only 5 days in the feeding area.
-- Whales possibly feed between 45 and 60°S. The measured difference can be too small.
+- Some whales feed in the migration area. The measured difference can be too small.
+- The result describes movement in the migration area. It includes travel and stops.
 
 ## Data
 

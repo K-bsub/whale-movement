@@ -33,13 +33,15 @@ add_area <- function(d, rule, move_lat = 0, move_month = 0) {
   mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
 }
 
-# ---- Humpback whales of east Australia (docs/humpback_area_rule.md) ----
+# ---- Humpback whales of east Australia (docs/humpback_whales.md) ----
 
-# Latitudes are in degrees south. Do not change this rule after the model runs.
+# Latitudes are in degrees south. Do not change these rules after the model runs.
 humpback_rule <- list(
   feed_north = 60, feed_months = c(11:12, 1:5),
-  mig_north = 45, mig_south = 60, mig_months = 10:12
+  mig_north = 25, mig_south = 60, mig_months = 10:12
 )
+# The check: a smaller migration area without the places where these whales are known to feed
+humpback_check_rule <- modifyList(humpback_rule, list(mig_north = 45))
 
 # "move_south" moves all limits to the south by this number of degrees
 add_humpback_area <- function(d, rule = humpback_rule, move_south = 0, move_month = 0) {

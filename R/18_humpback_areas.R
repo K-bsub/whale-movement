@@ -23,10 +23,9 @@ days_in_areas <- function(...) {
     group_by(whale_id) |>
     summarise(feeding = n_distinct(day[area == "Feeding"]), migration = n_distinct(day[area == "Migration"]))
 }
-all_migration <- modifyList(humpback_rule, list(mig_north = 25))
 tests <- list(
   "Rule as given" = list(),
-  "Migration from 25 degrees south" = list(rule = all_migration),
+  "Check: migration from 45 degrees south" = list(rule = humpback_check_rule),
   "Limits 5 degrees north" = list(move_south = -5),
   "Limits 5 degrees south" = list(move_south = 5),
   "Months 1 month earlier" = list(move_month = -1),
@@ -80,22 +79,22 @@ limits <- bind_rows(lapply(c(-25, -45, -60), function(lat) {
   st_sf(lat = lat, geometry = st_sfc(st_linestring(cbind(seq(90, 230, 1), lat)), crs = 4326))
 })) |>
   st_transform(crs_map)
-labels <- data.frame(lon = c(127, 122), lat = c(-45, -60), text = c("45\u00b0S", "60\u00b0S")) |>
+labels <- data.frame(lon = c(134, 127, 122), lat = c(-25, -45, -60), text = c("25\u00b0S", "45\u00b0S", "60\u00b0S")) |>
   st_as_sf(coords = c("lon", "lat"), crs = 4326) |>
   st_transform(crs_map)
 
 p <- ggplot() +
   geom_sf(data = land, fill = "#e4e3df", colour = "#c9c8c2", linewidth = 0.2) +
-  geom_sf(data = filter(limits, lat != -25), colour = "#898781", linetype = "dashed", linewidth = 0.4) +
+  geom_sf(data = limits, colour = "#898781", linetype = "dashed", linewidth = 0.4) +
   geom_sf(data = points, aes(colour = area), size = 0.35) +
-  geom_sf_text(data = labels, aes(label = text), family = "Lexend Deca Light", size = 3.4, colour = "#52514e", hjust = 0, vjust = -0.6) +
+  geom_sf_text(data = labels, aes(label = text), family = "Lexend Deca Light", size = 3.4, colour = "#52514e", hjust = 0, vjust = -1.1) +
   scale_colour_manual(values = c("Not used" = "#b9b8b2", "Feeding" = "#257de0", "Migration" = "#f47230"),
                       breaks = c("Feeding", "Migration", "Not used"), name = NULL) +
   guides(colour = guide_legend(override.aes = list(size = 3))) +
   coord_sf(xlim = box[c("xmin", "xmax")], ylim = box[c("ymin", "ymax")]) +
   labs(
     title = "Feeding and migration areas of humpback whales",
-    subtitle = "Feeding: south of 60\u00b0S, November to May\nMigration: 45 to 60\u00b0S, October to December",
+    subtitle = "Feeding: south of 60\u00b0S, November to May\nMigration: 25 to 60\u00b0S, October to December",
     caption = "Data: Andrews-Goff et al. (2023), doi:10.5441/001/1.294 (CC0). Land: Natural Earth.", x = NULL, y = NULL
   ) +
   theme_minimal(base_size = 11, base_family = "Lexend Deca Light") +
