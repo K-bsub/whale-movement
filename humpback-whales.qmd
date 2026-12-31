@@ -1,0 +1,98 @@
+---
+title: "How do humpback whales change their movement when they migrate?"
+pagetitle: "Humpback whales"
+description-meta: "Maps and results of 50 humpback whales that were tracked off east Australia."
+format:
+  closeread-html:
+    theme: [cosmo, website/style.scss, website/story.scss]
+    lightbox: false
+    toc: false
+    lang: en
+    cr-style:
+      narrative-background-color-overlay: "#fcfcfbf2"
+      narrative-text-color-overlay: "#191919"
+      narrative-border-radius: 6px
+      section-background-color: "#fcfcfb"
+---
+
+::: {.lead}
+Humpback whales swim straighter and farther each day when they migrate from east Australia to the Antarctic. The movement of 11 whales was compared between their feeding area and their migration area.
+:::
+
+Scroll down to follow the whales.
+
+:::::: {.cr-section layout="sidebar-left"}
+
+These are the paths of 50 humpback whales. Satellite tags were attached to the whales off east Australia between 2008 and 2011. Half of the tracks are shorter than 26 days, and the longest is 286 days. @cr-all
+
+**The migration area.** From October to December, the whales swim south from Australia. The orange dots show their locations in this area. @cr-migration
+
+**The feeding area.** From November to May, the whales are south of 60°S and feed there. The blue dots show their locations in this area. @cr-feeding
+
+The two areas were set by place and month before the whales were compared. The dots show the 40 whales with a track that is long enough. @cr-feeding
+
+**Distance.** 11 whales had at least 5 days in both areas. Each thin line is one whale. The thick line is the mean. The distance increased from **44 to 87 km** each day. It increased for 10 of the 11 whales. @cr-distance
+
+**Move persistence** is a number from 0 to 1. A high number means that the whale swims straight. The mean increased from **0.78 to 0.92**. It increased for 9 of the 11 whales. @cr-persistence
+
+**A check.** Some whales stop to feed off southeast Australia and near New Zealand. For this reason, the comparison was repeated with a smaller migration area. It has only the open ocean from 45 to 60°S. @cr-area
+
+In the check, the change is larger. The distance increased to **117 km** each day and move persistence increased to **0.96**. Both increased for all 11 whales. @cr-check
+
+::: {#cr-all}
+![](website/story/humpback_all.png){fig-alt="Map of the ocean between east Australia and the Antarctic. Orange paths follow the coast of east Australia and then cross the ocean to the south."}
+:::
+
+::: {#cr-migration}
+![](website/story/humpback_migration.png){fig-alt="The same map with orange dots from 25 to 60 degrees south. The other paths are gray."}
+:::
+
+::: {#cr-feeding}
+![](website/story/humpback_feeding.png){fig-alt="The same map with blue dots south of 60 degrees south, near the Antarctic. The other paths are gray."}
+:::
+
+::: {#cr-distance}
+![](website/story/humpback_distance.png){fig-alt="Chart with one line for each of 11 whales. The mean distance increases from 44 km each day in the feeding area to 87 km in the migration area."}
+:::
+
+::: {#cr-persistence}
+![](website/story/humpback_persistence.png){fig-alt="Chart with one line for each of 11 whales. The mean move persistence increases from 0.78 in the feeding area to 0.92 in the migration area."}
+:::
+
+::: {#cr-area}
+![](website/story/humpback_check_area.png){fig-alt="The same map with orange dots only from 45 to 60 degrees south."}
+:::
+
+::: {#cr-check}
+![](website/story/humpback_check.png){fig-alt="Two charts of the check. The mean distance increases from 44 to 117 km each day. The mean move persistence increases from 0.78 to 0.96."}
+:::
+
+::::::
+
+## The result in numbers
+
+| Mean of 11 whales | Feeding area | Migration area, main result | Migration area, check |
+|---|---:|---:|---:|
+| Distance each day | 44 km | 87 km | 117 km |
+| Move persistence (0 to 1) | 0.78 | 0.92 | 0.96 |
+| Straightness (0 to 1) | 0.73 | 0.89 | 0.97 |
+
+**Straightness** compares the direct distance over 3 days with the length of the path.
+
+The [comparison page](species.qmd) shows the humpback whales next to the blue whales.
+
+## Limits
+
+- 11 whales is a small number, and 8 of them were tagged off Eden in southeast Australia in 2008.
+- The tags give locations only. They do not measure feeding.
+- The analysis was repeated in eight ways. The direction was the same each time. In one test with only 4 whales, the change was not clear.
+- The size of the change in move persistence depends on the version of the model.
+
+## Data and methods
+
+The data is free to use (CC0). Bad locations were removed before the analysis.
+
+- **Methods:** [data and areas](https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_whales.md) and [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_result.md)
+- **Feeding places and months:** Andrews-Goff et al. (2018), <https://doi.org/10.1038/s41598-018-30748-4>
+- **Data:** Andrews-Goff V, Gales N, Childerhouse S, Laverick S, Polanowski A, Double M (2023). Movebank Data Repository. <https://doi.org/10.5441/001/1.294>
+- **Land on the map:** Natural Earth

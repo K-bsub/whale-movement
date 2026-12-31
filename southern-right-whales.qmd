@@ -1,0 +1,74 @@
+---
+title: "Where do southern right whales go?"
+pagetitle: "Southern right whales"
+description-meta: "Maps and simple measures of 6 southern right whales that were tracked near Australia and New Zealand."
+format:
+  closeread-html:
+    theme: [cosmo, website/style.scss, website/story.scss]
+    lightbox: false
+    toc: false
+    lang: en
+    cr-style:
+      narrative-background-color-overlay: "#fcfcfbf2"
+      narrative-text-color-overlay: "#191919"
+      narrative-border-radius: 6px
+      section-background-color: "#fcfcfb"
+---
+
+::: {.lead}
+Satellite tags show the paths of 6 southern right whales. The whales left the coast in different directions, and one went as far as 3,950 km from its first location.
+:::
+
+Scroll down to follow the whales.
+
+:::::: {.cr-section layout="sidebar-left"}
+
+These are the paths of 6 southern right whales, tracked between 2009 and 2014. The black dots show the first locations. A gap of more than 3 days has no line. @cr-all
+
+**Auckland Islands, south of New Zealand.** 2 whales stayed near the islands for more than two months in 2009. Then they swam west to the ocean south of Australia. @cr-auckland
+
+**Head of Bight, south Australia.** 3 whales were tracked in 2014. They swam south and west. @cr-bight
+
+**Tasmania.** 1 whale swam to the Antarctic between October 2010 and February 2011. @cr-tasmania
+
+**Farthest distance.** Each dot is one whale. The farthest distances from the first location go from 520 to 3,953 km. The text next to each dot shows the length of the track and the place. @cr-farthest
+
+::: {#cr-all}
+![](website/story/right_all.png){fig-alt="Map of the ocean south of Australia and New Zealand. Paths start at the Auckland Islands, Head of Bight and Tasmania. They go west and south."}
+:::
+
+::: {#cr-auckland}
+![](website/story/right_auckland.png){fig-alt="The same map with 2 paths in color. They go from the Auckland Islands to the west."}
+:::
+
+::: {#cr-bight}
+![](website/story/right_bight.png){fig-alt="The same map with 3 paths in color. They go from Head of Bight to the south and west."}
+:::
+
+::: {#cr-tasmania}
+![](website/story/right_tasmania.png){fig-alt="The same map with 1 path in color. It goes from Tasmania to the Antarctic."}
+:::
+
+::: {#cr-farthest}
+![](website/story/right_farthest.png){fig-alt="Chart with one dot for each of 6 whales. The distances go from 520 to 3,953 km. The tracks are 32 to 169 days long."}
+:::
+
+::::::
+
+## How far do they swim each day?
+
+This could be measured for only 2 whales. It was 40 km and 45 km.
+
+## Limits
+
+- 6 whales cannot show where all southern right whales go.
+- The tracks have gaps. The path in a gap is not known.
+- These whales have [several possible feeding places](https://doi.org/10.1371/journal.pone.0231577), from southwest Australia to the Antarctic. For this reason, no feeding area was set, and the whales are not part of the comparison of feeding and migration.
+
+## Data and methods
+
+The data is free to use (CC BY 4.0). Bad locations were removed for this project.
+
+- **Methods:** [southern right whale data](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md)
+- Andrews-Goff V, Double M, McKay A, Bailleul F (2019). Australian Antarctic Data Centre. <https://doi.org/10.26179/5d37c13fe2ff4>
+- **Land on the map:** Natural Earth

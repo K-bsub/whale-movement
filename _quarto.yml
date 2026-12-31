@@ -6,6 +6,10 @@ project:
     - blue-whales.qmd
     - sperm-whales.qmd
     - species.qmd
+    - humpback-whales.qmd
+    - fin-whales.qmd
+    - pygmy-blue-whales.qmd
+    - southern-right-whales.qmd
 
 website:
   title: "Whale movement"
@@ -18,8 +22,18 @@ website:
     right:
       - text: "Blue whales"
         href: blue-whales.qmd
-      - text: "Sperm whales"
-        href: sperm-whales.qmd
+      - text: "Humpback whales"
+        href: humpback-whales.qmd
+      - text: "Other whales"
+        menu:
+          - text: "Fin whales"
+            href: fin-whales.qmd
+          - text: "Pygmy blue whales"
+            href: pygmy-blue-whales.qmd
+          - text: "Southern right whales"
+            href: southern-right-whales.qmd
+          - text: "Sperm whales"
+            href: sperm-whales.qmd
       - text: "Compare species"
         href: species.qmd
       - text: "Code"

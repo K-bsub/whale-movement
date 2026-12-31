@@ -2,26 +2,68 @@
 title: "Where do sperm whales go?"
 pagetitle: "Sperm whales"
 description-meta: "Maps and simple measures of 43 sperm whales that were tracked with satellite tags."
+format:
+  closeread-html:
+    theme: [cosmo, website/style.scss, website/story.scss]
+    lightbox: false
+    toc: false
+    lang: en
+    cr-style:
+      narrative-background-color-overlay: "#fcfcfbf2"
+      narrative-text-color-overlay: "#191919"
+      narrative-border-radius: 6px
+      section-background-color: "#fcfcfb"
 ---
 
 ::: {.lead}
 Satellite tags show the paths of 43 sperm whales in the Gulf of California and the Gulf of Mexico. During the tracking, all of them stayed within 250 km of the place where their track started.
 :::
 
-![Paths of 43 sperm whales. The blue lines are approximate paths. The black dots show where the tags were attached. Select the map to make it larger.](figures/sperm_tracks.png){fig-alt="Two maps with the same scale. In the Gulf of California, most whale paths are in the middle of the gulf, near 28 degrees north. In the Gulf of Mexico, most paths are south and southeast of the Mississippi Delta. One path goes west."}
+Scroll down to follow the whales.
 
-## What the maps show
+:::::: {.cr-section layout="sidebar-left"}
 
-- **Gulf of California:** 26 whales were tracked in 2007 and 2008. Most paths are in the middle of the gulf.
-- **Gulf of Mexico:** 17 whales were tracked from 2011 to 2013. Most paths are south and southeast of the Mississippi Delta.
+These are the paths of 43 sperm whales. Satellite tags were attached to the whales between 2007 and 2013. The lines are approximate paths. @cr-all
 
-## How far do they swim each day?
+**Gulf of California.** 26 whales were tracked in 2007 and 2008. Most paths are in the middle of the gulf. The black dots show where the tags were attached. @cr-california
 
-The mean distance was **31 km each day**. The whales were different: the lowest mean was 7 km and the highest was 50 km.
+**Gulf of Mexico.** 17 whales were tracked from 2011 to 2013. Most paths are south and southeast of the Mississippi Delta. @cr-mexico
 
-![Mean distance for each day for 22 sperm whales. The other 21 whales had fewer than 5 days with enough locations.](figures/sperm_distance.png){fig-alt="Chart with one dot for each of 22 whales. The values go from 7 to 50 km for each day. The mean is 31 km."}
+**One whale.** This whale went the farthest from its first location: 243 km. Its tag sent locations for 49 days in 2011. It turned many times in one area and then swam southwest. @cr-far
 
-This is the straight line between two locations that are about one day apart. The true path is longer, because whales turn and dive.
+**Whales are different.** This whale swam only 7 km each day. It stayed in a small area for the 9 days of its track. @cr-near
+
+**Distance.** Each dot is one whale. The mean distance was **31 km each day**. The lowest mean was 7 km and the highest was 50 km. @cr-distance
+
+::: {#cr-all}
+![](website/story/sperm_all.png){fig-alt="Map of Mexico and the southern United States. The paths of the sperm whales are in the middle of the Gulf of California and in the north of the Gulf of Mexico."}
+:::
+
+::: {#cr-california}
+![](website/story/sperm_california.png){fig-alt="Map of the Gulf of California. Most whale paths are in the middle of the gulf, near 28 degrees north."}
+:::
+
+::: {#cr-mexico}
+![](website/story/sperm_mexico.png){fig-alt="Map of the Gulf of Mexico. Most paths are south and southeast of the Mississippi Delta. One path goes west."}
+:::
+
+::: {#cr-far}
+![](website/story/sperm_far.png){fig-alt="The same map with the path of one whale in green. The path has many turns southeast of the Mississippi Delta and then goes southwest."}
+:::
+
+::: {#cr-near}
+![](website/story/sperm_near.png){fig-alt="Map of the Gulf of California with the path of one whale in green. The path stays in a small area in the middle of the gulf."}
+:::
+
+::: {#cr-distance}
+![](website/story/sperm_distance.png){fig-alt="Chart with one dot for each of 22 whales. The values go from 7 to 50 km for each day. The mean is 31 km."}
+:::
+
+::::::
+
+## How was the distance measured?
+
+The distance is the straight line between two locations that are about one day apart. The true path is longer, because whales turn and dive. The other 21 whales had fewer than 5 days with enough locations.
 
 ## Limits
 

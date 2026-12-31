@@ -24,7 +24,7 @@ Satellite tags on 143 blue whales show their paths along the west coast of North
 
 Both species swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales. The [comparison page](species.qmd) shows the result and a map of 289 whales of all species.
 
-The [blue whale story](blue-whales.qmd) follows the blue whales. The [sperm whale page](sperm-whales.qmd) describes how sperm whales move. Short pages for the other species will be added.
+The [blue whale story](blue-whales.qmd) follows the blue whales. Short pages show the other species: [humpback whales](humpback-whales.qmd), [fin whales](fin-whales.qmd), [pygmy blue whales](pygmy-blue-whales.qmd), [southern right whales](southern-right-whales.qmd) and [sperm whales](sperm-whales.qmd).
 
 ## Limits
 
