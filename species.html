@@ -46,10 +46,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-3c5387748066bfe2e04b92ea1d4f88a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-ce5de54506b17f1f7ad3c781b9c3782f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
+<script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
+<script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,8 +77,11 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta cr-debug-mode="false">
+<meta cr-remove-header-space="false">
 
 
+<link rel="stylesheet" href="site_libs\quarto-contrib\quarto-project\qmd-lab\closeread\closeread.css">
 <meta property="og:title" content="Compare species">
 <meta property="og:description" content="Open satellite tracking data shows how whales move.">
 <meta property="og:image" content="https://k-bsub.github.io/whale-movement/figures/blue_ne_pacific_tracks.png">
@@ -87,7 +90,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:image:width" content="1600">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -108,9 +111,32 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Blue whales</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./sperm-whales.html"> 
-<span class="menu-text">Sperm whales</span></a>
+    <a class="nav-link" href="./humpback-whales.html"> 
+<span class="menu-text">Humpback whales</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-other-whales" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Other whales</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-other-whales">    
+        <li>
+    <a class="dropdown-item" href="./fin-whales.html">
+ <span class="dropdown-text">Fin whales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pygmy-blue-whales.html">
+ <span class="dropdown-text">Pygmy blue whales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./southern-right-whales.html">
+ <span class="dropdown-text">Southern right whales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./sperm-whales.html">
+ <span class="dropdown-text">Sperm whales</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link active" href="./species.html" aria-current="page"> 
 <span class="menu-text">Compare species</span></a>
@@ -127,12 +153,22 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
+      <!-- user-provided yaml closeread style options -->
+      <style>
+        :root {
+          --cr-section-background-color: #fcfcfb;
+--cr-narrative-border-radius: 6px;
+--cr-narrative-text-color-overlay: #191919;
+--cr-narrative-background-color-overlay: #fcfcfbf2;
+        }
+      </style>
+    
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -141,7 +177,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -156,79 +192,79 @@ ul.task-list li input[type="checkbox"] {
 <div class="lead">
 <p>Blue whales and humpback whales both swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales.</p>
 </div>
-<section id="where-were-the-whales-tracked" class="level2">
-<h2 class="anchored" data-anchor-id="where-were-the-whales-tracked">Where were the whales tracked?</h2>
-<p>The map shows 289 whales from 12 open datasets. The tags sent these locations between 1993 and 2016.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="figures/all_datasets.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Locations of 289 whales, with one location for each day. The numbers of whales are in brackets. The small map shows California and the Gulf of California. Select the map to make it larger."><img src="figures/all_datasets.png" class="img-fluid figure-img" alt="Map of the Pacific Ocean. Blue whales are along the west coast of North America and off Central America. Fin whales and sperm whales are in the Gulf of California, with more fin whales off California and more sperm whales in the Gulf of Mexico. Pygmy blue whales go from south Australia to Indonesia. Humpback whales go from east Australia to the Antarctic. Southern right whales are south of Australia and New Zealand."></a></p>
-<figcaption>Locations of 289 whales, with one location for each day. The numbers of whales are in brackets. The small map shows California and the Gulf of California. Select the map to make it larger.</figcaption>
-</figure>
+<p>Scroll down to compare the species.</p>
+<div class="cr-section cr-column-screen sidebar-left">
+<div class="narrative-col">
+<div class="trigger new-trigger" data-focus-on="cr-all">
+<div class="narrative">
+<p>This map shows 289 whales from 12 open datasets. Each dot is the location of one whale on one day. The tags sent these locations between 1993 and 2016.</p>
 </div>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Whales</th>
-<th style="text-align: right;">Number</th>
-<th>Place</th>
-<th>Use</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Blue</td>
-<td style="text-align: right;">143</td>
-<td>West coast of North America</td>
-<td>Comparison</td>
-</tr>
-<tr class="even">
-<td>Humpback</td>
-<td style="text-align: right;">50</td>
-<td>East Australia to the Antarctic</td>
-<td>Comparison</td>
-</tr>
-<tr class="odd">
-<td>Pygmy blue</td>
-<td style="text-align: right;">24</td>
-<td>Australia to Indonesia</td>
-<td>Small check</td>
-</tr>
-<tr class="even">
-<td>Fin</td>
-<td style="text-align: right;">13</td>
-<td>California and the Gulf of California</td>
-<td>Small check</td>
-</tr>
-<tr class="odd">
-<td>Blue, other tracks</td>
-<td style="text-align: right;">10</td>
-<td>California and the Antarctic</td>
-<td>Small check</td>
-</tr>
-<tr class="even">
-<td>Sperm</td>
-<td style="text-align: right;">43</td>
-<td>Gulf of California and Gulf of Mexico</td>
-<td><a href="./sperm-whales.html">Description</a></td>
-</tr>
-<tr class="odd">
-<td>Southern right</td>
-<td style="text-align: right;">6</td>
-<td>South of Australia and New Zealand</td>
-<td>Map</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="how-much-does-the-movement-change" class="level2">
-<h2 class="anchored" data-anchor-id="how-much-does-the-movement-change">How much does the movement change?</h2>
-<p>Each whale was compared with itself: the value in the migration area minus the value in the feeding area. Only whales with at least 5 days in both areas were used. These are 24 blue whales and 11 humpback whales.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="figures/species_comparison.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Change from the feeding area to the migration area. Each colored dot is one whale. The black dot is the mean, and the black line shows where the true mean probably is. A value above 0 means an increase during migration."><img src="figures/species_comparison.png" class="img-fluid figure-img" alt="Three charts. Distance for each day increases by 17 km for blue whales and by 44 km for humpback whales. Move persistence increases by 0.07 and 0.14. Straightness increases by 0.10 and 0.16. For both species, some whales have a decrease."></a></p>
-<figcaption>Change from the feeding area to the migration area. Each colored dot is one whale. The black dot is the mean, and the black line shows where the true mean probably is. A value above 0 means an increase during migration.</figcaption>
-</figure>
 </div>
+<div class="trigger new-trigger" data-focus-on="cr-blue">
+<div class="narrative">
+<p><strong>Blue whales.</strong> 143 whales were tracked along the west coast of North America. 24 of them had at least 5 days in their feeding area and in their migration area.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-humpback">
+<div class="narrative">
+<p><strong>Humpback whales.</strong> 50 whales were tracked from east Australia to the Antarctic. 11 of them had at least 5 days in both areas.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-distance">
+<div class="narrative">
+<p><strong>Distance.</strong> Each colored dot is one whale. A dot to the right of 0 means that the whale swam farther each day during migration.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-distance">
+<div class="narrative">
+<p>The black dots are the means. The increase was <strong>17 km</strong> each day for blue whales and <strong>44 km</strong> for humpback whales. This difference between the species is clear. The black lines show where the true means probably are.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-persistence">
+<div class="narrative">
+<p><strong>Move persistence</strong> is a number from 0 to 1. A high number means that the whale swims straight. The mean increased for both species. The difference between the species is not clear.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-straightness">
+<div class="narrative">
+<p><strong>Straightness</strong> compares the direct distance over 3 days with the length of the path. The mean also increased for both species. The difference between the species is not clear.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-other">
+<div class="narrative">
+<p><strong>The other whales.</strong> These 96 whales are not in the main comparison. Some were used for small checks, and the others were only described.</p>
+</div>
+</div>
+</div>
+<div class="sticky-col">
+<div class="sticky-col-stack">
+<div id="cr-all" class="sticky">
+<p><img src="website/story/species_all.png" class="img-fluid" alt="Map of the Pacific Ocean. Blue whales are along the west coast of North America and off Central America. Fin whales and sperm whales are near Mexico. Pygmy blue whales go from south Australia to Indonesia. Humpback whales go from east Australia to the Antarctic. Southern right whales are south of Australia and New Zealand."></p>
+</div>
+<div id="cr-blue" class="sticky">
+<p><img src="website/story/species_blue.png" class="img-fluid" alt="The same map with only the blue whales in color. They are along the west coast of North America and off Central America."></p>
+</div>
+<div id="cr-humpback" class="sticky">
+<p><img src="website/story/species_humpback.png" class="img-fluid" alt="The same map with only the humpback whales in color. They go from east Australia to the Antarctic."></p>
+</div>
+<div id="cr-distance" class="sticky">
+<p><img src="website/story/species_distance.png" class="img-fluid" alt="Chart of the change in distance each day. The mean change is 17 km for blue whales and 44 km for humpback whales. Some blue whales have a decrease."></p>
+</div>
+<div id="cr-persistence" class="sticky">
+<p><img src="website/story/species_persistence.png" class="img-fluid" alt="Chart of the change in move persistence. The mean change is 0.07 for blue whales and 0.14 for humpback whales."></p>
+</div>
+<div id="cr-straightness" class="sticky">
+<p><img src="website/story/species_straightness.png" class="img-fluid" alt="Chart of the change in straightness. The mean change is 0.10 for blue whales and 0.16 for humpback whales."></p>
+</div>
+<div id="cr-other" class="sticky">
+<p><img src="website/story/species_other.png" class="img-fluid" alt="The same map with the other whales in color: pygmy blue, fin, sperm, southern right, Antarctic blue and other blue whales off California."></p>
+</div>
+</div>
+</div>
+</div>
+<section id="the-result-in-numbers" class="level2">
+<h2 class="anchored" data-anchor-id="the-result-in-numbers">The result in numbers</h2>
+<p>Each whale was compared with itself: the value in the migration area minus the value in the feeding area.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -259,10 +295,6 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<ul>
-<li><strong>Move persistence</strong> is a number from 0 to 1. A high number means that the whale swims straight. A low number means that it turns often and usually moves slowly.</li>
-<li><strong>Straightness</strong> compares the direct distance over 3 days with the length of the path.</li>
-</ul>
 </section>
 <section id="is-the-species-the-reason" class="level2">
 <h2 class="anchored" data-anchor-id="is-the-species-the-reason">Is the species the reason?</h2>
@@ -273,6 +305,63 @@ ul.task-list li input[type="checkbox"] {
 <li>The years and the types of tags were also different.</li>
 </ul>
 <p>Tracks of both species in the same ocean are necessary to answer this question.</p>
+</section>
+<section id="which-whales-are-on-the-map" class="level2">
+<h2 class="anchored" data-anchor-id="which-whales-are-on-the-map">Which whales are on the map?</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Whales</th>
+<th style="text-align: right;">Number</th>
+<th>Place</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="./blue-whales.html">Blue</a></td>
+<td style="text-align: right;">143</td>
+<td>West coast of North America</td>
+<td>Comparison</td>
+</tr>
+<tr class="even">
+<td><a href="./humpback-whales.html">Humpback</a></td>
+<td style="text-align: right;">50</td>
+<td>East Australia to the Antarctic</td>
+<td>Comparison</td>
+</tr>
+<tr class="odd">
+<td><a href="./pygmy-blue-whales.html">Pygmy blue</a></td>
+<td style="text-align: right;">24</td>
+<td>Australia to Indonesia</td>
+<td>Small check</td>
+</tr>
+<tr class="even">
+<td><a href="./fin-whales.html">Fin</a></td>
+<td style="text-align: right;">13</td>
+<td>California and the Gulf of California</td>
+<td>Small check</td>
+</tr>
+<tr class="odd">
+<td>Blue, other tracks</td>
+<td style="text-align: right;">10</td>
+<td>California and the Antarctic</td>
+<td>Small check</td>
+</tr>
+<tr class="even">
+<td><a href="./sperm-whales.html">Sperm</a></td>
+<td style="text-align: right;">43</td>
+<td>Gulf of California and Gulf of Mexico</td>
+<td>Description</td>
+</tr>
+<tr class="odd">
+<td><a href="./southern-right-whales.html">Southern right</a></td>
+<td style="text-align: right;">6</td>
+<td>South of Australia and New Zealand</td>
+<td>Description</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="what-do-the-other-whales-show" class="level2">
 <h2 class="anchored" data-anchor-id="what-do-the-other-whales-show">What do the other whales show?</h2>
@@ -729,38 +818,6 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
 
 
 
