@@ -1,0 +1,68 @@
+# Do the fin whales agree with the published study?
+
+**The check is too weak to confirm the study.** Nothing disagrees with it, but only 4 fin whales can be compared. The study probably used the same 4 whales, so this is a check of the method and gives no independent evidence.
+
+The study is [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9), found through PubMed. It used 97 fin whales and 171 blue whales off the west coast of North America.
+
+![Move persistence of fin and blue whales off California](../figures/fin_study.png)
+
+## Are they the same whales?
+
+**Probably yes.** The study does not give a list of the tags, but three facts support this:
+
+- Both datasets have fin whales from the tagging groups 2014CA and 2015CA. The same research group tagged them.
+- The study needed a track part longer than 6 days. The 4 fin whales of this project have such a part.
+- For these groups, the study has a very large variation in the number of locations each day. This fits tags that also send GPS locations, such as the tags in this project.
+
+The 8 blue whales of the same years are probably also in the study.
+
+## Is the model comparable?
+
+**Only partly.** The values of the main version cannot be compared directly with the study. For this reason, the correlated random walk was also used.
+
+| Setting | Irvine et al. | This project |
+|---|---|---|
+| Time step | 12 hours | 12 hours |
+| Tracks are divided at gaps | longer than 3 days | longer than 3 days |
+| Shortest track part | 6 days | 6 days and 20 locations |
+| Speed limit for fin whales | 15 km/h | 25 km/h |
+| Model of the locations | Correlated random walk | One step |
+| Move persistence | Calculated in a second step, with ocean data | Calculated together with the locations |
+
+## Results
+
+Off California, in July and August of 2014 and 2015:
+
+| Version | Fin whales (4) | Blue whales (8) | Fin minus blue (95% interval) |
+|---|---:|---:|---:|
+| One step (main) | 0.71 | 0.76 | -0.06 (-0.30 to 0.19) |
+| Correlated random walk | 0.60 | 0.55 | 0.05 (-0.10 to 0.20) |
+| Correlated random walk, Argos only, 15 km/h | 0.51 | 0.44 | 0.07 (-0.14 to 0.28) |
+
+The differences were calculated before the numbers were rounded.
+
+| What the study found | This project | Agrees? |
+|---|---|---|
+| Fin whales have move persistence values from 0.01 to 0.99 | 0.40 to 0.78 with the correlated random walk | Yes, but this is a weak test |
+| Blue whales generally have higher values than fin whales | No clear difference. The direction depends on the version | Not confirmed |
+| Fin whales have lower values in shallow water | Not tested. Four whales are too few | Not known |
+| Lower values mean more feeding dives | Not tested. The dive data was not downloaded | Not known |
+
+**Why the difference between the species can be missing here:** the study includes blue whales from the complete west coast and from all months. Many of these whales were migrating. The 8 blue whales here were in the feeding area.
+
+The fin whales swam 77 km each day and the blue whales 56 km. This difference is also not clear (21 km, from -3 to 45).
+
+## What this means for the project
+
+- The settings of the project are similar to the published settings.
+- The values of move persistence change with the version. Thus values from different studies must not be compared directly.
+- Fin whales are not part of the comparison of feeding and migration. According to the study, fin whales are off this coast in all seasons.
+
+## Methods
+
+- [Fin and blue whale data](fin_and_blue_whales.md)
+- [Model choice](model_choice.md)
+
+The code is in [25_compare_fin_study.R](../R/25_compare_fin_study.R).
+
+Data: Irvine et al. (2019), [doi:10.5441/001/1.47h576f2](https://doi.org/10.5441/001/1.47h576f2), and Irvine et al. (2020), [doi:10.5441/001/1.98f5r6d0](https://doi.org/10.5441/001/1.98f5r6d0) (CC0)

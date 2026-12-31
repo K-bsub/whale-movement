@@ -64,6 +64,15 @@ The mean distance is **31 km each day**. The lowest mean of one whale is 7 km an
 - **Measure:** a day starts at the time of the first location. The distance is the straight line between the locations nearest to the start and the end of the day. Each location must be within 3 hours of this time.
 - The true path is longer than the straight line.
 
+## Move persistence
+
+Move persistence is a value from 0 to 1. A higher value means a straighter path. The [model of all species](model_choice.md) gives a result for 25 of the 43 whales. The other tracks are too short.
+
+- The mean is **0.71**. The lowest mean of one whale is 0.32 and the highest is 0.93.
+- The two places have almost the same mean: 0.72 in the Gulf of California (9 whales) and 0.71 in the Gulf of Mexico (16 whales).
+
+The code is in [26_model_sperm.R](../R/26_model_sperm.R).
+
 ## Limits
 
 - The tracks are short. They do not show the movement of a full year.

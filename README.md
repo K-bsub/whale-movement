@@ -54,6 +54,8 @@ source("R/21_clean_pygmy_and_right.R")       # clean the pygmy blue whale and so
 source("R/22_map_pygmy_and_right.R")         # draw the map of these whales
 source("R/23_sperm_measures.R")            # calculate the distance for each day of the sperm whales
 source("R/24_model_pygmy.R")               # run the model on the pygmy blue whales and show 5 whales
+source("R/25_compare_fin_study.R")          # compare the fin whales with a published study
+source("R/26_model_sperm.R")               # run the model on the sperm whales
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
@@ -69,7 +71,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 ## Other species
 
 - **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale page](https://k-bsub.github.io/whale-movement/sperm-whales.html) and the [sperm whale data](docs/sperm_whales.md).
-- **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md).
+- **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md) and the [comparison with a published study](docs/fin_study.md).
 - **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md) and the [humpback whale result](docs/humpback_result.md). They also swim straighter and farther each day in the migration area.
 - **Pygmy blue whales and southern right whales:** 24 and 6 whales from the waters near Australia and New Zealand. See the [data and the areas](docs/pygmy_and_right_whales.md) and the [pygmy blue whale result](docs/pygmy_result.md).
 

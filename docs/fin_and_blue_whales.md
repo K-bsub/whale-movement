@@ -36,9 +36,9 @@ The [area rule](area_rule.md) is the same as before.
 
 ## Can the fin whales test the method?
 
-**Only partly.** 8 of the 13 fin whales have a track part that is long enough for the model (more than 6 days and 20 or more locations). The model gives a usable result for 7 of them: 4 from California and 3 from the Gulf of California.
+**Only partly.** The [comparison with the published study](fin_study.md) gives the result. 8 of the 13 fin whales have a track part that is long enough for the model (more than 6 days and 20 or more locations). The model gives a usable result for 7 of them: 4 from California and 3 from the Gulf of California.
 
-- [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) studied blue and fin whales off the US west coast. Only the 4 whales from California are from the same area.
+- [Irvine et al. (2025)](https://doi.org/10.1186/s40462-025-00542-9) studied blue and fin whales off the US west coast. Only the 4 whales from California are from the same area. The study probably used the same 4 whales.
 - According to [Jiménez-López et al. (2019)](https://doi.org/10.1371/journal.pone.0209324), the fin whales of the Gulf of California are probably a resident population. No tagged whale left the Gulf.
 
 ## Cleaning rules
