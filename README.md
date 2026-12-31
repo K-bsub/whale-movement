@@ -55,7 +55,7 @@ source("R/22_map_pygmy_and_right.R")         # draw the map of these whales
 source("R/23_sperm_measures.R")            # calculate the distance for each day of the sperm whales
 ```
 
-Two datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
+Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
 
 The scripts save the data in `data/` and the maps in `figures/`. The maps of the story page are in `website/story/`.
 
@@ -70,7 +70,7 @@ Blue whales swim straighter and farther each day in the migration area. Read the
 - **Sperm whales:** 43 whales from the Gulf of California and the Gulf of Mexico. See the [sperm whale page](https://k-bsub.github.io/whale-movement/sperm-whales.html) and the [sperm whale data](docs/sperm_whales.md).
 - **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin and blue whale data](docs/fin_and_blue_whales.md).
 - **Humpback whales:** 50 whales from east Australia. See the [humpback whale data and areas](docs/humpback_whales.md) and the [humpback whale result](docs/humpback_result.md). They also swim straighter and farther each day in the migration area.
-- **Pygmy blue whales and southern right whales:** 11 and 6 whales from the waters near Australia and New Zealand. See the [data and the proposed areas](docs/pygmy_and_right_whales.md).
+- **Pygmy blue whales and southern right whales:** 24 and 6 whales from the waters near Australia and New Zealand. See the [data and the proposed areas](docs/pygmy_and_right_whales.md).
 
 ## Build the website
 
@@ -93,7 +93,7 @@ The first command shows the website on your computer. The second command puts it
 
 Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2 (CC0 1.0)
 
-The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale datasets (CC0 1.0). The [fin and blue whale data](docs/fin_and_blue_whales.md) page names four more datasets (CC0 1.0). The [humpback whale data](docs/humpback_whales.md) page names one dataset (CC0 1.0). The [pygmy blue whale and southern right whale data](docs/pygmy_and_right_whales.md) page names two datasets (CC BY 4.0).
+The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale datasets (CC0 1.0). The [fin and blue whale data](docs/fin_and_blue_whales.md) page names four more datasets (CC0 1.0). The [humpback whale data](docs/humpback_whales.md) page names one dataset (CC0 1.0). The [pygmy blue whale and southern right whale data](docs/pygmy_and_right_whales.md) page names three datasets (CC BY 4.0).
 
 ## Reference
 

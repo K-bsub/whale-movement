@@ -52,20 +52,25 @@ add_humpback_area <- function(d, rule = humpback_rule, move_south = 0, move_mont
   mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
 }
 
-# ---- Pygmy blue whales of west Australia (docs/pygmy_and_right_whales.md) ----
+# ---- Pygmy blue whales of Australia (docs/pygmy_and_right_whales.md) ----
 
-# This rule is a proposal. Latitudes are in degrees south.
+# This rule is a proposal. Latitudes are in degrees south. There are two feeding areas.
 pygmy_rule <- list(
-  feed_north = 31, feed_south = 36, feed_months = 3:5,
-  mig_north = 10, mig_south = 31, mig_months = 4:6
+  perth_north = 31, perth_south = 36, perth_east = 116, perth_months = 3:4,  # near the Perth Canyon
+  south_west = 125, south_north = 31, south_months = 1:7,                    # off south Australia
+  mig_north = 10, mig_months = 4:6                                           # between the feeding areas and Indonesia
 )
 
-# "move_south" moves the limit between the two areas
-add_pygmy_area <- function(d, rule = pygmy_rule, move_south = 0, move_month = 0) {
+# "move_perth" moves the north limit of the Perth area to the south, in degrees.
+# "move_east" moves the west limit of the area off south Australia to the east, in degrees.
+add_pygmy_area <- function(d, rule = pygmy_rule, move_perth = 0, move_east = 0, move_month = 0) {
   south <- -d$lat
-  feeding <- south >= rule$feed_north + move_south & south < rule$feed_south &
-    d$month %in% move_months(rule$feed_months, move_month)
-  migration <- south >= rule$mig_north & south < rule$mig_south + move_south &
+  in_perth <- south >= rule$perth_north + move_perth & south < rule$perth_south & d$lon < rule$perth_east
+  in_south <- south >= rule$south_north & d$lon >= rule$south_west + move_east
+  feeding <- (in_perth & d$month %in% move_months(rule$perth_months, move_month)) |
+    (in_south & d$month %in% move_months(rule$south_months, move_month))
+  # Migration is the water between the two feeding areas and 10 degrees south
+  migration <- !in_perth & !in_south & south >= rule$mig_north & south < rule$perth_south &
     d$month %in% move_months(rule$mig_months, move_month)
   mutate(d, area = case_when(feeding ~ "Feeding", migration ~ "Migration", TRUE ~ "Not used"))
 }

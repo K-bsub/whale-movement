@@ -1,3 +1,4 @@
 dataset,file,original_name,md5,page
 pygmy_blue_australia,locations.csv,pbw_2009_2011_Argos_sp_filt.csv,d80e2dd2a647f45b760ca1891fe6678c,https://data.aad.gov.au/eds/4656/download
 southern_right_australia,locations.txt,All_tracks_SRW.txt,ee417163634a50ae2dbe09477e99b72b,https://data.aad.gov.au/eds/4944/download
+pygmy_blue_south_australia,bw_3h_ssm.RDS,bw_3h_ssm.RDS,cf83ae816f68ad49d43340f0ceee0ad0,https://data.aad.gov.au/eds/5094/download

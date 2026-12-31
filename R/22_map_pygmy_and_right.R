@@ -24,17 +24,19 @@ right <- read_clean("southern_right_whales")
 
 # Use the track parts that are long enough for the model
 suitable <- suitable_parts(pygmy)
-count_days <- function(move_south = 0, move_month = 0) {
-  add_pygmy_area(suitable, move_south = move_south, move_month = move_month) |>
-    group_by(whale_id) |>
-    summarise(feeding = n_distinct(day[area == "Feeding"]), migration = n_distinct(day[area == "Migration"]))
+count_days <- function(...) {
+  add_pygmy_area(suitable, ...) |>
+    group_by(region, whale_id) |>
+    summarise(feeding = n_distinct(day[area == "Feeding"]), migration = n_distinct(day[area == "Migration"]), .groups = "drop")
 }
 cat("Days in each area\n")
 print(as.data.frame(count_days()))
-tests <- list("Proposed rule" = c(0, 0), "Limit 1 degree north" = c(-1, 0), "Limit 1 degree south" = c(1, 0),
-              "Months 1 month earlier" = c(0, -1), "Months 1 month later" = c(0, 1))
+tests <- list("Proposed rule" = list(),
+              "Perth limit 1 degree north" = list(move_perth = -1), "Perth limit 1 degree south" = list(move_perth = 1),
+              "South Australia limit 5 degrees west" = list(move_east = -5), "South Australia limit 5 degrees east" = list(move_east = 5),
+              "Months 1 month earlier" = list(move_month = -1), "Months 1 month later" = list(move_month = 1))
 cat("\nWhales with 5 or more days in both areas\n")
-print(sapply(tests, function(t) with(count_days(t[1], t[2]), sum(feeding >= 5 & migration >= 5))))
+print(sapply(tests, function(t) with(do.call(count_days, t), sum(feeding >= 5 & migration >= 5))))
 
 # ---- Map ----
 
@@ -79,12 +81,12 @@ panel <- function(d, groups, colours, title, subtitle, lon, lat, width, height) 
           plot.subtitle = element_text(colour = "#52514e"))
 }
 figure <- panel(add_pygmy_area(pygmy), "area", c("Feeding" = "#257de0", "Migration" = "#f47230", "Not used" = "#b9b8b2"),
-                "Pygmy blue whales", "11 whales, 2009-2012\nColors: proposed areas", 117, -20, 5000, 5600) +
+                "Pygmy blue whales", "24 whales, 2009-2016\nColors: proposed areas", 125, -21, 5000, 5600) +
   panel(right, "region", c("Auckland Islands" = "#257de0", "Head of Bight" = "#f47230", "Tasmania" = "#1a8a6a"),
         "Southern right whales", "6 whales, 2009-2014\nColors: places where the tags were attached", 137, -50, 5000, 5600) +
   plot_annotation(
     caption = paste("Gray lines: approximate paths. A gap of more than 3 days has no line. Both maps have the same scale.",
-                    "Data: Andrews-Goff et al. (2018, 2019), Australian Antarctic Data Centre (CC BY 4.0). Land: Natural Earth.", sep = "\n"),
+                    "Data: Andrews-Goff et al. (2018, 2019, 2020), Australian Antarctic Data Centre (CC BY 4.0). Land: Natural Earth.", sep = "\n"),
     theme = theme(plot.caption = element_text(family = "Lexend Deca Light", colour = "#52514e", size = 8, hjust = 0),
                   plot.background = element_rect(fill = "#fcfcfb", colour = NA)))
 ggsave("figures/pygmy_and_right_tracks.png", figure, width = 10, height = 7.2, dpi = 200, device = ragg::agg_png)

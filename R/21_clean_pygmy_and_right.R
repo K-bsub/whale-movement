@@ -1,5 +1,5 @@
-# Clean the tracks of the pygmy blue whales (2009-2012) and the southern right whales (2009-2014) near Australia.
-# Input:  data/raw/pygmy_blue_australia/, data/raw/southern_right_australia/
+# Clean the tracks of the pygmy blue whales (2009-2016) and the southern right whales (2009-2014) near Australia.
+# Input:  data/raw/pygmy_blue_australia/, data/raw/pygmy_blue_south_australia/, data/raw/southern_right_australia/
 # Output: data/processed/pygmy_blue_whales.csv, data/processed/southern_right_whales.csv
 # Run from the project folder: source("R/21_clean_pygmy_and_right.R")
 
@@ -14,6 +14,13 @@ pygmy <- read_csv("data/raw/pygmy_blue_australia/locations.csv", show_col_types 
   transmute(region = "West Australia", species = "Balaenoptera musculus brevicauda", whale_id = as.character(ptt),
             time = as.POSIXct(gmt, format = "%d/%m/%Y %H:%M", tz = "UTC"),
             lon = longitude, lat = latitude, argos_class = class, source = "argos", visible = TRUE)
+
+# This file is the result of a model. It also has the measured locations in the table "data", and only these are used.
+# The authors split tracks with long gaps into parts (for example 123227A and 123227B). The parts are put together again.
+pygmy_south <- readRDS("data/raw/pygmy_blue_south_australia/bw_3h_ssm.RDS")$data |>
+  transmute(region = "South Australia", species = "Balaenoptera musculus brevicauda", whale_id = sub("[A-Z]+$", "", id),
+            time = date, lon, lat, argos_class = lc, source = "argos", visible = TRUE)
+pygmy <- bind_rows(pygmy, pygmy_south)
 
 # This file has two date formats
 places <- c(NZ = "Auckland Islands", SA = "Head of Bight", TAS = "Tasmania")

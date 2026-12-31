@@ -27,7 +27,7 @@ for (i in seq_len(nrow(files))) {
   message("Downloaded: ", path)
 }
 
-# Two datasets are on the website of the Australian Antarctic Data Centre.
+# Three datasets are on the website of the Australian Antarctic Data Centre.
 # The download page asks for an email address, so these files are downloaded by hand.
 by_hand <- read_csv("data/datasets_by_hand.csv", show_col_types = FALSE)
 
