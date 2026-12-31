@@ -50,6 +50,20 @@ The chosen method is **two steps with 12 hours**.
 - The area model found a false difference too often. It expects that each value is independent of the value before it. But a whale continues the same movement for days, so the model is too certain.
 - The 24-hour step did not find more differences.
 
+## Test of the one-step version
+
+The random walk fits the [humpback whales](humpback_result.md) badly in one check. For this reason, the one-step version of the model is tested with the same 180 simulated sets.
+
+**The pass rule.** It was written on December 30, 2026, before the test ran.
+
+1. The one-step version gives a result in at least 90% of the sets.
+2. With no difference, it finds a false difference in at most 10% of the sets.
+
+- **Pass (both rules):** the one-step version is used for all species.
+- **Fail:** the random walk stays the main version, and the one-step result is shown beside it.
+
+The test also reports how often the one-step version finds the true difference. This number is not in the pass rule.
+
 ## Correction
 
 The test was repeated on December 29, 2026, after a correction of the [cleaning rules](cleaning_rules.md). The choice is the same.
