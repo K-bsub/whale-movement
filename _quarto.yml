@@ -14,6 +14,7 @@ project:
     - pygmy-blue-whales.qmd
     - southern-right-whales.qmd
     - methods.qmd
+    - movement-model.qmd
 
 website:
   title: "Whale movement"
@@ -42,7 +43,11 @@ website:
           - text: "Sperm whales"
             href: sperm-whales.qmd
       - text: "Methods"
-        href: methods.qmd
+        menu:
+          - text: "Steps of the analysis"
+            href: methods.qmd
+          - text: "Movement model"
+            href: movement-model.qmd
       - text: "Code"
         href: https://github.com/K-bsub/whale-movement
   page-footer:

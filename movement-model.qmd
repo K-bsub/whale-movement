@@ -1,0 +1,181 @@
+---
+title: "Movement Model"
+pagetitle: "Movement model"
+description-meta: "How the movement model estimates the locations and the move persistence of a whale, with interactive examples."
+format:
+  closeread-html:
+    theme: [cosmo, website/style.scss, website/story.scss, website/methods.scss]
+    lightbox: false
+    toc: false
+    lang: en
+    cr-style:
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
+      narrative-border-radius: 6px
+      section-background-color: "#113c65"
+---
+
+::: {.lead}
+The tags send locations with errors, at irregular times. The movement model estimates where the whale was every 12 hours, and how straight it swam.
+:::
+
+Scroll down to see the model with a real whale, or go to the interactive examples: [one step](#one-step), [location quality](#location-quality) and [known answer](#known-answer).
+
+:::::: {.cr-section layout="sidebar-left"}
+
+**The data.** This is the example whale of the Methods page during 20 days in October and November 2007. It left southern California and swam south to Mexico. The tag sent 30 locations. @cr-all
+
+**Location errors.** Each location has a quality class. Class 3 is the best, and class B has the largest errors. The ellipses show how large the model expects each error to be. @cr-errors
+
+**Two rules.** The model has one rule for the movement and one rule for the errors. Movement: the next step is usually similar to the step before. Errors: a location with a low quality can be far from the true location. @cr-errors
+
+**Model locations.** The model uses both rules and all locations together. The result is one location for each 12 hours, also at times when the tag sent nothing. Most model locations are between the locations from the tag. @cr-estimates
+
+The ellipses are larger where the tag sent few or inaccurate locations. @cr-estimates
+
+**Move persistence.** At the same time, the model estimates how similar each step is to the step before. Near the islands off California, the whale turned more often. Then it swam straight to the south. @cr-persistence
+
+**Uncertainty.** The line is the estimate for September to December. The light area is the 95% confidence interval. It is wide, so the value of one whale on one day is uncertain. For this reason, the analysis uses the mean of many days and many whales. @cr-uncertainty
+
+::: {#cr-all}
+![](website/story/model_locations.png){fig-alt="Map of 30 locations of one whale from southern California to Baja California. Colors show three groups of quality classes."}
+:::
+
+::: {#cr-errors}
+![](website/story/model_errors.png){fig-alt="The same map with an ellipse around each location. The ellipses of classes A and B are the largest."}
+:::
+
+::: {#cr-estimates}
+![](website/story/model_estimates.png){fig-alt="The same map with 40 model locations in a smooth track. Ellipses show the uncertainty of each model location."}
+:::
+
+::: {#cr-persistence}
+![](website/story/model_persistence.png){fig-alt="The same map with move persistence as the color. Green dots are near the islands off California. Yellow dots are on the straight track to the south."}
+:::
+
+::: {#cr-uncertainty}
+![](website/story/model_uncertainty.png){fig-alt="Chart of move persistence from September to December. The estimate is between 0.38 and 0.89, and the 95% confidence interval is wide."}
+:::
+
+::::::
+
+## One Step
+
+This is the movement rule. The model expects that the next step is the step before, multiplied by the move persistence. Then it adds a random movement.
+
+**Example:** a whale swam 20 km to the east in the last 12 hours. With a move persistence of 0.8, the expected next step is 16 km to the east. The dots show 200 possible next locations.
+
+```{=html}
+<div class="method-tool" id="step-tool">
+  <div class="tool-controls"><label for="step-persistence">Move persistence: <output id="step-value" for="step-persistence">0.80</output></label>
+    <input type="range" id="step-persistence" min="0" max="1" step="0.05" value="0.8"></div>
+  <svg class="tool-plot" viewBox="0 0 800 380" role="img" aria-label="The step before, the expected next step and 200 possible next locations"></svg>
+  <ul class="tool-key"><li><span style="background:#8fb0ca"></span>Step before</li><li><span style="background:#ffffff"></span>Expected next location</li><li><span style="background:#fdf6b2"></span>Possible next locations</li></ul>
+  <p class="tool-text" aria-live="polite"></p>
+</div>
+```
+
+The move persistence can change along the track, but only slowly. Thus one unusual step does not change the value much.
+
+## Location Quality
+
+This is the error rule. Two locations arrive at almost the same time. Location 1 has class 2. Select the class of location 2 to see where the estimate goes.
+
+```{=html}
+<div class="method-tool" id="quality-tool">
+  <div class="tool-controls"><label for="quality-class">Class of location 2</label><select id="quality-class"></select></div>
+  <svg class="tool-plot" viewBox="0 0 800 380" role="img" aria-label="Two locations with their errors and the estimated location"></svg>
+  <ul class="tool-key"><li><span style="background:#8fb0ca"></span>Location 1</li><li><span style="background:#ff86cf"></span>Location 2</li><li><span style="background:#fdf6b2"></span>Estimate</li></ul>
+  <p class="tool-text" aria-live="polite">The example loads when it is on the screen.</p>
+</div>
+```
+
+The size of each circle is the expected error of the class. This example is simplified. The full model also uses the movement before and after these locations.
+
+## Known Answer
+
+For a real whale, the correct answer is not known. For a simulated whale, it is. This whale travels for 15 days, turns often for 15 days and travels again for 15 days. The model received only the locations from the tag. Select the tag settings to see how well the model works.
+
+```{=html}
+<div class="method-tool" id="answer-tool">
+  <div class="tool-controls">
+    <div><label for="answer-days">Locations each day</label> <select id="answer-days"><option>1</option><option selected>3</option><option>10</option></select></div>
+    <div><label for="answer-quality">Quality</label> <select id="answer-quality"><option value="good">Good (class 3)</option><option value="mixed" selected>Mixed, as for the blue whales</option><option value="low">Low (class B)</option></select></div></div>
+  <div class="tool-pair">
+    <figure><figcaption>Track</figcaption><svg class="tool-plot" viewBox="0 0 400 400" role="img" aria-label="The true track, the locations from the tag and the model track"></svg></figure>
+    <figure><figcaption>Move persistence</figcaption><svg class="tool-plot" viewBox="0 0 400 400" role="img" aria-label="The true move persistence and the estimate of the model"></svg></figure>
+  </div>
+  <ul class="tool-key"><li><span style="background:#ff9a5c"></span>Correct answer</li><li><span style="background:#8fb0ca"></span>Locations from the tag</li><li><span style="background:#fdf6b2"></span>Model</li></ul>
+  <p class="tool-text" aria-live="polite">The example loads when it is on the screen.</p>
+</div>
+```
+
+**What this indicates:** the model usually finds which days have straighter movement, but its values are too high and the difference is much too small. Thus a value of 0.9 is not a measurement of one behavior. It is useful only in comparison with other values from the same model.
+
+## Estimation
+
+Each track part has its own model. The model does not know these numbers before it starts:
+
+- the size of the random movement
+- the size of the location errors
+- how fast the move persistence can change
+
+It tests many values and selects those that fit the locations best. This method is called maximum likelihood. All locations of the track part are used, so a location on Friday also helps to estimate the location on Thursday.
+
+::: {.callout-note collapse="true" icon="false"}
+## Equations
+
+**Movement:** x<sub>t</sub> = x<sub>t−1</sub> + γ<sub>t</sub> (x<sub>t−1</sub> − x<sub>t−2</sub>) + random movement
+
+**Move persistence:** logit(γ<sub>t</sub>) = logit(γ<sub>t−1</sub>) + random change
+
+**Location from the tag:** y<sub>t</sub> = x<sub>t</sub> + location error
+
+- x is the true location, y is the location from the tag, and γ is the move persistence.
+- The logit changes a number from 0 to 1 into a number without limits.
+- If the time between two locations is longer, the expected step, the random movement and the random change are larger.
+- The random parts have a normal distribution. The size of the location error is different for each quality class.
+:::
+
+## Model Versions
+
+Three versions of the model were compared. They are different in how they use the locations and the move persistence.
+
+| Version | How it works |
+|---|---|
+| **One step** (used for all species) | Estimates the locations and the move persistence together |
+| Random walk, two steps | Estimates the locations first, without an expected direction. Then it calculates move persistence |
+| Correlated random walk, two steps | Estimates the locations first, and expects a similar speed and direction. Then it calculates move persistence |
+
+The one-step version was selected because the random walk did not fit the humpback whales well. In the one-step version, the location errors are also part of the move persistence estimate. The [sensitivity check](methods.qmd#sensitivity-check) shows the results of all versions.
+
+## Second Model
+
+A hidden Markov model was used as a second check. It does not give a number from 0 to 1. It gives each day one of two types of movement. The model finds the two types from the distance and the turning angle of each day.
+
+| Invented example | Distance | Turns | Probable type |
+|---|---:|---|---|
+| Monday | 105 km | Small | Travel |
+| Tuesday | 30 km | Large | Search |
+
+The chance of "travel" was then compared between the feeding area and the migration area. "Search" is only a name for this type of movement. It does not prove that a whale was feeding.
+
+## Limits
+
+- The model describes movement. It does not know if a whale feeds, rests or travels.
+- Values of move persistence depend on the version of the model and on the number of locations each day.
+- Each track part has its own model, so values from different whales are not directly comparable. In the main analysis, each whale is compared with itself.
+- The model makes differences between areas smaller than they are. In the [simulation test](methods.qmd#simulation-test), it measured about 10% of the true difference for blue whales.
+
+## Sources
+
+- **Movement model:** Jonsen et al. (2023), aniMotum. <https://doi.org/10.1111/2041-210X.14060>. The equations come from the [code of the package](https://github.com/ianjonsen/aniMotum/blob/master/src/TMB/sub/mp.hpp).
+- **Move persistence:** Jonsen et al. (2019). <https://doi.org/10.1002/ecy.2566>
+- **Hidden Markov model:** McClintock and Michelot (2018), momentuHMM. <https://doi.org/10.1111/2041-210X.12995>
+- **Choice of the model in this project:** [model choice](https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md), [method choice](https://github.com/K-bsub/whale-movement/blob/main/docs/method_choice.md) and [hidden Markov model test](https://github.com/K-bsub/whale-movement/blob/main/docs/hmm_test.md)
+- **Data of the example whale:** Mate et al. (2019), Movebank Data Repository. <https://doi.org/10.5441/001/1.5ph88fk2>
+- **Land on the maps:** Natural Earth
+
+```{=html}
+<script src="website/map/model.js"></script>
+```

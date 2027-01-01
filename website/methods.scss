@@ -37,3 +37,15 @@
   .check-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .6rem; font-size: .9rem; }
   .tool-text { min-height: 7em; }
 }
+// Drawings of the Movement Model page
+.tool-plot { display: block; width: 100%; max-height: 62vh; border: 1px solid #7ba3c6; border-radius: 6px; }
+.tool-plot text { fill: #d5e3ee; font: 300 15px "Lexend Deca", sans-serif; }
+.tool-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+.tool-pair figure { margin: 0; }
+.tool-pair figcaption { font-size: 1rem; color: #eef5fa; margin-bottom: .3rem; }
+.callout.callout-style-default { border: 1px solid #7ba3c6; border-radius: 6px; }
+.callout.callout-style-default > .callout-header { background: #0c2d4d !important; color: #eef5fa; }
+.callout .callout-toggle::before { filter: brightness(0) invert(1); opacity: 1 !important; }
+.callout .callout-body { font-weight: 300; }
+.callout .callout-body strong { font-weight: 600; }
+@media (max-width: 600px) { #step-tool .tool-plot text, #quality-tool .tool-plot text { font-size: 26px; } }

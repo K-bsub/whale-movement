@@ -69,6 +69,7 @@ source("R/33_hmm_real_whales.R")          # run the hidden Markov model on the b
 source("R/34_test_pygmy_locations.R")     # check the number of pygmy blue whale locations with simulated whales (optional)
 source("R/35_test_fin_and_blue_locations.R") # check the number of fin and blue whale locations (about 45 minutes, optional)
 source("R/40_methods_page.R")             # draw the figures and make the data file of the Methods page
+source("R/41_model_page.R")                # draw the figures and make the data file of the Movement Model page (about 10 minutes)
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.

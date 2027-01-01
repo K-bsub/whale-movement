@@ -31,7 +31,7 @@ For this whale, 226 of the 279 locations were kept. @cr-clean
 
 **Step 2: Track parts.** The track was divided where the tag sent no locations for more than 3 days. Each part must be longer than 6 days and have at least 20 locations. This whale has two such parts. @cr-parts
 
-**Step 3: Movement model.** The remaining locations still have errors, and the time between them is not regular. The model estimates one location for each 12 hours. It gives more weight to locations with a better quality class. @cr-model
+**Step 3: Movement model.** The remaining locations still have errors, and the time between them is not regular. The model estimates one location for each 12 hours. It gives more weight to locations with a better quality class. See the [movement model](movement-model.qmd). @cr-model
 
 **Step 4: Move persistence.** The model also gives each location a number from 0 to 1. A low number indicates that the whale turns often. A high number indicates that it swims straight. @cr-persistence
 
