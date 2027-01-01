@@ -1,6 +1,7 @@
 # Main question for the humpback whales: how much does their movement change
 # between the feeding area and the migration area?
 # The method is the same as for the blue whales (R/09_compare_areas.R).
+# The main result uses the thin tracks: the best location in each period of 16 hours. The reason is in docs/hmm_test.md.
 # Input:  data/processed/humpback_suitable_locations.csv, humpback_model_checks.csv, humpback_model_estimates.csv
 # Output: data/processed/humpback_comparison.csv, data/processed/humpback_comparison_whales.csv,
 #         figures/humpback_comparison.png
@@ -31,7 +32,7 @@ estimates$x <- km[, 1]
 estimates$y <- km[, 2]
 
 # Get the estimates of the whales with enough days in both areas
-select_whales <- function(version = chosen_version, tracks = "all locations", area_rule = humpback_rule,
+select_whales <- function(version = chosen_version, tracks = "thin", area_rule = humpback_rule,
                           move_south = 0, move_month = 0, whales = NULL) {
   usable <- checks$id[checks$version == version & checks$tracks == tracks & checks$usable]
   days <- add_humpback_area(filter(locations, id %in% usable), area_rule, move_south, move_month) |>
@@ -49,7 +50,7 @@ main <- select_whales()
 tests <- list(
   "Main result" = list(),
   "Check: migration from 45\u00b0S" = list(area_rule = humpback_check_rule),
-  "Fewer locations each day" = list(tracks = "thin"),
+  "All locations" = list(tracks = "all locations"),
   "Correlated random walk" = list(version = "crw, two steps"),
   "Random walk" = list(version = "rw, two steps"),
   "Limits 5 degrees north" = list(move_south = -5),

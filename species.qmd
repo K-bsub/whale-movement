@@ -33,15 +33,15 @@ This map shows 289 whales from 12 open datasets. Each dot is the location of one
 
 **Distance.** Each colored dot is one whale. A dot to the right of 0 indicates that the whale swam farther each day during migration. @cr-distance
 
-The white dots are the means. The increase was **17 km** each day for blue whales and **44 km** for humpback whales. The white lines are the 95% confidence intervals of the means. @cr-distance
+The white dots are the means. The increase was **17 km** each day for blue whales and **45 km** for humpback whales. The white lines are the 95% confidence intervals of the means. @cr-distance
 
-The increase was larger for the humpback whales. The 95% confidence interval of the difference between the species is 3 to 50 km. @cr-distance
+The increase was larger for the humpback whales. The 95% confidence interval of the difference between the species is 4 to 51 km. @cr-distance
 
 **Move persistence** is a number from 0 to 1. A high number indicates that the whale swims straight. The mean increased for both species. @cr-persistence
 
-The mean change was larger for humpback whales, but the number of whales is small and the whales differ from each other. The 95% confidence interval of the difference is -0.05 to 0.20. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. Both are possible, so the difference is not clear. @cr-persistence
+The mean change was larger for humpback whales, but the number of whales is small and the whales differ from each other. The 95% confidence interval of the difference is -0.03 to 0.10. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. Both are possible, so the difference is not clear. @cr-persistence
 
-**Straightness** compares the direct distance over 3 days with the length of the path. The mean also increased for both species. The result is similar for straightness. The 95% confidence interval of the difference is -0.05 to 0.18, so either species can have the larger change. @cr-straightness
+**Straightness** compares the direct distance over 3 days with the length of the path. The mean also increased for both species. The result is similar for straightness. The 95% confidence interval of the difference is -0.08 to 0.13, so either species can have the larger change. @cr-straightness
 
 **The other whales.** These 96 whales are not in the main comparison. Some were used for small checks, and the others were only described. @cr-other
 
@@ -58,15 +58,15 @@ The mean change was larger for humpback whales, but the number of whales is smal
 :::
 
 ::: {#cr-distance}
-![](website/story/species_distance.png){fig-alt="Chart of the change in distance each day. The mean change is 17 km for blue whales and 44 km for humpback whales. Some blue whales have a decrease."}
+![](website/story/species_distance.png){fig-alt="Chart of the change in distance each day. The mean change is 17 km for blue whales and 45 km for humpback whales. Some blue whales have a decrease."}
 :::
 
 ::: {#cr-persistence}
-![](website/story/species_persistence.png){fig-alt="Chart of the change in move persistence. The mean change is 0.07 for blue whales and 0.14 for humpback whales."}
+![](website/story/species_persistence.png){fig-alt="Chart of the change in move persistence. The mean change is 0.07 for blue whales and 0.11 for humpback whales."}
 :::
 
 ::: {#cr-straightness}
-![](website/story/species_straightness.png){fig-alt="Chart of the change in straightness. The mean change is 0.10 for blue whales and 0.16 for humpback whales."}
+![](website/story/species_straightness.png){fig-alt="Chart of the change in straightness. The mean change is 0.10 for blue whales and 0.13 for humpback whales."}
 :::
 
 ::: {#cr-other}
@@ -90,9 +90,9 @@ Each whale was compared with itself: the value in the migration area minus the v
 
 | Mean change | Blue whales | Humpback whales | Difference (95% confidence interval) |
 |---|---:|---:|---:|
-| Distance each day | +17 km | +44 km | **26 km (3 to 50)** |
-| Move persistence | +0.07 | +0.14 | 0.07 (-0.05 to 0.20) |
-| Straightness | +0.10 | +0.16 | 0.07 (-0.05 to 0.18) |
+| Distance each day | +17 km | +45 km | **28 km (4 to 51)** |
+| Move persistence | +0.07 | +0.11 | 0.03 (-0.03 to 0.10) |
+| Straightness | +0.10 | +0.13 | 0.03 (-0.08 to 0.13) |
 
 The last column is the humpback whales minus the blue whales. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. For move persistence and straightness, the interval has negative and positive values, so either species can have the larger change.
 

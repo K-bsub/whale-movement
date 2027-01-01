@@ -26,7 +26,7 @@ The first number is the feeding area and the second number is the migration area
 
 | Whales with a higher value in the migration area | Blue whales, northeast Pacific | Humpback whales | Pygmy blue whales |
 |---|---:|---:|---:|
-| Move persistence | 18 of 24 | 9 of 11 | 2 of 5 |
+| Move persistence | 18 of 24 | 11 of 11 | 2 of 5 |
 
 - **Straightness and distance** agree with the trend of the main results.
 - **Move persistence** agrees in only 2 of the 5 whales.

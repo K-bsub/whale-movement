@@ -23,6 +23,10 @@ The analysis was repeated in eight ways: with a minimum of 10 and 30 locations, 
 - **Move persistence and straightness:** both increased in all eight tests, and all values in the 95% confidence intervals are increases.
 - **Distance:** the mean increased in all eight tests. In three of them, the 95% confidence interval shows that a decrease is also possible: the limits 5 degrees north, the limits 5 degrees south, and the months 1 month later. These tests have only 10 to 13 whales.
 
+## Second Check
+
+A [hidden Markov model](hmm_test.md) gives each day a type of movement. The mean chance of travel was 0.28 in the feeding area and 0.43 in the migration area, for 26 whales. The difference is 0.15 (0.01 to 0.29). This agrees with the main result.
+
 ## Limits
 
 - **The difference is probably larger than 0.07.** In the [simulation](method_choice.md), this version of the model measured about 10% of the true difference.

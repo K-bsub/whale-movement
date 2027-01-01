@@ -3,6 +3,7 @@
 # The version, the time step and the minimum of 20 locations are the same as for the blue whales (docs/model_choice.md).
 # The humpback tags sent many more locations each day than the blue whale tags. For this reason, the model also runs
 # on "thin" tracks, which have a similar number of locations each day as the blue whale tracks.
+# The main result uses the thin tracks (docs/humpback_result.md).
 # Input:  data/processed/humpback_suitable_locations.csv, blue_suitable_locations.csv
 # Output: data/processed/humpback_model_checks.csv, data/processed/humpback_model_estimates.csv
 # Run from the project folder: source("R/19_model_humpback.R")
@@ -40,7 +41,9 @@ parts <- function(d) {
 jobs <- list()
 for (version in versions) for (d in parts(humpback)) jobs[[length(jobs) + 1]] <- list(d = d, version = version)
 results <- fit_many(jobs)
-thin_results <- fit_many(lapply(parts(humpback_thin), function(d) list(d = d, version = chosen_version)))
+thin_jobs <- list()
+for (version in versions) for (d in parts(humpback_thin)) thin_jobs[[length(thin_jobs) + 1]] <- list(d = d, version = version)
+thin_results <- fit_many(thin_jobs)
 
 collect <- function(item) {
   bind_rows(

@@ -24,6 +24,7 @@ install.packages(c("dplyr", "tidyr", "readr", "ggplot2", "sf", "rnaturalearth", 
 install.packages("rnaturalearthhires", repos = "https://ropensci.r-universe.dev")
 
 # The movement model packages
+install.packages("momentuHMM")  # hidden Markov model
 install.packages(c("aniMotum", "mpmm"), repos = c("https://ianjonsen.r-universe.dev", "https://cloud.r-project.org"))
 
 source("R/01_download.R")    # download the data and check the files
@@ -60,13 +61,18 @@ source("R/27_compare_species.R")            # compare the species and draw the m
 source("R/28_species_pages.R")             # draw the maps and charts of the humpback, fin, pygmy blue and southern right whale pages
 source("R/29_scroll_figures.R")            # draw the maps and charts of the sperm whale page and the comparison page
 source("R/30_map_data.R")                 # make the data files of the interactive maps
+source("R/31_method_data_fit.R")          # check if the tracks fit three other methods (optional)
+source("R/31b_speed_check.R")             # check if the speed can be estimated (about 1 minute, optional)
+source("R/32_test_hmm.R")                 # test the hidden Markov model with simulated whales (about 40 minutes, optional)
+source("R/32b_test_thin_humpbacks.R")     # test the model with fewer humpback locations (about 7 minutes, optional)
+source("R/33_hmm_real_whales.R")          # run the hidden Markov model on the blue and humpback whales (about 2 minutes)
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
 
 The scripts save the data in `data/` and the maps in `figures/`. The maps and charts of the scroll pages are in `website/story/`. The data and the code of the interactive maps are in `website/map/`. The colors of all maps on the website are in `R/colors.R`.
 
-The [cleaning steps](docs/cleaning_rules.md) show which locations are removed and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how a difference is measured.
+The [cleaning steps](docs/cleaning_rules.md) show which locations are removed and why. The [area rule](docs/area_rule.md) explains the feeding and migration areas. The [model choice](docs/model_choice.md) explains the movement model. The [method choice](docs/method_choice.md) explains how a difference is measured. The [test of the hidden Markov model](docs/hmm_test.md) describes the second check.
 
 ## Results
 
