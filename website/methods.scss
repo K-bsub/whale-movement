@@ -1,0 +1,39 @@
+/*-- scss:rules --*/
+// Rules for the interactive parts of the Methods page
+.method-tool { margin: 1.5rem 0 2rem; }
+.tool-controls { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; margin-bottom: .8rem; }
+.tool-controls label { font-weight: 400; }
+.tool-controls output { display: inline-block; min-width: 4.5rem; font-weight: 600; }
+.tool-controls input[type="range"] { flex: 1 1 16rem; max-width: 30rem; height: 44px; accent-color: #8fc8ff; }
+.tool-controls select, .tool-controls button { font: inherit; font-size: 1rem; min-height: 44px; padding: .4rem .8rem; border-radius: 6px; border: 1px solid #7ba3c6; background: #0c2d4d; color: #eef5fa; max-width: 100%; }
+.tool-controls select option { background: #0c2d4d; color: #eef5fa; }
+.tool-controls button:hover { background: #1d4f7f; }
+.tool-controls :focus-visible, .method-map:focus-visible { outline: 3px solid #8fc8ff; outline-offset: 2px; }
+.tool-text { margin: .8rem 0 .4rem; min-height: 4.8em; }
+.tool-key { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; padding: 0; margin: .7rem 0 0; color: #d5e3ee; font-size: .9rem; }
+.tool-key span { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: .45rem; }
+.method-tool .method-map { height: min(66vh, 560px); min-height: 360px; border-radius: 6px; background: #113c65; border: 1px solid #7ba3c6; z-index: 0; }
+.method-tool .method-map .leaflet-bar a { width: 44px; height: 44px; line-height: 44px; font-size: 22px; background: #0c2d4d; color: #eef5fa; border-color: #35597d; }
+.method-tool .method-map .leaflet-bar a:hover { background: #1d4f7f; }
+.method-tool .method-map .leaflet-bar a.leaflet-disabled { background: #0c2d4d; color: #7f9bb1; }
+.method-tool .method-map .leaflet-control-attribution { background: #0c2d4d; color: #d5e3ee; }
+.method-tool .method-map .leaflet-control-attribution a { color: #8fc8ff; }
+.method-tool .method-map .leaflet-tooltip { background: #0c2d4d; color: #eef5fa; border: 0; box-shadow: none; font: 400 13px "Lexend Deca", sans-serif; }
+.method-tool .method-map .leaflet-tooltip::before { display: none; }
+#persistence-plot { display: block; width: 100%; max-height: 60vh; border: 1px solid #7ba3c6; border-radius: 6px; }
+// Chart of the sensitivity check: the name and the numbers on the left, the interval on the right
+.check-row { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 1rem; align-items: center; padding: .45rem 0; border-top: 1px solid #35597d; }
+.check-row small { display: block; color: #d5e3ee; font-size: .85rem; }
+.check-row.main strong { font-weight: 600; }
+.check-row strong { font-weight: 400; }
+.check-line { position: relative; height: 24px; }
+.check-line i { position: absolute; top: -.6rem; bottom: -.6rem; width: 1px; background: #a9c4d9; }
+.check-line b { position: absolute; top: 11px; height: 3px; border-radius: 2px; background: #a9c4d9; }
+.check-line u { position: absolute; top: 5px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: #a9c4d9; }
+.check-row.main b, .check-row.main u { background: var(--species); }
+.check-scale { border-top: 1px solid #7ba3c6; color: #d5e3ee; font-size: .85rem; }
+.check-scale .check-line span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+@media (max-width: 575.98px) {
+  .check-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .6rem; font-size: .9rem; }
+  .tool-text { min-height: 7em; }
+}

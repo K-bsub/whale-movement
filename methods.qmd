@@ -1,0 +1,205 @@
+---
+title: "Methods"
+pagetitle: "Methods"
+description-meta: "The steps that change satellite locations of whales into a comparison of their movement, with one blue whale as the example."
+format:
+  closeread-html:
+    theme: [cosmo, website/style.scss, website/story.scss, website/methods.scss]
+    lightbox: false
+    toc: false
+    lang: en
+    cr-style:
+      narrative-background-color-overlay: "#113c65f2"
+      narrative-text-color-overlay: "#eef5fa"
+      narrative-border-radius: 6px
+      section-background-color: "#113c65"
+---
+
+::: {.lead}
+Six steps change the locations from satellite tags into a comparison of whale movement. This page follows one blue whale through each step.
+:::
+
+Scroll down to follow the steps, or test the settings in the interactive parts: [speed limit](#speed-limit), [move persistence](#move-persistence), [area rule](#area-rule) and [sensitivity check](#sensitivity-check).
+
+:::::: {.cr-section layout="sidebar-left"}
+
+**The tag.** This blue whale was tagged off southern California in September 2007. Its tag sent locations to satellites for almost six months. Some locations are inaccurate. For example, one dot is on land, far from the sea. @cr-all
+
+**Step 1: Data cleaning.** Locations with a failed calculation, and locations that the data owners marked as outliers, were removed. Then a speed limit was applied. If a whale must swim faster than 15 km/h to reach a location, the location is probably inaccurate. @cr-clean
+
+For this whale, 226 of the 279 locations were kept. @cr-clean
+
+**Step 2: Track parts.** The track was divided where the tag sent no locations for more than 3 days. Each part must be longer than 6 days and have at least 20 locations. This whale has two such parts. @cr-parts
+
+**Step 3: Movement model.** The remaining locations still have errors, and the time between them is not regular. The model estimates one location for each 12 hours. It gives more weight to locations with a better quality class. @cr-model
+
+**Step 4: Move persistence.** The model also gives each location a number from 0 to 1. A low number indicates that the whale turns often. A high number indicates that it swims straight. @cr-persistence
+
+**Step 5: Two areas.** The place and the month give the area of each location. For blue whales, the feeding area is north of 32°N from July to October. The migration area is from 23 to 32°N from October to December. @cr-areas
+
+Other locations were not used. This whale was south of Baja California in January, so those locations are gray. @cr-areas
+
+**One value for each area.** The mean move persistence of this whale was 0.59 in the feeding area and 0.80 in the migration area. The change is 0.21. @cr-values
+
+**Step 6: Comparison.** The same change was calculated for all whales with at least 5 days in both areas. Each whale is compared with itself. For 24 blue whales, the mean increased from 0.80 to 0.87. @cr-compare
+
+::: {#cr-all}
+![](website/story/method_raw.png){fig-alt="Map of one whale track from northwest of California to the south of Baja California. One location is on land in the United States, far from the sea."}
+:::
+
+::: {#cr-clean}
+![](website/story/method_clean.png){fig-alt="The same map. 53 locations are pink because they were removed. The location on land is one of them."}
+:::
+
+::: {#cr-parts}
+![](website/story/method_parts.png){fig-alt="The same map with two colored parts of the track. The locations in the northwest are gray because they are not in a part with enough locations."}
+:::
+
+::: {#cr-model}
+![](website/story/method_model.png){fig-alt="The same map with the locations of the model. They are in smooth tracks with regular steps."}
+:::
+
+::: {#cr-persistence}
+![](website/story/method_persistence.png){fig-alt="The same map with move persistence as the color. Green dots are close together off southern California and Baja California. Yellow dots are in long tracks."}
+:::
+
+::: {#cr-areas}
+![](website/story/method_areas.png){fig-alt="The same map with the areas as the color. The feeding area is off southern California, and the migration area is off northern Baja California. The other locations are gray."}
+:::
+
+::: {#cr-values}
+![](website/story/method_values.png){fig-alt="Chart of move persistence from September to February. The mean is 0.59 in the feeding area and 0.80 in the migration area."}
+:::
+
+::: {#cr-compare}
+![](website/story/chart_persistence.png){fig-alt="Chart of move persistence for 24 whales. The mean increases from 0.80 in the feeding area to 0.87 in the migration area."}
+:::
+
+::::::
+
+## Speed Limit
+
+The map shows the 257 locations of the example whale that were left before this step. Move the control to change the speed limit. A low limit removes more locations, and some of them can be correct. A high limit keeps more inaccurate locations.
+
+```{=html}
+<div class="method-tool" id="speed-tool">
+  <div class="tool-controls"><label for="speed">Speed limit: <output id="speed-value" for="speed">15 km/h</output></label>
+    <input type="range" id="speed" min="0" max="7" step="1" value="4"></div>
+  <div class="method-map" role="region" aria-label="Map of the locations of one blue whale"></div>
+  <ul class="tool-key"><li><span style="background:#eef5fa"></span>Kept</li><li><span style="background:#ff86cf"></span>Removed</li></ul>
+  <p class="tool-text" aria-live="polite">The map loads when it is on the screen.</p>
+</div>
+```
+
+The limit for blue whales is **15 km/h**. A [published study](https://doi.org/10.1186/s40462-025-00542-9) used the same limit for whales in this area. Each species has its own limit, because some whales swim faster than others.
+
+## Move Persistence
+
+This is a simulated track, with 60 steps of 12 hours. Move the control to see how the number changes the track. All tracks have the same length.
+
+```{=html}
+<div class="method-tool" id="persistence-tool">
+  <div class="tool-controls"><label for="persistence">Move persistence: <output id="persistence-value" for="persistence">0.80</output></label>
+    <input type="range" id="persistence" min="0.05" max="0.95" step="0.05" value="0.8">
+    <button type="button" id="new-track">New track</button></div>
+  <svg id="persistence-plot" viewBox="0 0 800 420" role="img" aria-label="A simulated whale track"></svg>
+  <p class="tool-text" aria-live="polite"></p>
+</div>
+```
+
+Low move persistence can indicate that a whale is searching for food. It can also indicate rest. Two simple measures were also compared, and they use the locations of the model:
+
+- **Straightness:** the direct distance over 3 days divided by the length of the path. A straight path has the value 1.
+- **Distance each day:** the distance between the locations, in km.
+
+## Area Rule
+
+The area rule was set before the model ran, and it did not change after the results. The map shows one location each day for the blue whales with suitable tracks. Select a test to move the limits of the areas.
+
+```{=html}
+<div class="method-tool" id="area-tool">
+  <div class="tool-controls"><label for="area-test">Select a rule</label><select id="area-test"></select></div>
+  <div class="method-map" role="region" aria-label="Map of blue whale locations in the feeding and migration areas"></div>
+  <ul class="tool-key"><li><span style="background:#5cb0ff"></span>Feeding area</li><li><span style="background:#ff9a5c"></span>Migration area</li><li><span style="background:#8fb0ca"></span>Not used</li></ul>
+  <p class="tool-text" aria-live="polite">The map loads when it is on the screen.</p>
+</div>
+```
+
+The Gulf of California and the Costa Rica Dome are not used, because blue whales possibly feed there in winter.
+
+## Sensitivity Check
+
+The comparison was repeated with other settings. If the trend is the same each time, the result does not depend on one choice. Each dot is the mean change from the feeding area to the migration area. Each bar is the 95% confidence interval.
+
+```{=html}
+<div class="method-tool" id="check-tool">
+  <div class="tool-controls">
+    <div><label for="check-species">Species</label> <select id="check-species"><option value="blue">Blue whales</option><option value="humpback">Humpback whales</option></select></div>
+    <div><label for="check-measure">Measure</label> <select id="check-measure"><option value="move persistence">Move persistence</option><option value="straightness">Straightness</option><option value="distance">Distance each day (km)</option></select></div></div>
+  <div class="check-rows"></div>
+  <p class="tool-text" aria-live="polite">The chart loads when it is on the screen.</p>
+</div>
+```
+
+## Species Settings
+
+The steps are the same for all species. Some settings are different, because the whales and the tags are different.
+
+| Whales | Speed limit | Locations in the model | Comparison |
+|---|---:|---|---|
+| Blue, North America | 15 km/h | All | Feeding and migration |
+| Humpback | 12 km/h | One for each 16 hours | Feeding and migration |
+| Pygmy blue | 15 km/h | One for each 16 hours | Feeding and migration, each whale |
+| Fin | 25 km/h | All | Fin and blue whales off California |
+| Blue, California 2014 to 2015 | 15 km/h | All | Fin and blue whales off California |
+| Sperm | 11 km/h | No model result on this website | Description |
+| Southern right | 10 km/h | No model | Description |
+
+**Fewer locations:** the humpback tags sent about 13 locations each day in the feeding area and 7 in the migration area. This difference can change the move persistence. For this reason, only the best location in each period of 16 hours was used. The same was done for the pygmy blue whales.
+
+## Simulation Test
+
+Simulated whales have a known answer, so they show how often the method is correct. The simulated tracks have the times, gaps and location errors of the real tracks.
+
+| Simulated tracks | False difference found | True difference found |
+|---|---:|---:|
+| Blue whales | 2% | 49% |
+| Humpback whales, all locations | 78% | 0% |
+| Humpback whales, one location for each 16 hours | 6% | 56% |
+
+- **False difference:** the two areas are the same, but the method finds a difference. The limit was set at 10% before the test.
+- **True difference:** the two areas are different, and the method finds the difference. The method can miss a true difference in about half of the tests.
+- **Size:** the model makes differences smaller. It measured about 10% of the true difference for blue whales and about 25% for humpback whales.
+
+## Second Check
+
+A different type of model, a hidden Markov model, was also used. It gives each day a type of movement, "travel" or "search". The chance of travel was higher in the migration area for both species, so this check agrees with the main result.
+
+| Species | Feeding area | Migration area | Change (95% confidence interval) |
+|---|---:|---:|---:|
+| Blue whales (26) | 0.28 | 0.43 | 0.15 (0.01 to 0.29) |
+| Humpback whales (11) | 0.18 | 0.76 | 0.57 (0.36 to 0.79) |
+
+Each species has its own model, so the values of the two species cannot be compared. The changes were calculated before the numbers were rounded.
+
+## Limits
+
+- The tags provide locations only. They do not measure feeding.
+- The size of the change in move persistence depends on the version of the model.
+- 24 blue whales and 11 humpback whales are a small sample size.
+
+## Documents and Code
+
+- **Steps 1 and 2:** [cleaning steps](https://github.com/K-bsub/whale-movement/blob/main/docs/cleaning_rules.md)
+- **Steps 3 and 4:** [choice of the model](https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md)
+- **Step 5:** area rules for [blue whales](https://github.com/K-bsub/whale-movement/blob/main/docs/area_rule.md), [humpback whales](https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_whales.md) and [pygmy blue whales](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md)
+- **Step 6:** [choice of the method](https://github.com/K-bsub/whale-movement/blob/main/docs/method_choice.md)
+- **Checks:** [hidden Markov model](https://github.com/K-bsub/whale-movement/blob/main/docs/hmm_test.md) and [number of locations](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_location_check.md)
+- **Model package:** Jonsen et al. (2023), aniMotum. <https://doi.org/10.1111/2041-210X.14060>
+- **Data of the example whale:** Mate et al. (2019), Movebank Data Repository. <https://doi.org/10.5441/001/1.5ph88fk2>
+- **Data of all whales:** see the [species comparison](species.qmd#data-and-methods)
+- **Land on the maps:** Natural Earth
+
+```{=html}
+<script src="website/map/methods.js"></script>
+```

@@ -67,6 +67,7 @@ source("R/32_test_hmm.R")                 # test the hidden Markov model with si
 source("R/32b_test_thin_humpbacks.R")     # test the model with fewer humpback locations (about 7 minutes, optional)
 source("R/33_hmm_real_whales.R")          # run the hidden Markov model on the blue and humpback whales (about 2 minutes)
 source("R/34_test_pygmy_locations.R")     # check the number of pygmy blue whale locations with simulated whales (optional)
+source("R/40_methods_page.R")             # draw the figures and make the data file of the Methods page
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.
