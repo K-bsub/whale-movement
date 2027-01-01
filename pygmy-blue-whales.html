@@ -161,10 +161,10 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-border-radius: 6px;
---cr-narrative-text-color-overlay: #eef5fa;
---cr-section-background-color: #113c65;
+          --cr-section-background-color: #113c65;
 --cr-narrative-background-color-overlay: #113c65f2;
+--cr-narrative-border-radius: 6px;
+--cr-narrative-text-color-overlay: #eef5fa;
         }
       </style>
     
@@ -221,22 +221,22 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-straightness">
 <div class="narrative">
-<p><strong>Feeding and migration.</strong> Only 5 whales had enough days in both areas. This sample size is too small to calculate a mean, so the chart shows each whale.</p>
+<p><strong>Feeding and migration.</strong> Only 5 whales had enough days in both areas. The model gave a result for 4 of them. This sample size is too small to calculate a mean, so the chart shows each whale.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-straightness">
 <div class="narrative">
-<p><strong>Straightness</strong> compares the direct distance over 3 days with the length of the path. It was higher in the migration area for all 5 whales.</p>
+<p><strong>Straightness</strong> compares the direct distance over 3 days with the length of the path. It was higher in the migration area for all 4 whales.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-distance">
 <div class="narrative">
-<p><strong>Distance each day</strong> was higher in the migration area for 4 of the 5 whales.</p>
+<p><strong>Distance each day</strong> was higher in the migration area for 2 of the 4 whales and lower for 1. It was almost equal for Whale 6, so only one dot is visible.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-persistence">
 <div class="narrative">
-<p><strong>Move persistence</strong> is a number from 0 to 1. A high number indicates that the whale swims straight. It was higher in the migration area for 2 of the 5 whales, lower for 2 and almost equal for 1.</p>
+<p><strong>Move persistence</strong> is a number from 0 to 1. A high number indicates that the whale swims straight. It was higher in the migration area for 3 of the 4 whales and lower for 1.</p>
 </div>
 </div>
 </div>
@@ -258,13 +258,13 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="website/story/pygmy_day.png" class="img-fluid" alt="Chart with one dot for each of 15 whales. The values go from 17 to 69 km each day. The mean is 35 km."></p>
 </div>
 <div id="cr-straightness" class="sticky">
-<p><img src="website/story/pygmy_straightness.png" class="img-fluid" alt="Chart with one row for each of 5 whales. Straightness is higher in the migration area for all of them."></p>
+<p><img src="website/story/pygmy_straightness.png" class="img-fluid" alt="Chart with one row for each of 4 whales. Straightness is higher in the migration area for all of them."></p>
 </div>
 <div id="cr-distance" class="sticky">
-<p><img src="website/story/pygmy_distance.png" class="img-fluid" alt="Chart with one row for each of 5 whales. The distance each day is higher in the migration area for 4 of them."></p>
+<p><img src="website/story/pygmy_distance.png" class="img-fluid" alt="Chart with one row for each of 4 whales. The distance each day is higher in the migration area for 2 of them, almost equal for 1 and lower for 1."></p>
 </div>
 <div id="cr-persistence" class="sticky">
-<p><img src="website/story/pygmy_persistence.png" class="img-fluid" alt="Chart with one row for each of 5 whales. Move persistence is higher in the migration area for 2 of them, almost equal for 1 and lower for 2."></p>
+<p><img src="website/story/pygmy_persistence.png" class="img-fluid" alt="Chart with one row for each of 4 whales. Move persistence is higher in the migration area for 3 of them and lower for 1."></p>
 </div>
 </div>
 </div>
@@ -277,21 +277,22 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="distance-measurement" class="level2">
 <h2 class="anchored" data-anchor-id="distance-measurement">Distance Measurement</h2>
-<p>The distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 5 whales with both areas, the distance comes from the path that the model estimated.</p>
+<p>The distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 4 whales in the comparison, the distance comes from the path that the model estimated.</p>
 </section>
 <section id="limits" class="level2">
 <h2 class="anchored" data-anchor-id="limits">Limits</h2>
 <ul>
-<li>5 whales are a small sample size for the comparison of feeding and migration.</li>
+<li>4 whales are a small sample size for the comparison of feeding and migration.</li>
+<li>Whale 9 also had enough days in both areas. It is not included, because it had only 28 locations after the selection and the model did not give a usable result.</li>
 <li>Most tags stopped before the whales left the feeding area.</li>
-<li>One of the 5 whales stayed near 30°S and probably did not start its migration.</li>
+<li>One of the 4 whales stayed near 30°S and probably did not start its migration.</li>
 <li>Some locations are inaccurate. One location is far inside Australia.</li>
 <li>The tags provide locations only. They do not measure feeding.</li>
 </ul>
 </section>
 <section id="data-and-methods" class="level2">
 <h2 class="anchored" data-anchor-id="data-and-methods">Data and Methods</h2>
-<p>The data is free to use (CC BY 4.0). The data was cleaned before the maps were made.</p>
+<p>The data is free to use (CC BY 4.0). The data was cleaned before the maps were made. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the comparison of the areas.</p>
 <ul>
 <li><strong>Methods:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md">data and areas</a> and <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_result.md">full result</a></li>
 <li><strong>Feeding places and months:</strong> Double et al.&nbsp;(2014), <a href="https://doi.org/10.1371/journal.pone.0093578" class="uri">https://doi.org/10.1371/journal.pone.0093578</a>, and Möller et al.&nbsp;(2020), <a href="https://doi.org/10.1038/s41598-020-78143-2" class="uri">https://doi.org/10.1038/s41598-020-78143-2</a></li>

@@ -109,7 +109,7 @@
     "href": "species.html#other-whales",
     "title": "Species Comparison",
     "section": "Other Whales",
-    "text": "Other Whales\n\nPygmy blue whales: 5 whales had enough days in both areas. All 5 swam straighter in the migration area, and 4 swam farther each day. Move persistence was higher in only 2 of them.\nFin whales: 4 whales were compared with a published study. The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. These 4 whales are also in the data of the study."
+    "text": "Other Whales\n\nPygmy blue whales: the model gave a result for 4 whales. All 4 swam straighter in the migration area, and 3 had a higher move persistence. Only 2 of them swam farther each day.\nFin whales: 4 whales were compared with a published study. The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. These 4 whales are also in the data of the study."
   },
   {
     "objectID": "species.html#limits",
@@ -284,20 +284,20 @@
     "href": "pygmy-blue-whales.html#distance-measurement",
     "title": "Pygmy Blue Whales",
     "section": "Distance Measurement",
-    "text": "Distance Measurement\nThe distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 5 whales with both areas, the distance comes from the path that the model estimated."
+    "text": "Distance Measurement\nThe distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 4 whales in the comparison, the distance comes from the path that the model estimated."
   },
   {
     "objectID": "pygmy-blue-whales.html#limits",
     "href": "pygmy-blue-whales.html#limits",
     "title": "Pygmy Blue Whales",
     "section": "Limits",
-    "text": "Limits\n\n5 whales are a small sample size for the comparison of feeding and migration.\nMost tags stopped before the whales left the feeding area.\nOne of the 5 whales stayed near 30°S and probably did not start its migration.\nSome locations are inaccurate. One location is far inside Australia.\nThe tags provide locations only. They do not measure feeding."
+    "text": "Limits\n\n4 whales are a small sample size for the comparison of feeding and migration.\nWhale 9 also had enough days in both areas. It is not included, because it had only 28 locations after the selection and the model did not give a usable result.\nMost tags stopped before the whales left the feeding area.\nOne of the 4 whales stayed near 30°S and probably did not start its migration.\nSome locations are inaccurate. One location is far inside Australia.\nThe tags provide locations only. They do not measure feeding."
   },
   {
     "objectID": "pygmy-blue-whales.html#data-and-methods",
     "href": "pygmy-blue-whales.html#data-and-methods",
     "title": "Pygmy Blue Whales",
     "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use (CC BY 4.0). The data was cleaned before the maps were made.\n\nMethods: data and areas and full result\nFeeding places and months: Double et al. (2014), https://doi.org/10.1371/journal.pone.0093578, and Möller et al. (2020), https://doi.org/10.1038/s41598-020-78143-2\nAndrews-Goff V, Double M, Gales N (2018), west Australia. Australian Antarctic Data Centre. https://doi.org/10.4225/15/5af3cbf350bf0\nAndrews-Goff V, Double M, Moller L, Attard C, Bilgmann K, Jonsen I, Paton D (2020), south Australia. Australian Antarctic Data Centre. https://doi.org/10.26179/5e671120e52b4\nLand on the map: Natural Earth"
+    "text": "Data and Methods\nThe data is free to use (CC BY 4.0). The data was cleaned before the maps were made. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the comparison of the areas.\n\nMethods: data and areas and full result\nFeeding places and months: Double et al. (2014), https://doi.org/10.1371/journal.pone.0093578, and Möller et al. (2020), https://doi.org/10.1038/s41598-020-78143-2\nAndrews-Goff V, Double M, Gales N (2018), west Australia. Australian Antarctic Data Centre. https://doi.org/10.4225/15/5af3cbf350bf0\nAndrews-Goff V, Double M, Moller L, Attard C, Bilgmann K, Jonsen I, Paton D (2020), south Australia. Australian Antarctic Data Centre. https://doi.org/10.26179/5e671120e52b4\nLand on the map: Natural Earth"
   }
 ]
