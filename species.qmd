@@ -120,7 +120,7 @@ Tracks of both species in the same ocean are necessary to separate these factors
 
 ## Other Whales
 
-- **Pygmy blue whales:** 5 whales had enough days in both areas. All 5 swam straighter in the migration area, and 4 swam farther each day. Move persistence was higher in only 2 of them.
+- **Pygmy blue whales:** the model gave a result for 4 whales. All 4 swam straighter in the migration area, and 3 had a higher move persistence. Only 2 of them swam farther each day.
 - **Fin whales:** 4 whales were compared with a [published study](https://doi.org/10.1186/s40462-025-00542-9). The study found lower move persistence for fin whales than for blue whales. This was not confirmed here. These 4 whales are also in the data of the study.
 
 ## Limits

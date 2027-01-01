@@ -54,7 +54,7 @@ source("R/20_compare_humpback_areas.R")     # compare the areas of the humpback 
 source("R/21_clean_pygmy_and_right.R")       # clean the pygmy blue whale and southern right whale tracks
 source("R/22_map_pygmy_and_right.R")         # draw the map of these whales
 source("R/23_sperm_measures.R")            # calculate the distance for each day of the sperm whales
-source("R/24_model_pygmy.R")               # run the model on the pygmy blue whales and show 5 whales
+source("R/24_model_pygmy.R")               # run the model on the pygmy blue whales and show 4 whales (about 2 minutes)
 source("R/25_compare_fin_study.R")          # compare the fin whales with a published study
 source("R/26_model_sperm.R")               # run the model on the sperm whales
 source("R/27_compare_species.R")            # compare the species and draw the map of all datasets
@@ -66,6 +66,7 @@ source("R/31b_speed_check.R")             # check if the speed can be estimated 
 source("R/32_test_hmm.R")                 # test the hidden Markov model with simulated whales (about 40 minutes, optional)
 source("R/32b_test_thin_humpbacks.R")     # test the model with fewer humpback locations (about 7 minutes, optional)
 source("R/33_hmm_real_whales.R")          # run the hidden Markov model on the blue and humpback whales (about 2 minutes)
+source("R/34_test_pygmy_locations.R")     # check the number of pygmy blue whale locations with simulated whales (optional)
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.

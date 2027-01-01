@@ -199,28 +199,28 @@ save_map("pygmy_indonesia", v, "Indonesia", "5 whales that went north of 10\u00b
          paths(filter(pygmy, whale_id %in% north_whales), v, color, width = 0.8), places)
 save_figure(day_chart(measures$`Pygmy blue`, color, 75), "pygmy_day", 6.6, 5.8)
 
-five <- read_csv("data/processed/pygmy_whales.csv", show_col_types = FALSE, col_types = cols(whale_id = "c")) |>
-  filter(version == source("R/model_version.R")$value, tracks == "all locations")
-stopifnot(n_distinct(five$whale_id) == 5, nrow(five) == 10)
-order <- five |> group_by(whale_id) |> summarise(change = diff(g[order(area)])) |> arrange(change) |>
+four <- read_csv("data/processed/pygmy_whales.csv", show_col_types = FALSE, col_types = cols(whale_id = "c")) |>
+  filter(version == source("R/model_version.R")$value, tracks == "thin")
+stopifnot(n_distinct(four$whale_id) == 4, nrow(four) == 8)
+order <- four |> group_by(whale_id) |> summarise(change = diff(g[order(area)])) |> arrange(change) |>
   left_join(number_whales(pygmy), by = "whale_id")
 stopifnot(!anyNA(order$number))
-five_chart <- function(column, limit) {
-  d <- mutate(five, value = .data[[column]], row = match(whale_id, order$whale_id))
+four_chart <- function(column, limit) {
+  d <- mutate(four, value = .data[[column]], row = match(whale_id, order$whale_id))
   wide <- d |> group_by(row) |> summarise(from = value[area == "Feeding"], to = value[area == "Migration"])
   ggplot(d, aes(value, row)) +
     geom_segment(data = wide, aes(x = from, xend = to, yend = row), colour = other_dots, linewidth = 1.2) +
     geom_point(aes(colour = area), size = 5.5) +
     scale_colour_manual(values = c(Feeding = blue, Migration = orange), labels = c("Feeding area", "Migration area"), name = NULL) +
     scale_x_continuous(limits = c(0, limit), expand = expansion(mult = c(0.02, 0.03))) +
-    scale_y_continuous(breaks = 1:5, labels = paste("Whale", order$number), expand = expansion(add = 0.6)) +
+    scale_y_continuous(breaks = 1:4, labels = paste("Whale", order$number), expand = expansion(add = 0.6)) +
     labs(title = titles[[column]], x = NULL, y = NULL) +
     chart_theme +
     theme(legend.position = "top", legend.justification = "left", legend.text = element_text(size = 14, colour = ink))
 }
-save_figure(five_chart("straightness", 1), "pygmy_straightness", 6.6, 5.4)
-save_figure(five_chart("distance", 120), "pygmy_distance", 6.6, 5.4)
-save_figure(five_chart("g", 1), "pygmy_persistence", 6.6, 5.4)
+save_figure(four_chart("straightness", 1), "pygmy_straightness", 6.6, 5.4)
+save_figure(four_chart("distance", 120), "pygmy_distance", 6.6, 5.4)
+save_figure(four_chart("g", 1), "pygmy_persistence", 6.6, 5.4)
 
 # ---- Southern right whales ----
 

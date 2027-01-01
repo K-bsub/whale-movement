@@ -33,13 +33,13 @@ These are the tracks of 24 pygmy blue whales. They were tracked between 2009 and
 
 **Distance.** Each dot is one whale. The mean distance was **35 km each day**. The lowest mean was 17 km and the highest was 69 km. This was measured for the 15 whales with enough locations. @cr-day
 
-**Feeding and migration.** Only 5 whales had enough days in both areas. This sample size is too small to calculate a mean, so the chart shows each whale. @cr-straightness
+**Feeding and migration.** Only 5 whales had enough days in both areas. The model gave a result for 4 of them. This sample size is too small to calculate a mean, so the chart shows each whale. @cr-straightness
 
-**Straightness** compares the direct distance over 3 days with the length of the path. It was higher in the migration area for all 5 whales. @cr-straightness
+**Straightness** compares the direct distance over 3 days with the length of the path. It was higher in the migration area for all 4 whales. @cr-straightness
 
-**Distance each day** was higher in the migration area for 4 of the 5 whales. @cr-distance
+**Distance each day** was higher in the migration area for 2 of the 4 whales and lower for 1. It was almost equal for Whale 6, so only one dot is visible. @cr-distance
 
-**Move persistence** is a number from 0 to 1. A high number indicates that the whale swims straight. It was higher in the migration area for 2 of the 5 whales, lower for 2 and almost equal for 1. @cr-persistence
+**Move persistence** is a number from 0 to 1. A high number indicates that the whale swims straight. It was higher in the migration area for 3 of the 4 whales and lower for 1. @cr-persistence
 
 ::: {#cr-all}
 ![](website/story/pygmy_all.png){fig-alt="Map of Australia and Indonesia. The tracks go from south Australia along west Australia to the south and east of Indonesia."}
@@ -62,15 +62,15 @@ These are the tracks of 24 pygmy blue whales. They were tracked between 2009 and
 :::
 
 ::: {#cr-straightness}
-![](website/story/pygmy_straightness.png){fig-alt="Chart with one row for each of 5 whales. Straightness is higher in the migration area for all of them."}
+![](website/story/pygmy_straightness.png){fig-alt="Chart with one row for each of 4 whales. Straightness is higher in the migration area for all of them."}
 :::
 
 ::: {#cr-distance}
-![](website/story/pygmy_distance.png){fig-alt="Chart with one row for each of 5 whales. The distance each day is higher in the migration area for 4 of them."}
+![](website/story/pygmy_distance.png){fig-alt="Chart with one row for each of 4 whales. The distance each day is higher in the migration area for 2 of them, almost equal for 1 and lower for 1."}
 :::
 
 ::: {#cr-persistence}
-![](website/story/pygmy_persistence.png){fig-alt="Chart with one row for each of 5 whales. Move persistence is higher in the migration area for 2 of them, almost equal for 1 and lower for 2."}
+![](website/story/pygmy_persistence.png){fig-alt="Chart with one row for each of 4 whales. Move persistence is higher in the migration area for 3 of them and lower for 1."}
 :::
 
 ::::::
@@ -86,19 +86,20 @@ Zoom with the + and - buttons, and select a whale to see its track. On a phone, 
 
 ## Distance Measurement
 
-The distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 5 whales with both areas, the distance comes from the path that the model estimated.
+The distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 4 whales in the comparison, the distance comes from the path that the model estimated.
 
 ## Limits
 
-- 5 whales are a small sample size for the comparison of feeding and migration.
+- 4 whales are a small sample size for the comparison of feeding and migration.
+- Whale 9 also had enough days in both areas. It is not included, because it had only 28 locations after the selection and the model did not give a usable result.
 - Most tags stopped before the whales left the feeding area.
-- One of the 5 whales stayed near 30°S and probably did not start its migration.
+- One of the 4 whales stayed near 30°S and probably did not start its migration.
 - Some locations are inaccurate. One location is far inside Australia.
 - The tags provide locations only. They do not measure feeding.
 
 ## Data and Methods
 
-The data is free to use (CC BY 4.0). The data was cleaned before the maps were made.
+The data is free to use (CC BY 4.0). The data was cleaned before the maps were made. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the comparison of the areas.
 
 - **Methods:** [data and areas](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md) and [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_result.md)
 - **Feeding places and months:** Double et al. (2014), <https://doi.org/10.1371/journal.pone.0093578>, and Möller et al. (2020), <https://doi.org/10.1038/s41598-020-78143-2>

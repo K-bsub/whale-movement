@@ -1,5 +1,6 @@
 # Run the model on the pygmy blue whales, check that it fits, and show each whale that has both areas.
 # Only 5 whales have both areas. For this reason, no mean is calculated and these whales are not in the main comparison.
+# The main result uses the thin tracks: the best location in each period of 16 hours. The reason is in docs/pygmy_location_check.md.
 # The version, the time step and the minimums are the same as for the other species (docs/model_choice.md).
 # Input:  data/processed/pygmy_blue_whales.csv
 # Output: data/processed/pygmy_model_checks.csv, data/processed/pygmy_model_estimates.csv,
@@ -40,7 +41,9 @@ job <- function(d, version) list(d = d, version = version, residuals = nrow(d) <
 jobs <- list()
 for (version in versions) for (d in parts(locations)) jobs[[length(jobs) + 1]] <- job(d, version)
 results <- fit_many(jobs)
-thin_results <- fit_many(lapply(parts(locations_thin), job, version = chosen_version))
+thin_jobs <- list()
+for (version in versions) for (d in parts(locations_thin)) thin_jobs[[length(thin_jobs) + 1]] <- job(d, version)
+thin_results <- fit_many(thin_jobs)
 collect <- function(item) {
   bind_rows(
     mutate(bind_rows(lapply(results, `[[`, item)), tracks = "all locations"),
@@ -64,7 +67,7 @@ cat("\nParts with no usable result\n")
 print(as.data.frame(select(filter(checks, !usable), tracks, id, version, locations, error)))
 cat("\nHow often each version has the lowest AICc\n")
 checks |>
-  filter(tracks == "all locations", !is.na(aicc)) |>
+  filter(tracks == "thin", !is.na(aicc)) |>
   group_by(id) |>
   filter(n() == length(versions)) |>
   slice_min(aicc, n = 1, with_ties = FALSE) |>
@@ -99,7 +102,8 @@ each_whale <- function(version, tracks) {
     left_join(days, by = "whale_id") |>
     mutate(version = version, tracks = tracks)
 }
-whales <- bind_rows(each_whale(chosen_version, "all locations"), each_whale(chosen_version, "thin"),
+whales <- bind_rows(each_whale(chosen_version, "thin"), each_whale(chosen_version, "all locations"),
+                    each_whale("rw, two steps", "thin"), each_whale("crw, two steps", "thin"),
                     each_whale("rw, two steps", "all locations"), each_whale("crw, two steps", "all locations"))
 write_csv(whales, "data/processed/pygmy_whales.csv")
 cat("\nEach whale\n")
@@ -110,7 +114,7 @@ whales |>
 
 # ---- Figure ----
 
-main <- filter(whales, version == chosen_version, tracks == "all locations")
+main <- filter(whales, version == chosen_version, tracks == "thin")
 order <- main |>
   group_by(whale_id) |>
   summarise(change = g[area == "Migration"] - g[area == "Feeding"], days = paste0(feeding_days[1], " and ", migration_days[1], " days")) |>
@@ -136,7 +140,7 @@ figure <- panel("g", "Move persistence (0 to 1)", c(0, 1)) +
   (panel("distance", "Distance (km each day)", c(0, NA)) + theme(axis.text.y = element_blank())) +
   plot_layout(guides = "collect") +
   plot_annotation(
-    title = "Five pygmy blue whales in the feeding and migration areas",
+    title = "Four pygmy blue whales in the feeding and migration areas",
     subtitle = "Each row is one whale. The days are for the feeding area and the migration area.",
     caption = "Data: Andrews-Goff et al. (2018, 2020), Australian Antarctic Data Centre (CC BY 4.0).",
     theme = theme(text = element_text(family = "Lexend Deca Light"),
