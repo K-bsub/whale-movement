@@ -235,7 +235,7 @@
     "href": "blue-whales.html#data-and-methods",
     "title": "Blue Whale Migration",
     "section": "Data and Methods",
-    "text": "Data and Methods\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
+    "text": "Data and Methods\n\n\nResearch ship of Oregon State University during the tagging of blue whales near the Channel Islands in 2006. Photograph: Craig Hayslip, Oregon State University, CC BY-SA 2.0.\n\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
   },
   {
     "objectID": "index.html",
@@ -403,7 +403,7 @@
     "href": "methods.html#sensitivity-check",
     "title": "Methods",
     "section": "Sensitivity Check",
-    "text": "Sensitivity Check\nThe comparison was repeated with other settings. If the trend is the same each time, the result does not depend on one choice. Each dot is the mean change from the feeding area to the migration area. Each bar is the 95% confidence interval.\n\n  \n    Species Blue whalesHumpback whales\n    Measure Move persistenceStraightnessDistance each day (km)\n  \n  The chart loads when it is on the screen."
+    "text": "Sensitivity Check\nThe comparison was repeated with other settings. If the trend is the same each time, the result does not depend on one choice. Each dot is the mean change from the feeding area to the migration area. Each bar is the 95% confidence interval.\n\n  \n    Species Blue whalesHumpback whales\n    Measure Move persistenceStraightnessDistance each day (km)\n  \n  The chart loads when it is on the screen.\n\nThe blue whale comparison was also repeated with only the best location in each period of 16 hours. This test had 19 whales. Move persistence increased by 0.03, and the 95% confidence interval is 0.00 to 0.06. The lowest value is a little below 0, so a small decrease is also possible. See the check."
   },
   {
     "objectID": "methods.html#species-settings",

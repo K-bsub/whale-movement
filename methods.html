@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d6d3d6c48fd1db8fe414230930937a45.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-ae54a917c7e65bf33464b59c2e0bc3ff.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
 <script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
 <script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
@@ -176,10 +176,10 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-border-radius: 6px;
---cr-section-background-color: #113c65;
+          --cr-section-background-color: #113c65;
 --cr-narrative-background-color-overlay: #113c65f2;
 --cr-narrative-text-color-overlay: #eef5fa;
+--cr-narrative-border-radius: 6px;
         }
       </style>
     
@@ -207,6 +207,10 @@ ul.task-list li input[type="checkbox"] {
 <p>Six steps change the locations from satellite tags into a comparison of whale movement. This page follows one blue whale through each step.</p>
 </div>
 <p>Scroll down to follow the steps, or test the settings in the interactive parts: <a href="#speed-limit">speed limit</a>, <a href="#move-persistence">move persistence</a>, <a href="#area-rule">area rule</a> and <a href="#sensitivity-check">sensitivity check</a>.</p>
+<figure class="whale-photo figure">
+<img src="website/photos/whale_tag.jpg" width="1500" height="1000" alt="The back of a blue whale with a small round tag." loading="lazy" class="figure-img">
+<figcaption>A tag on a blue whale. This is a newer type of tag, which also records dives. Photograph: <a href="https://commons.wikimedia.org/wiki/File:Whale_tag_2_(31810669865).jpg">Craig Hayslip, Oregon State University</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+</figure>
 <div class="cr-section cr-column-screen sidebar-left">
 <div class="narrative-col">
 <div class="trigger new-trigger" data-focus-on="cr-all">
@@ -338,6 +342,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="check-rows"></div>
   <p class="tool-text" aria-live="polite">The chart loads when it is on the screen.</p>
 </div>
+<p>The blue whale comparison was also repeated with only the best location in each period of 16 hours. This test had 19 whales. Move persistence increased by 0.03, and the 95% confidence interval is 0.00 to 0.06. The lowest value is a little below 0, so a small decrease is also possible. See the <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/fin_and_blue_location_check.md">check</a>.</p>
 </section>
 <section id="species-settings" class="level2">
 <h2 class="anchored" data-anchor-id="species-settings">Species Settings</h2>
