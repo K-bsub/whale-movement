@@ -56,6 +56,12 @@ A negative value in the last column indicates a larger change in blue whales, an
 - **Move persistence and straightness:** the intervals have negative and positive values, so either species can have the larger change.
 - **Distance:** all values in the interval are positive, so the change is larger for the humpback whales. The reason can be the place and not the species. These whales cross the Southern Ocean, and the blue whales stay near the coast of North America.
 
+**Selection of locations:** the main result uses all locations for the blue whales and one location in each period of 16 hours for the humpback whales. With one location in each period of 16 hours for both species, the sample is 19 blue whales and 11 humpback whales ([check](fin_and_blue_location_check.md)).
+
+- **Move persistence:** the difference is 0.08 (0.03 to 0.13), so the change is larger for the humpback whales. This comparison depends on the selection of locations.
+- **Distance:** the difference is 23 km (-2 to 48). It is less certain than in the main result.
+- **Straightness:** the difference is 0.02 (-0.09 to 0.13). Either species can have the larger change.
+
 ## Limits
 
 - 11 humpback whales are a small sample size, and 8 of them were tagged off Eden in 2008.

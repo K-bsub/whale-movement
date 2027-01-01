@@ -31,6 +31,7 @@ A [hidden Markov model](hmm_test.md) gives each day a type of movement. The mean
 
 - **The difference is probably larger than 0.07.** In the [simulation](method_choice.md), this version of the model measured about 10% of the true difference.
 - **The size depends on the version of the model.** It was 0.07 to 0.16 with the three versions.
+- **The increase in move persistence is less certain with fewer locations.** With only the best location in each period of 16 hours, the increase is 0.03 (0.00 to 0.06) for 19 whales. The lowest value is a little below 0, so a small decrease is also possible. The increases in distance and straightness are similar to the main result ([check](fin_and_blue_location_check.md)).
 - **Whales are different.** In 6 whales, move persistence was the same or lower in the migration area. They possibly stopped to feed or rest there.
 - **The tags provide locations only.** Feeding was not measured.
 - **The whales are from 1994 to 2008.** Most of them were tagged off California.
