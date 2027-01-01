@@ -266,6 +266,13 @@
     "text": "Data and Code\nThe data is free to use. The data was cleaned before the map was made. The cleaning steps are described on GitHub, and the code is public.\nThe comparison page names the authors, links and licenses of all 12 datasets."
   },
   {
+    "objectID": "index.html#cite-this-project",
+    "href": "index.html#cite-this-project",
+    "title": "Whale Movement",
+    "section": "Cite This Project",
+    "text": "Cite This Project\nBalasubramanian, K. (2027). Whale Movement: a comparison of whale species with open satellite tracking data. Zenodo. https://doi.org/10.5281/zenodo.25861281"
+  },
+  {
     "objectID": "sperm-whales.html",
     "href": "sperm-whales.html",
     "title": "Sperm Whales",
