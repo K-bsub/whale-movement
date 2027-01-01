@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this project with the details below. Please also cite the datasets that you use. They are listed in CREDITS.md."
+type: software
+title: "Whale Movement: a comparison of whale species with open satellite tracking data"
+authors:
+  - family-names: "Balasubramanian"
+    given-names: "Kiran"
+version: "1.1.1"
+date-released: "2027-01-01"
+license: MIT
+repository-code: "https://github.com/K-bsub/whale-movement"
+url: "https://k-bsub.github.io/whale-movement/"
+abstract: "R code, results and a story-map website about the movement of 289 whales from 12 open satellite tracking datasets (1993 to 2016). The movement of blue whales and humpback whales is compared between their feeding and migration areas. The MIT License covers only the code. The datasets, the maps and files made from them, and the photographs keep their own licenses, which are listed in CREDITS.md."
+keywords:
+  - whales
+  - animal movement
+  - satellite tracking
+  - migration
+  - move persistence
+  - R

@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-**Version 1.1, January 1, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html) and a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases/tag/v1.1). The possible next step is to add data from other research groups.
+**Version 1.1.1, January 1, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html) and a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases). The possible next step is to add data from other research groups.
 
 ## Run the Code
 
@@ -118,4 +118,4 @@ The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale da
 
 ## License
 
-The code has the [MIT License](LICENSE). Each dataset and each photograph keeps its own license. The license and the credit are below each photograph on the website. The photographs in `website/photos` are smaller versions of the originals.
+The code has the [MIT License](LICENSE). It covers only the code. Each dataset and each photograph keeps its own license. See [Credits and Licenses](CREDITS.md).
