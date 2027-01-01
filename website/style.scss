@@ -50,3 +50,10 @@ figcaption {
 
 // Long web addresses continue on the next line
 a { overflow-wrap: anywhere; }
+
+// Photographs of whales with their credits
+.whale-photo { max-width: 52rem; margin: 1.5rem 0 2rem; }
+.whale-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.whale-photo figcaption { margin-top: .5rem; }
+.photo-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 0 1.2rem; }
+.photo-pair img { aspect-ratio: 3 / 2; object-fit: cover; }

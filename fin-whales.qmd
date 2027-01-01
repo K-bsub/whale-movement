@@ -21,6 +21,13 @@ Satellite tags show the tracks of 13 fin whales in the Gulf of California and of
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/fin_whale.jpg" width="1500" height="969" alt="The long dark back and the curved fin of a fin whale at the surface." loading="lazy">
+<figcaption>Fin whale off San Diego, California. Photograph: <a href="https://www.inaturalist.org/observations/347729534">tomas_kay, iNaturalist</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the tracks of 13 fin whales in two places. The whales were tracked in 2001, 2014 and 2015. The tracks are approximate. @cr-all

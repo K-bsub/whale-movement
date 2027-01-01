@@ -21,6 +21,19 @@ Blue whales and humpback whales both swim straighter and farther each day when t
 
 Scroll down to compare the species, or go to the [interactive map](#explore-the-map).
 
+```{=html}
+<div class="photo-pair">
+<figure class="whale-photo">
+<img src="website/photos/blue_whale_air.jpg" width="1500" height="1038" alt="A blue whale from above." loading="lazy">
+<figcaption>Blue whale. Photograph: <a href="https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg">NOAA</a>, public domain.</figcaption>
+</figure>
+<figure class="whale-photo">
+<img src="website/photos/humpback_tail.jpg" width="1500" height="1144" alt="The black and white tail of a humpback whale above the water." loading="lazy">
+<figcaption>Humpback whale off Sydney, Australia. Photograph: <a href="https://www.inaturalist.org/observations/147512422">Tim (twan3253), iNaturalist</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+</div>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 This map shows 289 whales from 12 open datasets. Each dot is the location of one whale on one day. The tags sent these locations between 1993 and 2016. @cr-all

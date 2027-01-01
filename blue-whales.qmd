@@ -21,6 +21,13 @@ Blue whales swim straighter and farther each day when they migrate south from Ca
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/blue_whales.jpg" width="1500" height="1000" alt="Two blue whales from above. One of them breathes out a tall cloud." loading="lazy">
+<figcaption>Blue whales near the Channel Islands, California. Photograph: <a href="https://commons.wikimedia.org/wiki/File:CINMS_blue_whales_(48765952588).jpg">NOAA</a>, public domain.</figcaption>
+</figure>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the tracks of 143 blue whales. Scientists attached satellite tags to the whales between 1993 and 2008, mostly off California. The tracks are approximate. @cr-all
@@ -101,6 +108,13 @@ Zoom with the + and - buttons, and select a whale to see its track. On a phone, 
 The same comparison was done with 11 [humpback whales](humpback-whales.qmd). They also swim straighter and farther each day when they migrate. See the [comparison of the species](species.qmd).
 
 ## Data and Methods
+
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/blue_whale_ship.jpg" width="1500" height="930" alt="A blue whale dives in front of a research ship." loading="lazy">
+<figcaption>Research ship of Oregon State University during the tagging of blue whales near the Channel Islands in 2006. Photograph: <a href="https://commons.wikimedia.org/wiki/File:Tagging_blue_whales_by_the_Pacific_Storm,_a_research_vessel_operated_by_Oregon_State_University,_tagged_blue_whales_near_the_Channel_Islands_of_California_in_2006.jpg">Craig Hayslip, Oregon State University</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+</figure>
+```
 
 - **Methods:** read the [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/blue_result.md), the [area rule](https://github.com/K-bsub/whale-movement/blob/main/docs/area_rule.md) and the [choice of the model](https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md).
 - **Feeding area and months:** Irvine et al. (2014), <https://doi.org/10.1371/journal.pone.0102959>

@@ -21,6 +21,13 @@ Humpback whales swim straighter and farther each day when they migrate from east
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/humpback_whale.jpg" width="1500" height="1000" alt="A humpback whale jumps out of the water and shows its white throat." loading="lazy">
+<figcaption>Humpback whale off Queensland, Australia. Photograph: <a href="https://www.inaturalist.org/observations/399842704">liam1294, iNaturalist</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the tracks of 50 humpback whales. Satellite tags were attached between 2008 and 2010, to 36 whales off east Australia and to 14 whales near the Antarctic. Half of the tracks are shorter than 26 days, and the longest is 286 days. @cr-all

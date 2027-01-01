@@ -21,6 +21,13 @@ Satellite tags show the tracks of 6 southern right whales. The whales left the c
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/southern_right_whale.jpg" width="1500" height="1000" alt="A southern right whale lifts its head and one flipper out of the water. Light patches of hard skin are on its head." loading="lazy">
+<figcaption>Southern right whale at the Head of Bight, Australia. Photograph: <a href="https://www.inaturalist.org/observations/310422523">Alan Bell, iNaturalist</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the tracks of 6 southern right whales, tracked between 2009 and 2014. The white dots show the first locations. The track is not shown for gaps of more than 3 days. @cr-all

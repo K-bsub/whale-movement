@@ -21,6 +21,13 @@ Satellite tags show the tracks of 43 sperm whales in the Gulf of California and 
 
 Scroll down to follow the whales, or go to the [interactive map](#explore-the-map).
 
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/sperm_whales.jpg" width="1500" height="844" alt="A sperm whale and a calf swim below the surface." loading="lazy">
+<figcaption>Sperm whale with a calf off Mauritius. Photograph: <a href="https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg">Gabriel Barathieu</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+</figure>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 These are the tracks of 43 sperm whales. Satellite tags were attached to the whales between 2007 and 2013. The tracks are approximate. @cr-all

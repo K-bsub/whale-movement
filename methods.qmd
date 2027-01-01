@@ -21,6 +21,13 @@ Six steps change the locations from satellite tags into a comparison of whale mo
 
 Scroll down to follow the steps, or test the settings in the interactive parts: [speed limit](#speed-limit), [move persistence](#move-persistence), [area rule](#area-rule) and [sensitivity check](#sensitivity-check).
 
+```{=html}
+<figure class="whale-photo">
+<img src="website/photos/whale_tag.jpg" width="1500" height="1000" alt="The back of a blue whale with a small round tag." loading="lazy">
+<figcaption>A tag on a blue whale. This is a newer type of tag, which also records dives. Photograph: <a href="https://commons.wikimedia.org/wiki/File:Whale_tag_2_(31810669865).jpg">Craig Hayslip, Oregon State University</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+</figure>
+```
+
 :::::: {.cr-section layout="sidebar-left"}
 
 **The tag.** This blue whale was tagged off southern California in September 2007. Its tag sent locations to satellites for almost six months. Some locations are inaccurate. For example, one dot is on land, far from the sea. @cr-all
@@ -140,6 +147,8 @@ The comparison was repeated with other settings. If the trend is the same each t
   <p class="tool-text" aria-live="polite">The chart loads when it is on the screen.</p>
 </div>
 ```
+
+The blue whale comparison was also repeated with only the best location in each period of 16 hours. This test had 19 whales. Move persistence increased by 0.03, and the 95% confidence interval is 0.00 to 0.06. The lowest value is a little below 0, so a small decrease is also possible. See the [check](https://github.com/K-bsub/whale-movement/blob/main/docs/fin_and_blue_location_check.md).
 
 ## Species Settings
 

@@ -118,4 +118,4 @@ The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale da
 
 ## License
 
-The code has the [MIT License](LICENSE). Each dataset keeps its own license.
+The code has the [MIT License](LICENSE). Each dataset and each photograph keeps its own license. The license and the credit are below each photograph on the website. The photographs in `website/photos` are smaller versions of the originals.
