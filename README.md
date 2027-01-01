@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-**Version 1.0, December 31, 2026.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for blue whales and short pages for the other species. The possible next step is to add data from other research groups.
+**Version 1.1, January 1, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html) and a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases/tag/v1.1). The possible next step is to add data from other research groups.
 
 ## Run the Code
 
@@ -80,7 +80,7 @@ The [cleaning steps](docs/cleaning_rules.md) show which locations are removed an
 
 ## Results
 
-Blue whales swim straighter and farther each day in the migration area. See the [blue whale page](https://k-bsub.github.io/whale-movement/blue-whales.html), the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
+Blue whales swim straighter and farther each day in the migration area. Their increase in move persistence is less certain when [fewer locations](docs/fin_and_blue_location_check.md) are used. See the [blue whale page](https://k-bsub.github.io/whale-movement/blue-whales.html), the [blue whale result](docs/blue_result.md) and the [comparison with published studies](docs/published_studies.md).
 
 ## Other Species
 
