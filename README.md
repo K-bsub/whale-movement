@@ -116,6 +116,12 @@ The [sperm whale data](docs/sperm_whales.md) page names the three sperm whale da
 
 [Blue Corridors](https://bluecorridors.org) gave the idea for this website. This project is independent.
 
+## Cite This Project
+
+Balasubramanian, K. (2027). Whale Movement: a comparison of whale species with open satellite tracking data. Zenodo. <https://doi.org/10.5281/zenodo.25861281>
+
+Please also cite the datasets that you use. See [Credits and Licenses](CREDITS.md).
+
 ## License
 
 The code has the [MIT License](LICENSE). It covers only the code. Each dataset and each photograph keeps its own license. See [Credits and Licenses](CREDITS.md).

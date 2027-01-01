@@ -35,3 +35,7 @@ The other pages show each species: [blue whales](blue-whales.qmd), [humpback wha
 The data is free to use. The data was cleaned before the map was made. The [cleaning steps](https://github.com/K-bsub/whale-movement/blob/main/docs/cleaning_rules.md) are described on GitHub, and the [code](https://github.com/K-bsub/whale-movement) is public.
 
 The [comparison page](species.qmd#data-and-methods) names the authors, links and licenses of all 12 datasets.
+
+## Cite This Project
+
+Balasubramanian, K. (2027). Whale Movement: a comparison of whale species with open satellite tracking data. Zenodo. <https://doi.org/10.5281/zenodo.25861281>
