@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="The steps that change satellite locations of whales into a comparison of their movement, with one blue whale as the example.">
+
+<title>Methods – Whale movement</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-869ded15bd1d2b7d5bcaac95c0b7fbd3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
+<script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
+<script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<meta cr-debug-mode="false">
+<meta cr-remove-header-space="false">
+
+
+<link rel="stylesheet" href="site_libs\quarto-contrib\quarto-project\qmd-lab\closeread\closeread.css">
+<meta property="og:title" content="Methods">
+<meta property="og:description" content="Open satellite tracking data shows how whales move.">
+<meta property="og:image" content="https://k-bsub.github.io/whale-movement/website/story/species_all.png">
+<meta property="og:site_name" content="Whale movement">
+<meta property="og:image:height" content="1360">
+<meta property="og:image:width" content="1680">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Whale movement</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./species.html"> 
+<span class="menu-text">Compare species</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./blue-whales.html"> 
+<span class="menu-text">Blue whales</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./humpback-whales.html"> 
+<span class="menu-text">Humpback whales</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-other-whales" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Other whales</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-other-whales">    
+        <li>
+    <a class="dropdown-item" href="./fin-whales.html">
+ <span class="dropdown-text">Fin whales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pygmy-blue-whales.html">
+ <span class="dropdown-text">Pygmy blue whales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./southern-right-whales.html">
+ <span class="dropdown-text">Southern right whales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./sperm-whales.html">
+ <span class="dropdown-text">Sperm whales</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link active" href="./methods.html" aria-current="page"> 
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://github.com/K-bsub/whale-movement"> 
+<span class="menu-text">Code</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+      <!-- user-provided yaml closeread style options -->
+      <style>
+        :root {
+          --cr-narrative-text-color-overlay: #eef5fa;
+--cr-section-background-color: #113c65;
+--cr-narrative-border-radius: 6px;
+--cr-narrative-background-color-overlay: #113c65f2;
+        }
+      </style>
+    
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Methods</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="lead">
+<p>Six steps change the locations from satellite tags into a comparison of whale movement. This page follows one blue whale through each step.</p>
+</div>
+<p>Scroll down to follow the steps, or test the settings in the interactive parts: <a href="#speed-limit">speed limit</a>, <a href="#move-persistence">move persistence</a>, <a href="#area-rule">area rule</a> and <a href="#sensitivity-check">sensitivity check</a>.</p>
+<div class="cr-section cr-column-screen sidebar-left">
+<div class="narrative-col">
+<div class="trigger new-trigger" data-focus-on="cr-all">
+<div class="narrative">
+<p><strong>The tag.</strong> This blue whale was tagged off southern California in September 2007. Its tag sent locations to satellites for almost six months. Some locations are inaccurate. For example, one dot is on land, far from the sea.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-clean">
+<div class="narrative">
+<p><strong>Step 1: Data cleaning.</strong> Locations with a failed calculation, and locations that the data owners marked as outliers, were removed. Then a speed limit was applied. If a whale must swim faster than 15 km/h to reach a location, the location is probably inaccurate.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-clean">
+<div class="narrative">
+<p>For this whale, 226 of the 279 locations were kept.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-parts">
+<div class="narrative">
+<p><strong>Step 2: Track parts.</strong> The track was divided where the tag sent no locations for more than 3 days. Each part must be longer than 6 days and have at least 20 locations. This whale has two such parts.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-model">
+<div class="narrative">
+<p><strong>Step 3: Movement model.</strong> The remaining locations still have errors, and the time between them is not regular. The model estimates one location for each 12 hours. It gives more weight to locations with a better quality class.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-persistence">
+<div class="narrative">
+<p><strong>Step 4: Move persistence.</strong> The model also gives each location a number from 0 to 1. A low number indicates that the whale turns often. A high number indicates that it swims straight.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-areas">
+<div class="narrative">
+<p><strong>Step 5: Two areas.</strong> The place and the month give the area of each location. For blue whales, the feeding area is north of 32°N from July to October. The migration area is from 23 to 32°N from October to December.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-areas">
+<div class="narrative">
+<p>Other locations were not used. This whale was south of Baja California in January, so those locations are gray.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-values">
+<div class="narrative">
+<p><strong>One value for each area.</strong> The mean move persistence of this whale was 0.59 in the feeding area and 0.80 in the migration area. The change is 0.21.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-compare">
+<div class="narrative">
+<p><strong>Step 6: Comparison.</strong> The same change was calculated for all whales with at least 5 days in both areas. Each whale is compared with itself. For 24 blue whales, the mean increased from 0.80 to 0.87.</p>
+</div>
+</div>
+</div>
+<div class="sticky-col">
+<div class="sticky-col-stack">
+<div id="cr-all" class="sticky">
+<p><img src="website/story/method_raw.png" class="img-fluid" alt="Map of one whale track from northwest of California to the south of Baja California. One location is on land in the United States, far from the sea."></p>
+</div>
+<div id="cr-clean" class="sticky">
+<p><img src="website/story/method_clean.png" class="img-fluid" alt="The same map. 53 locations are pink because they were removed. The location on land is one of them."></p>
+</div>
+<div id="cr-parts" class="sticky">
+<p><img src="website/story/method_parts.png" class="img-fluid" alt="The same map with two colored parts of the track. The locations in the northwest are gray because they are not in a part with enough locations."></p>
+</div>
+<div id="cr-model" class="sticky">
+<p><img src="website/story/method_model.png" class="img-fluid" alt="The same map with the locations of the model. They are in smooth tracks with regular steps."></p>
+</div>
+<div id="cr-persistence" class="sticky">
+<p><img src="website/story/method_persistence.png" class="img-fluid" alt="The same map with move persistence as the color. Green dots are close together off southern California and Baja California. Yellow dots are in long tracks."></p>
+</div>
+<div id="cr-areas" class="sticky">
+<p><img src="website/story/method_areas.png" class="img-fluid" alt="The same map with the areas as the color. The feeding area is off southern California, and the migration area is off northern Baja California. The other locations are gray."></p>
+</div>
+<div id="cr-values" class="sticky">
+<p><img src="website/story/method_values.png" class="img-fluid" alt="Chart of move persistence from September to February. The mean is 0.59 in the feeding area and 0.80 in the migration area."></p>
+</div>
+<div id="cr-compare" class="sticky">
+<p><img src="website/story/chart_persistence.png" class="img-fluid" alt="Chart of move persistence for 24 whales. The mean increases from 0.80 in the feeding area to 0.87 in the migration area."></p>
+</div>
+</div>
+</div>
+</div>
+<section id="speed-limit" class="level2">
+<h2 class="anchored" data-anchor-id="speed-limit">Speed Limit</h2>
+<p>The map shows the 257 locations of the example whale that were left before this step. Move the control to change the speed limit. A low limit removes more locations, and some of them can be correct. A high limit keeps more inaccurate locations.</p>
+<div class="method-tool" id="speed-tool">
+  <div class="tool-controls"><label for="speed">Speed limit: <output id="speed-value" for="speed">15 km/h</output></label>
+    <input type="range" id="speed" min="0" max="7" step="1" value="4"></div>
+  <div class="method-map" role="region" aria-label="Map of the locations of one blue whale"></div>
+  <ul class="tool-key"><li><span style="background:#eef5fa"></span>Kept</li><li><span style="background:#ff86cf"></span>Removed</li></ul>
+  <p class="tool-text" aria-live="polite">The map loads when it is on the screen.</p>
+</div>
+<p>The limit for blue whales is <strong>15 km/h</strong>. A <a href="https://doi.org/10.1186/s40462-025-00542-9">published study</a> used the same limit for whales in this area. Each species has its own limit, because some whales swim faster than others.</p>
+</section>
+<section id="move-persistence" class="level2">
+<h2 class="anchored" data-anchor-id="move-persistence">Move Persistence</h2>
+<p>This is a simulated track, with 60 steps of 12 hours. Move the control to see how the number changes the track. All tracks have the same length.</p>
+<div class="method-tool" id="persistence-tool">
+  <div class="tool-controls"><label for="persistence">Move persistence: <output id="persistence-value" for="persistence">0.80</output></label>
+    <input type="range" id="persistence" min="0.05" max="0.95" step="0.05" value="0.8">
+    <button type="button" id="new-track">New track</button></div>
+  <svg id="persistence-plot" viewbox="0 0 800 420" role="img" aria-label="A simulated whale track"></svg>
+  <p class="tool-text" aria-live="polite"></p>
+</div>
+<p>Low move persistence can indicate that a whale is searching for food. It can also indicate rest. Two simple measures were also compared, and they use the locations of the model:</p>
+<ul>
+<li><strong>Straightness:</strong> the direct distance over 3 days divided by the length of the path. A straight path has the value 1.</li>
+<li><strong>Distance each day:</strong> the distance between the locations, in km.</li>
+</ul>
+</section>
+<section id="area-rule" class="level2">
+<h2 class="anchored" data-anchor-id="area-rule">Area Rule</h2>
+<p>The area rule was set before the model ran, and it did not change after the results. The map shows one location each day for the blue whales with suitable tracks. Select a test to move the limits of the areas.</p>
+<div class="method-tool" id="area-tool">
+  <div class="tool-controls"><label for="area-test">Select a rule</label><select id="area-test"></select></div>
+  <div class="method-map" role="region" aria-label="Map of blue whale locations in the feeding and migration areas"></div>
+  <ul class="tool-key"><li><span style="background:#5cb0ff"></span>Feeding area</li><li><span style="background:#ff9a5c"></span>Migration area</li><li><span style="background:#8fb0ca"></span>Not used</li></ul>
+  <p class="tool-text" aria-live="polite">The map loads when it is on the screen.</p>
+</div>
+<p>The Gulf of California and the Costa Rica Dome are not used, because blue whales possibly feed there in winter.</p>
+</section>
+<section id="sensitivity-check" class="level2">
+<h2 class="anchored" data-anchor-id="sensitivity-check">Sensitivity Check</h2>
+<p>The comparison was repeated with other settings. If the trend is the same each time, the result does not depend on one choice. Each dot is the mean change from the feeding area to the migration area. Each bar is the 95% confidence interval.</p>
+<div class="method-tool" id="check-tool">
+  <div class="tool-controls">
+    <div><label for="check-species">Species</label> <select id="check-species"><option value="blue">Blue whales</option><option value="humpback">Humpback whales</option></select></div>
+    <div><label for="check-measure">Measure</label> <select id="check-measure"><option value="move persistence">Move persistence</option><option value="straightness">Straightness</option><option value="distance">Distance each day (km)</option></select></div></div>
+  <div class="check-rows"></div>
+  <p class="tool-text" aria-live="polite">The chart loads when it is on the screen.</p>
+</div>
+</section>
+<section id="species-settings" class="level2">
+<h2 class="anchored" data-anchor-id="species-settings">Species Settings</h2>
+<p>The steps are the same for all species. Some settings are different, because the whales and the tags are different.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 30%">
+<col style="width: 23%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Whales</th>
+<th style="text-align: right;">Speed limit</th>
+<th>Locations in the model</th>
+<th>Comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Blue, North America</td>
+<td style="text-align: right;">15 km/h</td>
+<td>All</td>
+<td>Feeding and migration</td>
+</tr>
+<tr class="even">
+<td>Humpback</td>
+<td style="text-align: right;">12 km/h</td>
+<td>One for each 16 hours</td>
+<td>Feeding and migration</td>
+</tr>
+<tr class="odd">
+<td>Pygmy blue</td>
+<td style="text-align: right;">15 km/h</td>
+<td>One for each 16 hours</td>
+<td>Feeding and migration, each whale</td>
+</tr>
+<tr class="even">
+<td>Fin</td>
+<td style="text-align: right;">25 km/h</td>
+<td>All</td>
+<td>Fin and blue whales off California</td>
+</tr>
+<tr class="odd">
+<td>Blue, California 2014 to 2015</td>
+<td style="text-align: right;">15 km/h</td>
+<td>All</td>
+<td>Fin and blue whales off California</td>
+</tr>
+<tr class="even">
+<td>Sperm</td>
+<td style="text-align: right;">11 km/h</td>
+<td>No model result on this website</td>
+<td>Description</td>
+</tr>
+<tr class="odd">
+<td>Southern right</td>
+<td style="text-align: right;">10 km/h</td>
+<td>No model</td>
+<td>Description</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fewer locations:</strong> the humpback tags sent about 13 locations each day in the feeding area and 7 in the migration area. This difference can change the move persistence. For this reason, only the best location in each period of 16 hours was used. The same was done for the pygmy blue whales.</p>
+</section>
+<section id="simulation-test" class="level2">
+<h2 class="anchored" data-anchor-id="simulation-test">Simulation Test</h2>
+<p>Simulated whales have a known answer, so they show how often the method is correct. The simulated tracks have the times, gaps and location errors of the real tracks.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Simulated tracks</th>
+<th style="text-align: right;">False difference found</th>
+<th style="text-align: right;">True difference found</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Blue whales</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">49%</td>
+</tr>
+<tr class="even">
+<td>Humpback whales, all locations</td>
+<td style="text-align: right;">78%</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="odd">
+<td>Humpback whales, one location for each 16 hours</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">56%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>False difference:</strong> the two areas are the same, but the method finds a difference. The limit was set at 10% before the test.</li>
+<li><strong>True difference:</strong> the two areas are different, and the method finds the difference. The method can miss a true difference in about half of the tests.</li>
+<li><strong>Size:</strong> the model makes differences smaller. It measured about 10% of the true difference for blue whales and about 25% for humpback whales.</li>
+</ul>
+</section>
+<section id="second-check" class="level2">
+<h2 class="anchored" data-anchor-id="second-check">Second Check</h2>
+<p>A different type of model, a hidden Markov model, was also used. It gives each day a type of movement, “travel” or “search”. The chance of travel was higher in the migration area for both species, so this check agrees with the main result.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Species</th>
+<th style="text-align: right;">Feeding area</th>
+<th style="text-align: right;">Migration area</th>
+<th style="text-align: right;">Change (95% confidence interval)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Blue whales (26)</td>
+<td style="text-align: right;">0.28</td>
+<td style="text-align: right;">0.43</td>
+<td style="text-align: right;">0.15 (0.01 to 0.29)</td>
+</tr>
+<tr class="even">
+<td>Humpback whales (11)</td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">0.57 (0.36 to 0.79)</td>
+</tr>
+</tbody>
+</table>
+<p>Each species has its own model, so the values of the two species cannot be compared. The changes were calculated before the numbers were rounded.</p>
+</section>
+<section id="limits" class="level2">
+<h2 class="anchored" data-anchor-id="limits">Limits</h2>
+<ul>
+<li>The tags provide locations only. They do not measure feeding.</li>
+<li>The size of the change in move persistence depends on the version of the model.</li>
+<li>24 blue whales and 11 humpback whales are a small sample size.</li>
+</ul>
+</section>
+<section id="documents-and-code" class="level2">
+<h2 class="anchored" data-anchor-id="documents-and-code">Documents and Code</h2>
+<ul>
+<li><strong>Steps 1 and 2:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/cleaning_rules.md">cleaning steps</a></li>
+<li><strong>Steps 3 and 4:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/model_choice.md">choice of the model</a></li>
+<li><strong>Step 5:</strong> area rules for <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/area_rule.md">blue whales</a>, <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_whales.md">humpback whales</a> and <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_and_right_whales.md">pygmy blue whales</a></li>
+<li><strong>Step 6:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/method_choice.md">choice of the method</a></li>
+<li><strong>Checks:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/hmm_test.md">hidden Markov model</a> and <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/pygmy_location_check.md">number of locations</a></li>
+<li><strong>Model package:</strong> Jonsen et al.&nbsp;(2023), aniMotum. <a href="https://doi.org/10.1111/2041-210X.14060" class="uri">https://doi.org/10.1111/2041-210X.14060</a></li>
+<li><strong>Data of the example whale:</strong> Mate et al.&nbsp;(2019), Movebank Data Repository. <a href="https://doi.org/10.5441/001/1.5ph88fk2" class="uri">https://doi.org/10.5441/001/1.5ph88fk2</a></li>
+<li><strong>Data of all whales:</strong> see the <a href="./species.html#data-and-methods">species comparison</a></li>
+<li><strong>Land on the maps:</strong> Natural Earth</li>
+</ul>
+<script src="website/map/methods.js"></script>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/k-bsub\.github\.io\/whale-movement\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>This project is independent. The idea comes from <a href="https://bluecorridors.org">Blue Corridors</a>.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

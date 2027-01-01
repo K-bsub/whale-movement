@@ -1,73 +1,248 @@
 [
   {
-    "objectID": "southern-right-whales.html",
-    "href": "southern-right-whales.html",
-    "title": "Southern Right Whales",
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "Methods",
     "section": "",
-    "text": "Satellite tags show the tracks of 6 southern right whales. The whales left the coast in different directions, and one went as far as 3,950 km from its first location.\nScroll down to follow the whales, or go to the interactive map."
+    "text": "Six steps change the locations from satellite tags into a comparison of whale movement. This page follows one blue whale through each step.\nScroll down to follow the steps, or test the settings in the interactive parts: speed limit, move persistence, area rule and sensitivity check."
   },
   {
-    "objectID": "southern-right-whales.html#explore-the-map",
-    "href": "southern-right-whales.html#explore-the-map",
-    "title": "Southern Right Whales",
+    "objectID": "methods.html#speed-limit",
+    "href": "methods.html#speed-limit",
+    "title": "Methods",
+    "section": "Speed Limit",
+    "text": "Speed Limit\nThe map shows the 257 locations of the example whale that were left before this step. Move the control to change the speed limit. A low limit removes more locations, and some of them can be correct. A high limit keeps more inaccurate locations.\n\n  Speed limit: 15 km/h\n    \n  \n  KeptRemoved\n  The map loads when it is on the screen.\n\nThe limit for blue whales is 15 km/h. A published study used the same limit for whales in this area. Each species has its own limit, because some whales swim faster than others."
+  },
+  {
+    "objectID": "methods.html#move-persistence",
+    "href": "methods.html#move-persistence",
+    "title": "Methods",
+    "section": "Move Persistence",
+    "text": "Move Persistence\nThis is a simulated track, with 60 steps of 12 hours. Move the control to see how the number changes the track. All tracks have the same length.\n\n  Move persistence: 0.80\n    \n    New track\n  \n  \n\nLow move persistence can indicate that a whale is searching for food. It can also indicate rest. Two simple measures were also compared, and they use the locations of the model:\n\nStraightness: the direct distance over 3 days divided by the length of the path. A straight path has the value 1.\nDistance each day: the distance between the locations, in km."
+  },
+  {
+    "objectID": "methods.html#area-rule",
+    "href": "methods.html#area-rule",
+    "title": "Methods",
+    "section": "Area Rule",
+    "text": "Area Rule\nThe area rule was set before the model ran, and it did not change after the results. The map shows one location each day for the blue whales with suitable tracks. Select a test to move the limits of the areas.\n\n  Select a rule\n  \n  Feeding areaMigration areaNot used\n  The map loads when it is on the screen.\n\nThe Gulf of California and the Costa Rica Dome are not used, because blue whales possibly feed there in winter."
+  },
+  {
+    "objectID": "methods.html#sensitivity-check",
+    "href": "methods.html#sensitivity-check",
+    "title": "Methods",
+    "section": "Sensitivity Check",
+    "text": "Sensitivity Check\nThe comparison was repeated with other settings. If the trend is the same each time, the result does not depend on one choice. Each dot is the mean change from the feeding area to the migration area. Each bar is the 95% confidence interval.\n\n  \n    Species Blue whalesHumpback whales\n    Measure Move persistenceStraightnessDistance each day (km)\n  \n  The chart loads when it is on the screen."
+  },
+  {
+    "objectID": "methods.html#species-settings",
+    "href": "methods.html#species-settings",
+    "title": "Methods",
+    "section": "Species Settings",
+    "text": "Species Settings\nThe steps are the same for all species. Some settings are different, because the whales and the tags are different.\n\n\n\n\n\n\n\n\n\nWhales\nSpeed limit\nLocations in the model\nComparison\n\n\n\n\nBlue, North America\n15 km/h\nAll\nFeeding and migration\n\n\nHumpback\n12 km/h\nOne for each 16 hours\nFeeding and migration\n\n\nPygmy blue\n15 km/h\nOne for each 16 hours\nFeeding and migration, each whale\n\n\nFin\n25 km/h\nAll\nFin and blue whales off California\n\n\nBlue, California 2014 to 2015\n15 km/h\nAll\nFin and blue whales off California\n\n\nSperm\n11 km/h\nNo model result on this website\nDescription\n\n\nSouthern right\n10 km/h\nNo model\nDescription\n\n\n\nFewer locations: the humpback tags sent about 13 locations each day in the feeding area and 7 in the migration area. This difference can change the move persistence. For this reason, only the best location in each period of 16 hours was used. The same was done for the pygmy blue whales."
+  },
+  {
+    "objectID": "methods.html#simulation-test",
+    "href": "methods.html#simulation-test",
+    "title": "Methods",
+    "section": "Simulation Test",
+    "text": "Simulation Test\nSimulated whales have a known answer, so they show how often the method is correct. The simulated tracks have the times, gaps and location errors of the real tracks.\n\n\n\nSimulated tracks\nFalse difference found\nTrue difference found\n\n\n\n\nBlue whales\n2%\n49%\n\n\nHumpback whales, all locations\n78%\n0%\n\n\nHumpback whales, one location for each 16 hours\n6%\n56%\n\n\n\n\nFalse difference: the two areas are the same, but the method finds a difference. The limit was set at 10% before the test.\nTrue difference: the two areas are different, and the method finds the difference. The method can miss a true difference in about half of the tests.\nSize: the model makes differences smaller. It measured about 10% of the true difference for blue whales and about 25% for humpback whales."
+  },
+  {
+    "objectID": "methods.html#second-check",
+    "href": "methods.html#second-check",
+    "title": "Methods",
+    "section": "Second Check",
+    "text": "Second Check\nA different type of model, a hidden Markov model, was also used. It gives each day a type of movement, “travel” or “search”. The chance of travel was higher in the migration area for both species, so this check agrees with the main result.\n\n\n\n\n\n\n\n\n\nSpecies\nFeeding area\nMigration area\nChange (95% confidence interval)\n\n\n\n\nBlue whales (26)\n0.28\n0.43\n0.15 (0.01 to 0.29)\n\n\nHumpback whales (11)\n0.18\n0.76\n0.57 (0.36 to 0.79)\n\n\n\nEach species has its own model, so the values of the two species cannot be compared. The changes were calculated before the numbers were rounded."
+  },
+  {
+    "objectID": "methods.html#limits",
+    "href": "methods.html#limits",
+    "title": "Methods",
+    "section": "Limits",
+    "text": "Limits\n\nThe tags provide locations only. They do not measure feeding.\nThe size of the change in move persistence depends on the version of the model.\n24 blue whales and 11 humpback whales are a small sample size."
+  },
+  {
+    "objectID": "methods.html#documents-and-code",
+    "href": "methods.html#documents-and-code",
+    "title": "Methods",
+    "section": "Documents and Code",
+    "text": "Documents and Code\n\nSteps 1 and 2: cleaning steps\nSteps 3 and 4: choice of the model\nStep 5: area rules for blue whales, humpback whales and pygmy blue whales\nStep 6: choice of the method\nChecks: hidden Markov model and number of locations\nModel package: Jonsen et al. (2023), aniMotum. https://doi.org/10.1111/2041-210X.14060\nData of the example whale: Mate et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nData of all whales: see the species comparison\nLand on the maps: Natural Earth"
+  },
+  {
+    "objectID": "pygmy-blue-whales.html",
+    "href": "pygmy-blue-whales.html",
+    "title": "Pygmy Blue Whales",
+    "section": "",
+    "text": "Pygmy blue whales are a smaller type of blue whale. Satellite tags show the tracks of 24 of them. Some swam from Australia to Indonesia.\nScroll down to follow the whales, or go to the interactive map."
+  },
+  {
+    "objectID": "pygmy-blue-whales.html#explore-the-map",
+    "href": "pygmy-blue-whales.html#explore-the-map",
+    "title": "Pygmy Blue Whales",
+    "section": "Explore the Map",
+    "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map. The numbers of the whales are the same as in the charts."
+  },
+  {
+    "objectID": "pygmy-blue-whales.html#distance-measurement",
+    "href": "pygmy-blue-whales.html#distance-measurement",
+    "title": "Pygmy Blue Whales",
+    "section": "Distance Measurement",
+    "text": "Distance Measurement\nThe distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 4 whales in the comparison, the distance comes from the path that the model estimated."
+  },
+  {
+    "objectID": "pygmy-blue-whales.html#limits",
+    "href": "pygmy-blue-whales.html#limits",
+    "title": "Pygmy Blue Whales",
+    "section": "Limits",
+    "text": "Limits\n\n4 whales are a small sample size for the comparison of feeding and migration.\nWhale 9 also had enough days in both areas. It is not included, because it had only 28 locations after the selection and the model did not give a usable result.\nMost tags stopped before the whales left the feeding area.\nOne of the 4 whales stayed near 30°S and probably did not start its migration.\nSome locations are inaccurate. One location is far inside Australia.\nThe tags provide locations only. They do not measure feeding."
+  },
+  {
+    "objectID": "pygmy-blue-whales.html#data-and-methods",
+    "href": "pygmy-blue-whales.html#data-and-methods",
+    "title": "Pygmy Blue Whales",
+    "section": "Data and Methods",
+    "text": "Data and Methods\nThe data is free to use (CC BY 4.0). The data was cleaned before the maps were made. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the comparison of the areas.\n\nMethods: data and areas and full result\nFeeding places and months: Double et al. (2014), https://doi.org/10.1371/journal.pone.0093578, and Möller et al. (2020), https://doi.org/10.1038/s41598-020-78143-2\nAndrews-Goff V, Double M, Gales N (2018), west Australia. Australian Antarctic Data Centre. https://doi.org/10.4225/15/5af3cbf350bf0\nAndrews-Goff V, Double M, Moller L, Attard C, Bilgmann K, Jonsen I, Paton D (2020), south Australia. Australian Antarctic Data Centre. https://doi.org/10.26179/5e671120e52b4\nLand on the map: Natural Earth"
+  },
+  {
+    "objectID": "humpback-whales.html",
+    "href": "humpback-whales.html",
+    "title": "Humpback Whale Migration",
+    "section": "",
+    "text": "Humpback whales swim straighter and farther each day when they migrate from east Australia to the Antarctic. The movement of 11 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales, or go to the interactive map."
+  },
+  {
+    "objectID": "humpback-whales.html#explore-the-map",
+    "href": "humpback-whales.html#explore-the-map",
+    "title": "Humpback Whale Migration",
     "section": "Explore the Map",
     "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map."
   },
   {
-    "objectID": "southern-right-whales.html#daily-distance",
-    "href": "southern-right-whales.html#daily-distance",
-    "title": "Southern Right Whales",
-    "section": "Daily Distance",
-    "text": "Daily Distance\nThe distance could be measured for only 2 whales. The means were 40 km and 45 km each day."
+    "objectID": "humpback-whales.html#results",
+    "href": "humpback-whales.html#results",
+    "title": "Humpback Whale Migration",
+    "section": "Results",
+    "text": "Results\n\n\n\n\n\n\n\n\n\nMean of 11 whales\nFeeding area\nMigration area, main result\nMigration area, sensitivity check\n\n\n\n\nDistance each day\n41 km\n86 km\n116 km\n\n\nMove persistence (0 to 1)\n0.86\n0.96\n0.98\n\n\nStraightness (0 to 1)\n0.79\n0.91\n0.98\n\n\n\nStraightness compares the direct distance over 3 days with the length of the path.\nThe comparison page shows the humpback whales next to the blue whales."
   },
   {
-    "objectID": "southern-right-whales.html#limits",
-    "href": "southern-right-whales.html#limits",
-    "title": "Southern Right Whales",
+    "objectID": "humpback-whales.html#limits",
+    "href": "humpback-whales.html#limits",
+    "title": "Humpback Whale Migration",
     "section": "Limits",
-    "text": "Limits\n\n6 southern right whales are a small sample size.\nThe tracks have gaps. The path in a gap is not known.\nThese whales have several possible feeding places, from southwest Australia to the Antarctic. For this reason, no feeding area was set, and the whales are not part of the comparison of feeding and migration."
+    "text": "Limits\n\n11 humpback whales are a small sample size, and 8 of them were tagged off Eden in southeast Australia in 2008.\nThe tags provide locations only. They do not measure feeding.\nThe analysis was repeated in eight ways, with other areas, other months, all locations and other versions of the model. The trend was the same each time. One test had only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.\nThe size of the change in move persistence depends on the version of the model."
   },
   {
-    "objectID": "southern-right-whales.html#data-and-methods",
-    "href": "southern-right-whales.html#data-and-methods",
-    "title": "Southern Right Whales",
+    "objectID": "humpback-whales.html#data-and-methods",
+    "href": "humpback-whales.html#data-and-methods",
+    "title": "Humpback Whale Migration",
     "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use (CC BY 4.0). The data was cleaned before the maps were made.\n\nMethods: southern right whale data\nAndrews-Goff V, Double M, McKay A, Bailleul F (2019). Australian Antarctic Data Centre. https://doi.org/10.26179/5d37c13fe2ff4\nLand on the map: Natural Earth"
+    "text": "Data and Methods\nThe data is free to use (CC0). The data was cleaned before the analysis. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the results.\n\nMethods: data and areas and full result\nFeeding places and months: Andrews-Goff et al. (2018), https://doi.org/10.1038/s41598-018-30748-4\nData: Andrews-Goff V, Gales N, Childerhouse S, Laverick S, Polanowski A, Double M (2023). Movebank Data Repository. https://doi.org/10.5441/001/1.294\nLand on the map: Natural Earth"
   },
   {
-    "objectID": "fin-whales.html",
-    "href": "fin-whales.html",
-    "title": "Fin Whales",
+    "objectID": "sperm-whales.html",
+    "href": "sperm-whales.html",
+    "title": "Sperm Whales",
     "section": "",
-    "text": "Satellite tags show the tracks of 13 fin whales in the Gulf of California and off California. During the tracking, all of them stayed within 700 km of the place where their track started.\nScroll down to follow the whales, or go to the interactive map."
+    "text": "Satellite tags show the tracks of 43 sperm whales in the Gulf of California and the Gulf of Mexico. During the tracking, all of them stayed within 250 km of the place where their track started.\nScroll down to follow the whales, or go to the interactive map."
   },
   {
-    "objectID": "fin-whales.html#explore-the-map",
-    "href": "fin-whales.html#explore-the-map",
-    "title": "Fin Whales",
+    "objectID": "sperm-whales.html#explore-the-map",
+    "href": "sperm-whales.html#explore-the-map",
+    "title": "Sperm Whales",
     "section": "Explore the Map",
     "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map."
   },
   {
-    "objectID": "fin-whales.html#daily-distance",
-    "href": "fin-whales.html#daily-distance",
-    "title": "Fin Whales",
-    "section": "Daily Distance",
-    "text": "Daily Distance\nThe distance could be measured for only 6 whales:\n\n\n\nPlace\nWhales\nMean distance each day\n\n\n\n\nGulf of California\n2\n30 km\n\n\nCalifornia\n4\n69 km\n\n\n\nThe sample size is too small for a comparison of the two places. The years and the tags were also different."
+    "objectID": "sperm-whales.html#distance-measurement",
+    "href": "sperm-whales.html#distance-measurement",
+    "title": "Sperm Whales",
+    "section": "Distance Measurement",
+    "text": "Distance Measurement\nThe distance is the straight line between two locations that are about one day apart. The true path is longer, because whales turn and dive. The other 21 whales had fewer than 5 days with enough locations."
   },
   {
-    "objectID": "fin-whales.html#limits",
-    "href": "fin-whales.html#limits",
-    "title": "Fin Whales",
+    "objectID": "sperm-whales.html#limits",
+    "href": "sperm-whales.html#limits",
+    "title": "Sperm Whales",
     "section": "Limits",
-    "text": "Limits\n\n13 fin whales are a small sample size.\nThe tags in the Gulf of California provided few locations.\nThe tracks off California are short and show only the summer.\nFin whales are not part of the comparison of feeding and migration, because no separate migration area was set for these whales."
+    "text": "Limits\n\nThe tracks are short. Half of them are shorter than 10 days, and the longest is 49 days. They do not show the movement of a full year.\nSatellite locations can be inaccurate by kilometers.\nSperm whales are not part of the comparison of feeding and migration, because no separate migration area was set for these whales."
   },
   {
-    "objectID": "fin-whales.html#data-and-methods",
-    "href": "fin-whales.html#data-and-methods",
-    "title": "Fin Whales",
+    "objectID": "sperm-whales.html#data-and-methods",
+    "href": "sperm-whales.html#data-and-methods",
+    "title": "Sperm Whales",
     "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use (CC0). The data was cleaned before the maps were made.\n\nMethods: fin whale data and comparison with a published study\nMate BR, Palacios DM, Follett T (2019), Gulf of California. Movebank Data Repository. https://doi.org/10.5441/001/1.65h5s5p2\nIrvine LM, Palacios DM, Lagerquist BA, Mate BR, Follett TM (2019), California, GPS. Movebank Data Repository. https://doi.org/10.5441/001/1.47h576f2\nIrvine LM, Follett TM, Winsor MH, Mate BR, Palacios DM (2020), California, Argos. Movebank Data Repository. https://doi.org/10.5441/001/1.98f5r6d0\nLand on the maps: Natural Earth"
+    "text": "Data and Methods\nThe data is free to use. The data was cleaned before the maps were made. The sperm whale data page explains this step.\n\nIrvine LM, Mate BR, Palacios DM, Follett TM (2019), Gulf of California. Movebank Data Repository. https://doi.org/10.5441/001/1.rj857167\nIrvine LM, Winsor MH, Mate BR, Follett TM, Palacios DM (2020), Gulf of Mexico, GPS. Movebank Data Repository. https://doi.org/10.5441/001/1.44cb3946\nIrvine LM, Winsor MH, Follett TM, Mate BR, Palacios DM (2020), Gulf of Mexico, Argos. Movebank Data Repository. https://doi.org/10.5441/001/1.tj291471\nLand on the maps: Natural Earth"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Whale Movement",
+    "section": "",
+    "text": "This website shows the movement of 289 whales from 12 open satellite tracking datasets. The whales are blue, humpback, fin, sperm and southern right whales.\nThe map shows all 289 whales. Check the Compare species tab for the main result, or select one species in the menu."
+  },
+  {
+    "objectID": "index.html#study-focus",
+    "href": "index.html#study-focus",
+    "title": "Whale Movement",
+    "section": "Study Focus",
+    "text": "Study Focus\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nBoth species swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales. The comparison page shows the result.\nThe other pages show each species: blue whales, humpback whales, fin whales, pygmy blue whales, southern right whales and sperm whales."
+  },
+  {
+    "objectID": "index.html#limits",
+    "href": "index.html#limits",
+    "title": "Whale Movement",
+    "section": "Limits",
+    "text": "Limits\n\nSatellite locations can be inaccurate by kilometers.\nHalf of the tracks are shorter than 32 days, so the map does not show a full year for most whales."
+  },
+  {
+    "objectID": "index.html#data-and-code",
+    "href": "index.html#data-and-code",
+    "title": "Whale Movement",
+    "section": "Data and Code",
+    "text": "Data and Code\nThe data is free to use. The data was cleaned before the map was made. The cleaning steps are described on GitHub, and the code is public.\nThe comparison page names the authors, links and licenses of all 12 datasets."
+  },
+  {
+    "objectID": "blue-whales.html",
+    "href": "blue-whales.html",
+    "title": "Blue Whale Migration",
+    "section": "",
+    "text": "Blue whales swim straighter and farther each day when they migrate south from California. The movement of 24 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales, or go to the interactive map."
+  },
+  {
+    "objectID": "blue-whales.html#explore-the-map",
+    "href": "blue-whales.html#explore-the-map",
+    "title": "Blue Whale Migration",
+    "section": "Explore the Map",
+    "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map."
+  },
+  {
+    "objectID": "blue-whales.html#reliability",
+    "href": "blue-whales.html#reliability",
+    "title": "Blue Whale Migration",
+    "section": "Reliability",
+    "text": "Reliability\n\nThe analysis was repeated in eight ways. Two tests changed the minimum number of locations to 10 and 30. Two tests used other versions of the movement model. Two tests moved the limits of the areas 5 degrees to the north and to the south. Two tests moved the months 1 month earlier and later.\nThe trend was the same each time. Move persistence increased in all eight tests, and all values in the 95% confidence intervals are increases. The mean distance also increased in all eight tests. In three of them, a decrease is also possible, because these tests had only 10 to 13 whales.\nThe true difference is probably larger. In a test with simulated whales, the method measured only about 10% of the true difference. The size also depends on the version of the model.\nIt agrees with five published studies. Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the comparison."
+  },
+  {
+    "objectID": "blue-whales.html#limits",
+    "href": "blue-whales.html#limits",
+    "title": "Blue Whale Migration",
+    "section": "Limits",
+    "text": "Limits\n\nThe tags provide locations only. They do not measure feeding.\nOnly parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared.\nMost of the whales were tagged off California, so the result can be different for other blue whales."
+  },
+  {
+    "objectID": "blue-whales.html#humpback-whales",
+    "href": "blue-whales.html#humpback-whales",
+    "title": "Blue Whale Migration",
+    "section": "Humpback Whales",
+    "text": "Humpback Whales\nThe same comparison was done with 11 humpback whales. They also swim straighter and farther each day when they migrate. See the comparison of the species."
+  },
+  {
+    "objectID": "blue-whales.html#data-and-methods",
+    "href": "blue-whales.html#data-and-methods",
+    "title": "Blue Whale Migration",
+    "section": "Data and Methods",
+    "text": "Data and Methods\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
   },
   {
     "objectID": "species.html",
@@ -126,178 +301,73 @@
     "text": "Data and Methods\n\nResults: blue whales, humpback whales, pygmy blue whales and fin whales\nMethod: choice of the model\n\nThe data is free to use. The Movebank datasets have a CC0 license, and the Australian Antarctic Data Centre datasets have a CC BY 4.0 license. The tracks were cleaned before use.\n\nBlue, west coast of North America: Mate et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nBlue and fin, California: Irvine et al. (2019, 2020), Movebank Data Repository. https://doi.org/10.5441/001/1.47h576f2 and https://doi.org/10.5441/001/1.98f5r6d0\nFin, Gulf of California: Mate et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.65h5s5p2\nBlue, Antarctic: Andrews-Goff et al. (2022), Movebank Data Repository. https://doi.org/10.5441/001/1.vr276ns3\nHumpback, east Australia: Andrews-Goff et al. (2023), Movebank Data Repository. https://doi.org/10.5441/001/1.294\nPygmy blue: Andrews-Goff et al. (2018, 2020), Australian Antarctic Data Centre. https://doi.org/10.4225/15/5af3cbf350bf0 and https://doi.org/10.26179/5e671120e52b4\nSouthern right: Andrews-Goff et al. (2019), Australian Antarctic Data Centre. https://doi.org/10.26179/5d37c13fe2ff4\nSperm, Gulf of California: Irvine et al. (2019), Movebank Data Repository. https://doi.org/10.5441/001/1.rj857167\nSperm, Gulf of Mexico: Irvine et al. (2020), Movebank Data Repository. https://doi.org/10.5441/001/1.44cb3946 and https://doi.org/10.5441/001/1.tj291471\nLand on the maps: Natural Earth"
   },
   {
-    "objectID": "blue-whales.html",
-    "href": "blue-whales.html",
-    "title": "Blue Whale Migration",
+    "objectID": "fin-whales.html",
+    "href": "fin-whales.html",
+    "title": "Fin Whales",
     "section": "",
-    "text": "Blue whales swim straighter and farther each day when they migrate south from California. The movement of 24 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales, or go to the interactive map."
+    "text": "Satellite tags show the tracks of 13 fin whales in the Gulf of California and off California. During the tracking, all of them stayed within 700 km of the place where their track started.\nScroll down to follow the whales, or go to the interactive map."
   },
   {
-    "objectID": "blue-whales.html#explore-the-map",
-    "href": "blue-whales.html#explore-the-map",
-    "title": "Blue Whale Migration",
+    "objectID": "fin-whales.html#explore-the-map",
+    "href": "fin-whales.html#explore-the-map",
+    "title": "Fin Whales",
     "section": "Explore the Map",
     "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map."
   },
   {
-    "objectID": "blue-whales.html#reliability",
-    "href": "blue-whales.html#reliability",
-    "title": "Blue Whale Migration",
-    "section": "Reliability",
-    "text": "Reliability\n\nThe analysis was repeated in eight ways. Two tests changed the minimum number of locations to 10 and 30. Two tests used other versions of the movement model. Two tests moved the limits of the areas 5 degrees to the north and to the south. Two tests moved the months 1 month earlier and later.\nThe trend was the same each time. Move persistence increased in all eight tests, and all values in the 95% confidence intervals are increases. The mean distance also increased in all eight tests. In three of them, a decrease is also possible, because these tests had only 10 to 13 whales.\nThe true difference is probably larger. In a test with simulated whales, the method measured only about 10% of the true difference. The size also depends on the version of the model.\nIt agrees with five published studies. Three of them used many of the same whale tracks. The other two tracked different blue whales near Australia. See the comparison."
+    "objectID": "fin-whales.html#daily-distance",
+    "href": "fin-whales.html#daily-distance",
+    "title": "Fin Whales",
+    "section": "Daily Distance",
+    "text": "Daily Distance\nThe distance could be measured for only 6 whales:\n\n\n\nPlace\nWhales\nMean distance each day\n\n\n\n\nGulf of California\n2\n30 km\n\n\nCalifornia\n4\n69 km\n\n\n\nThe sample size is too small for a comparison of the two places. The years and the tags were also different."
   },
   {
-    "objectID": "blue-whales.html#limits",
-    "href": "blue-whales.html#limits",
-    "title": "Blue Whale Migration",
+    "objectID": "fin-whales.html#limits",
+    "href": "fin-whales.html#limits",
+    "title": "Fin Whales",
     "section": "Limits",
-    "text": "Limits\n\nThe tags provide locations only. They do not measure feeding.\nOnly parts of tracks with at least 20 locations were used. Only whales with at least 5 days in each area were compared.\nMost of the whales were tagged off California, so the result can be different for other blue whales."
+    "text": "Limits\n\n13 fin whales are a small sample size.\nThe tags in the Gulf of California provided few locations.\nThe tracks off California are short and show only the summer.\nFin whales are not part of the comparison of feeding and migration, because no separate migration area was set for these whales."
   },
   {
-    "objectID": "blue-whales.html#humpback-whales",
-    "href": "blue-whales.html#humpback-whales",
-    "title": "Blue Whale Migration",
-    "section": "Humpback Whales",
-    "text": "Humpback Whales\nThe same comparison was done with 11 humpback whales. They also swim straighter and farther each day when they migrate. See the comparison of the species."
-  },
-  {
-    "objectID": "blue-whales.html#data-and-methods",
-    "href": "blue-whales.html#data-and-methods",
-    "title": "Blue Whale Migration",
+    "objectID": "fin-whales.html#data-and-methods",
+    "href": "fin-whales.html#data-and-methods",
+    "title": "Fin Whales",
     "section": "Data and Methods",
-    "text": "Data and Methods\n\nMethods: read the full result, the area rule and the choice of the model.\nFeeding area and months: Irvine et al. (2014), https://doi.org/10.1371/journal.pone.0102959\nData: Mate BR, Palacios DM, Irvine LM, Bailey H, Follett TM (2019) Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks. Movebank Data Repository. https://doi.org/10.5441/001/1.5ph88fk2\nLand on the maps: Natural Earth"
+    "text": "Data and Methods\nThe data is free to use (CC0). The data was cleaned before the maps were made.\n\nMethods: fin whale data and comparison with a published study\nMate BR, Palacios DM, Follett T (2019), Gulf of California. Movebank Data Repository. https://doi.org/10.5441/001/1.65h5s5p2\nIrvine LM, Palacios DM, Lagerquist BA, Mate BR, Follett TM (2019), California, GPS. Movebank Data Repository. https://doi.org/10.5441/001/1.47h576f2\nIrvine LM, Follett TM, Winsor MH, Mate BR, Palacios DM (2020), California, Argos. Movebank Data Repository. https://doi.org/10.5441/001/1.98f5r6d0\nLand on the maps: Natural Earth"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Whale Movement",
+    "objectID": "southern-right-whales.html",
+    "href": "southern-right-whales.html",
+    "title": "Southern Right Whales",
     "section": "",
-    "text": "This website shows the movement of 289 whales from 12 open satellite tracking datasets. The whales are blue, humpback, fin, sperm and southern right whales.\nThe map shows all 289 whales. Check the Compare species tab for the main result, or select one species in the menu."
+    "text": "Satellite tags show the tracks of 6 southern right whales. The whales left the coast in different directions, and one went as far as 3,950 km from its first location.\nScroll down to follow the whales, or go to the interactive map."
   },
   {
-    "objectID": "index.html#study-focus",
-    "href": "index.html#study-focus",
-    "title": "Whale Movement",
-    "section": "Study Focus",
-    "text": "Study Focus\nHow much do blue and humpback whales change their movement between migration and feeding areas?\nBoth species swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales. The comparison page shows the result.\nThe other pages show each species: blue whales, humpback whales, fin whales, pygmy blue whales, southern right whales and sperm whales."
-  },
-  {
-    "objectID": "index.html#limits",
-    "href": "index.html#limits",
-    "title": "Whale Movement",
-    "section": "Limits",
-    "text": "Limits\n\nSatellite locations can be inaccurate by kilometers.\nHalf of the tracks are shorter than 32 days, so the map does not show a full year for most whales."
-  },
-  {
-    "objectID": "index.html#data-and-code",
-    "href": "index.html#data-and-code",
-    "title": "Whale Movement",
-    "section": "Data and Code",
-    "text": "Data and Code\nThe data is free to use. The data was cleaned before the map was made. The cleaning steps are described on GitHub, and the code is public.\nThe comparison page names the authors, links and licenses of all 12 datasets."
-  },
-  {
-    "objectID": "sperm-whales.html",
-    "href": "sperm-whales.html",
-    "title": "Sperm Whales",
-    "section": "",
-    "text": "Satellite tags show the tracks of 43 sperm whales in the Gulf of California and the Gulf of Mexico. During the tracking, all of them stayed within 250 km of the place where their track started.\nScroll down to follow the whales, or go to the interactive map."
-  },
-  {
-    "objectID": "sperm-whales.html#explore-the-map",
-    "href": "sperm-whales.html#explore-the-map",
-    "title": "Sperm Whales",
+    "objectID": "southern-right-whales.html#explore-the-map",
+    "href": "southern-right-whales.html#explore-the-map",
+    "title": "Southern Right Whales",
     "section": "Explore the Map",
     "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map."
   },
   {
-    "objectID": "sperm-whales.html#distance-measurement",
-    "href": "sperm-whales.html#distance-measurement",
-    "title": "Sperm Whales",
-    "section": "Distance Measurement",
-    "text": "Distance Measurement\nThe distance is the straight line between two locations that are about one day apart. The true path is longer, because whales turn and dive. The other 21 whales had fewer than 5 days with enough locations."
+    "objectID": "southern-right-whales.html#daily-distance",
+    "href": "southern-right-whales.html#daily-distance",
+    "title": "Southern Right Whales",
+    "section": "Daily Distance",
+    "text": "Daily Distance\nThe distance could be measured for only 2 whales. The means were 40 km and 45 km each day."
   },
   {
-    "objectID": "sperm-whales.html#limits",
-    "href": "sperm-whales.html#limits",
-    "title": "Sperm Whales",
+    "objectID": "southern-right-whales.html#limits",
+    "href": "southern-right-whales.html#limits",
+    "title": "Southern Right Whales",
     "section": "Limits",
-    "text": "Limits\n\nThe tracks are short. Half of them are shorter than 10 days, and the longest is 49 days. They do not show the movement of a full year.\nSatellite locations can be inaccurate by kilometers.\nSperm whales are not part of the comparison of feeding and migration, because no separate migration area was set for these whales."
+    "text": "Limits\n\n6 southern right whales are a small sample size.\nThe tracks have gaps. The path in a gap is not known.\nThese whales have several possible feeding places, from southwest Australia to the Antarctic. For this reason, no feeding area was set, and the whales are not part of the comparison of feeding and migration."
   },
   {
-    "objectID": "sperm-whales.html#data-and-methods",
-    "href": "sperm-whales.html#data-and-methods",
-    "title": "Sperm Whales",
+    "objectID": "southern-right-whales.html#data-and-methods",
+    "href": "southern-right-whales.html#data-and-methods",
+    "title": "Southern Right Whales",
     "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use. The data was cleaned before the maps were made. The sperm whale data page explains this step.\n\nIrvine LM, Mate BR, Palacios DM, Follett TM (2019), Gulf of California. Movebank Data Repository. https://doi.org/10.5441/001/1.rj857167\nIrvine LM, Winsor MH, Mate BR, Follett TM, Palacios DM (2020), Gulf of Mexico, GPS. Movebank Data Repository. https://doi.org/10.5441/001/1.44cb3946\nIrvine LM, Winsor MH, Follett TM, Mate BR, Palacios DM (2020), Gulf of Mexico, Argos. Movebank Data Repository. https://doi.org/10.5441/001/1.tj291471\nLand on the maps: Natural Earth"
-  },
-  {
-    "objectID": "humpback-whales.html",
-    "href": "humpback-whales.html",
-    "title": "Humpback Whale Migration",
-    "section": "",
-    "text": "Humpback whales swim straighter and farther each day when they migrate from east Australia to the Antarctic. The movement of 11 whales was compared between their feeding area and their migration area.\nScroll down to follow the whales, or go to the interactive map."
-  },
-  {
-    "objectID": "humpback-whales.html#explore-the-map",
-    "href": "humpback-whales.html#explore-the-map",
-    "title": "Humpback Whale Migration",
-    "section": "Explore the Map",
-    "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map."
-  },
-  {
-    "objectID": "humpback-whales.html#results",
-    "href": "humpback-whales.html#results",
-    "title": "Humpback Whale Migration",
-    "section": "Results",
-    "text": "Results\n\n\n\n\n\n\n\n\n\nMean of 11 whales\nFeeding area\nMigration area, main result\nMigration area, sensitivity check\n\n\n\n\nDistance each day\n41 km\n86 km\n116 km\n\n\nMove persistence (0 to 1)\n0.86\n0.96\n0.98\n\n\nStraightness (0 to 1)\n0.79\n0.91\n0.98\n\n\n\nStraightness compares the direct distance over 3 days with the length of the path.\nThe comparison page shows the humpback whales next to the blue whales."
-  },
-  {
-    "objectID": "humpback-whales.html#limits",
-    "href": "humpback-whales.html#limits",
-    "title": "Humpback Whale Migration",
-    "section": "Limits",
-    "text": "Limits\n\n11 humpback whales are a small sample size, and 8 of them were tagged off Eden in southeast Australia in 2008.\nThe tags provide locations only. They do not measure feeding.\nThe analysis was repeated in eight ways, with other areas, other months, all locations and other versions of the model. The trend was the same each time. One test had only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.\nThe size of the change in move persistence depends on the version of the model."
-  },
-  {
-    "objectID": "humpback-whales.html#data-and-methods",
-    "href": "humpback-whales.html#data-and-methods",
-    "title": "Humpback Whale Migration",
-    "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use (CC0). The data was cleaned before the analysis. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the results.\n\nMethods: data and areas and full result\nFeeding places and months: Andrews-Goff et al. (2018), https://doi.org/10.1038/s41598-018-30748-4\nData: Andrews-Goff V, Gales N, Childerhouse S, Laverick S, Polanowski A, Double M (2023). Movebank Data Repository. https://doi.org/10.5441/001/1.294\nLand on the map: Natural Earth"
-  },
-  {
-    "objectID": "pygmy-blue-whales.html",
-    "href": "pygmy-blue-whales.html",
-    "title": "Pygmy Blue Whales",
-    "section": "",
-    "text": "Pygmy blue whales are a smaller type of blue whale. Satellite tags show the tracks of 24 of them. Some swam from Australia to Indonesia.\nScroll down to follow the whales, or go to the interactive map."
-  },
-  {
-    "objectID": "pygmy-blue-whales.html#explore-the-map",
-    "href": "pygmy-blue-whales.html#explore-the-map",
-    "title": "Pygmy Blue Whales",
-    "section": "Explore the Map",
-    "text": "Explore the Map\nZoom with the + and - buttons, and select a whale to see its track. On a phone, use two fingers to move the map. The numbers of the whales are the same as in the charts."
-  },
-  {
-    "objectID": "pygmy-blue-whales.html#distance-measurement",
-    "href": "pygmy-blue-whales.html#distance-measurement",
-    "title": "Pygmy Blue Whales",
-    "section": "Distance Measurement",
-    "text": "Distance Measurement\nThe distance for each day is the straight line between two locations that are about one day apart. The true path is longer. For the 4 whales in the comparison, the distance comes from the path that the model estimated."
-  },
-  {
-    "objectID": "pygmy-blue-whales.html#limits",
-    "href": "pygmy-blue-whales.html#limits",
-    "title": "Pygmy Blue Whales",
-    "section": "Limits",
-    "text": "Limits\n\n4 whales are a small sample size for the comparison of feeding and migration.\nWhale 9 also had enough days in both areas. It is not included, because it had only 28 locations after the selection and the model did not give a usable result.\nMost tags stopped before the whales left the feeding area.\nOne of the 4 whales stayed near 30°S and probably did not start its migration.\nSome locations are inaccurate. One location is far inside Australia.\nThe tags provide locations only. They do not measure feeding."
-  },
-  {
-    "objectID": "pygmy-blue-whales.html#data-and-methods",
-    "href": "pygmy-blue-whales.html#data-and-methods",
-    "title": "Pygmy Blue Whales",
-    "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use (CC BY 4.0). The data was cleaned before the maps were made. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the comparison of the areas.\n\nMethods: data and areas and full result\nFeeding places and months: Double et al. (2014), https://doi.org/10.1371/journal.pone.0093578, and Möller et al. (2020), https://doi.org/10.1038/s41598-020-78143-2\nAndrews-Goff V, Double M, Gales N (2018), west Australia. Australian Antarctic Data Centre. https://doi.org/10.4225/15/5af3cbf350bf0\nAndrews-Goff V, Double M, Moller L, Attard C, Bilgmann K, Jonsen I, Paton D (2020), south Australia. Australian Antarctic Data Centre. https://doi.org/10.26179/5e671120e52b4\nLand on the map: Natural Earth"
+    "text": "Data and Methods\nThe data is free to use (CC BY 4.0). The data was cleaned before the maps were made.\n\nMethods: southern right whale data\nAndrews-Goff V, Double M, McKay A, Bailleul F (2019). Australian Antarctic Data Centre. https://doi.org/10.26179/5d37c13fe2ff4\nLand on the map: Natural Earth"
   }
 ]
