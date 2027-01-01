@@ -165,10 +165,10 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-section-background-color: #113c65;
---cr-narrative-text-color-overlay: #eef5fa;
---cr-narrative-background-color-overlay: #113c65f2;
+          --cr-narrative-background-color-overlay: #113c65f2;
 --cr-narrative-border-radius: 6px;
+--cr-section-background-color: #113c65;
+--cr-narrative-text-color-overlay: #eef5fa;
         }
       </style>
     
@@ -230,7 +230,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-distance">
 <div class="narrative">
-<p>The increase was larger for the humpback whales. The 95% confidence interval of the difference between the species is 4 to 51 km.</p>
+<p>The increase was larger for the humpback whales. The 95% confidence interval of the difference between the species is 4 to 51 km. The difference is less certain when both species have the <a href="#selection-of-locations">same selection of locations</a>. The interval is then -2 to 48 km.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-persistence">
@@ -240,7 +240,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-persistence">
 <div class="narrative">
-<p>The mean change was larger for humpback whales, but the number of whales is small and the whales differ from each other. The 95% confidence interval of the difference is -0.03 to 0.10. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. Both are possible, so the difference is not clear.</p>
+<p>The mean change was larger for humpback whales, but the number of whales is small and the whales differ from each other. The 95% confidence interval of the difference is -0.03 to 0.10. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. Both are possible, so the difference is not clear. It also depends on the <a href="#selection-of-locations">selection of locations</a>.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-straightness">
@@ -326,6 +326,47 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p>The last column is the humpback whales minus the blue whales. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. For move persistence and straightness, the interval has negative and positive values, so either species can have the larger change.</p>
+</section>
+<section id="selection-of-locations" class="level2">
+<h2 class="anchored" data-anchor-id="selection-of-locations">Selection of Locations</h2>
+<p><strong>The two species use different selections of locations.</strong> For the blue whales, all locations were used. For the humpback whales, only the best location in each period of 16 hours was used, because their tags sent many more locations. With these selections, both species have about 1.5 locations each day.</p>
+<p>The comparison was repeated with one location in each period of 16 hours for both species. This test had 19 blue whales and 11 humpback whales.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Humpback whales minus blue whales</th>
+<th style="text-align: right;">Main result</th>
+<th style="text-align: right;">Same selection for both species</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Distance each day</td>
+<td style="text-align: right;">28 km (4 to 51)</td>
+<td style="text-align: right;">23 km (-2 to 48)</td>
+</tr>
+<tr class="even">
+<td>Move persistence</td>
+<td style="text-align: right;">0.03 (-0.03 to 0.10)</td>
+<td style="text-align: right;">0.08 (0.03 to 0.13)</td>
+</tr>
+<tr class="odd">
+<td>Straightness</td>
+<td style="text-align: right;">0.03 (-0.08 to 0.13)</td>
+<td style="text-align: right;">0.02 (-0.09 to 0.13)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Distance:</strong> the difference is less certain. The new interval has some negative values, so a larger change in blue whales is also possible.</li>
+<li><strong>Move persistence:</strong> the comparison depends on the selection of locations. With the same selection, all values in the interval are positive, so the change is larger in humpback whales.</li>
+<li><strong>Straightness:</strong> the result is similar. Either species can have the larger change.</li>
+</ul>
 </section>
 <section id="confounding-factors" class="level2">
 <h2 class="anchored" data-anchor-id="confounding-factors">Confounding Factors</h2>
