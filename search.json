@@ -88,7 +88,7 @@
     "href": "species.html#results",
     "title": "Species Comparison",
     "section": "Results",
-    "text": "Results\nEach whale was compared with itself: the value in the migration area minus the value in the feeding area. The changes were calculated before the numbers were rounded.\n\n\n\n\n\n\n\n\n\nMean change\nBlue whales\nHumpback whales\nDifference (95% confidence interval)\n\n\n\n\nDistance each day\n+17 km\n+44 km\n26 km (3 to 50)\n\n\nMove persistence\n+0.07\n+0.14\n0.07 (-0.05 to 0.20)\n\n\nStraightness\n+0.10\n+0.16\n0.07 (-0.05 to 0.18)\n\n\n\nThe last column is the humpback whales minus the blue whales. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. For move persistence and straightness, the interval has negative and positive values, so either species can have the larger change."
+    "text": "Results\nEach whale was compared with itself: the value in the migration area minus the value in the feeding area. The changes were calculated before the numbers were rounded.\n\n\n\n\n\n\n\n\n\nMean change\nBlue whales\nHumpback whales\nDifference (95% confidence interval)\n\n\n\n\nDistance each day\n+17 km\n+45 km\n28 km (4 to 51)\n\n\nMove persistence\n+0.07\n+0.11\n0.03 (-0.03 to 0.10)\n\n\nStraightness\n+0.10\n+0.13\n0.03 (-0.08 to 0.13)\n\n\n\nThe last column is the humpback whales minus the blue whales. A negative value indicates a larger change in blue whales, and a positive value indicates a larger change in humpback whales. For move persistence and straightness, the interval has negative and positive values, so either species can have the larger change."
   },
   {
     "objectID": "species.html#confounding-factors",
@@ -249,21 +249,21 @@
     "href": "humpback-whales.html#results",
     "title": "Humpback Whale Migration",
     "section": "Results",
-    "text": "Results\n\n\n\n\n\n\n\n\n\nMean of 11 whales\nFeeding area\nMigration area, main result\nMigration area, sensitivity check\n\n\n\n\nDistance each day\n44 km\n87 km\n117 km\n\n\nMove persistence (0 to 1)\n0.78\n0.92\n0.96\n\n\nStraightness (0 to 1)\n0.73\n0.89\n0.97\n\n\n\nStraightness compares the direct distance over 3 days with the length of the path.\nThe comparison page shows the humpback whales next to the blue whales."
+    "text": "Results\n\n\n\n\n\n\n\n\n\nMean of 11 whales\nFeeding area\nMigration area, main result\nMigration area, sensitivity check\n\n\n\n\nDistance each day\n41 km\n86 km\n116 km\n\n\nMove persistence (0 to 1)\n0.86\n0.96\n0.98\n\n\nStraightness (0 to 1)\n0.79\n0.91\n0.98\n\n\n\nStraightness compares the direct distance over 3 days with the length of the path.\nThe comparison page shows the humpback whales next to the blue whales."
   },
   {
     "objectID": "humpback-whales.html#limits",
     "href": "humpback-whales.html#limits",
     "title": "Humpback Whale Migration",
     "section": "Limits",
-    "text": "Limits\n\n11 humpback whales are a small sample size, and 8 of them were tagged off Eden in southeast Australia in 2008.\nThe tags provide locations only. They do not measure feeding.\nThe analysis was repeated in eight ways, with other areas, other months, fewer locations and other versions of the model. The trend was the same each time. One test had only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.\nThe size of the change in move persistence depends on the version of the model."
+    "text": "Limits\n\n11 humpback whales are a small sample size, and 8 of them were tagged off Eden in southeast Australia in 2008.\nThe tags provide locations only. They do not measure feeding.\nThe analysis was repeated in eight ways, with other areas, other months, all locations and other versions of the model. The trend was the same each time. One test had only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.\nThe size of the change in move persistence depends on the version of the model."
   },
   {
     "objectID": "humpback-whales.html#data-and-methods",
     "href": "humpback-whales.html#data-and-methods",
     "title": "Humpback Whale Migration",
     "section": "Data and Methods",
-    "text": "Data and Methods\nThe data is free to use (CC0). The data was cleaned before the analysis.\n\nMethods: data and areas and full result\nFeeding places and months: Andrews-Goff et al. (2018), https://doi.org/10.1038/s41598-018-30748-4\nData: Andrews-Goff V, Gales N, Childerhouse S, Laverick S, Polanowski A, Double M (2023). Movebank Data Repository. https://doi.org/10.5441/001/1.294\nLand on the map: Natural Earth"
+    "text": "Data and Methods\nThe data is free to use (CC0). The data was cleaned before the analysis. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the results.\n\nMethods: data and areas and full result\nFeeding places and months: Andrews-Goff et al. (2018), https://doi.org/10.1038/s41598-018-30748-4\nData: Andrews-Goff V, Gales N, Childerhouse S, Laverick S, Polanowski A, Double M (2023). Movebank Data Repository. https://doi.org/10.5441/001/1.294\nLand on the map: Natural Earth"
   },
   {
     "objectID": "pygmy-blue-whales.html",

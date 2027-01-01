@@ -161,8 +161,8 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-border-radius: 6px;
---cr-narrative-background-color-overlay: #113c65f2;
+          --cr-narrative-background-color-overlay: #113c65f2;
+--cr-narrative-border-radius: 6px;
 --cr-narrative-text-color-overlay: #eef5fa;
 --cr-section-background-color: #113c65;
         }
@@ -216,12 +216,12 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-distance">
 <div class="narrative">
-<p><strong>Distance.</strong> 11 whales had at least 5 days in both areas. Each thin line is one whale. The thick line is the mean. The distance increased from <strong>44 to 87 km</strong> each day. It increased for 10 of the 11 whales.</p>
+<p><strong>Distance.</strong> 11 whales had at least 5 days in both areas. Each thin line is one whale. The thick line is the mean. The distance increased from <strong>41 to 86 km</strong> each day. It increased for 10 of the 11 whales.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-persistence">
 <div class="narrative">
-<p><strong>Move persistence</strong> is a number from 0 to 1. A high number indicates that the whale swims straight. The mean increased from <strong>0.78 to 0.92</strong>. It increased for 9 of the 11 whales.</p>
+<p><strong>Move persistence</strong> is a number from 0 to 1. A high number indicates that the whale swims straight. The mean increased from <strong>0.86 to 0.96</strong>. It increased for all 11 whales, but the increase was very small for one of them.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-area">
@@ -231,7 +231,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-check">
 <div class="narrative">
-<p>In the sensitivity check, the change is larger. The distance increased to <strong>117 km</strong> each day and move persistence increased to <strong>0.96</strong>. Both increased for all 11 whales.</p>
+<p>In the sensitivity check, the change is larger. The distance increased to <strong>116 km</strong> each day and move persistence increased to <strong>0.98</strong>. Both increased for all 11 whales.</p>
 </div>
 </div>
 </div>
@@ -247,16 +247,16 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="website/story/humpback_feeding.png" class="img-fluid" alt="The same map with blue dots south of 60 degrees south, near the Antarctic. The other tracks are gray."></p>
 </div>
 <div id="cr-distance" class="sticky">
-<p><img src="website/story/humpback_distance.png" class="img-fluid" alt="Chart with one line for each of 11 whales. The mean distance increases from 44 km each day in the feeding area to 87 km in the migration area."></p>
+<p><img src="website/story/humpback_distance.png" class="img-fluid" alt="Chart with one line for each of 11 whales. The mean distance increases from 41 km each day in the feeding area to 86 km in the migration area."></p>
 </div>
 <div id="cr-persistence" class="sticky">
-<p><img src="website/story/humpback_persistence.png" class="img-fluid" alt="Chart with one line for each of 11 whales. The mean move persistence increases from 0.78 in the feeding area to 0.92 in the migration area."></p>
+<p><img src="website/story/humpback_persistence.png" class="img-fluid" alt="Chart with one line for each of 11 whales. The mean move persistence increases from 0.86 in the feeding area to 0.96 in the migration area."></p>
 </div>
 <div id="cr-area" class="sticky">
 <p><img src="website/story/humpback_check_area.png" class="img-fluid" alt="The same map with orange dots only from 45 to 60 degrees south."></p>
 </div>
 <div id="cr-check" class="sticky">
-<p><img src="website/story/humpback_check.png" class="img-fluid" alt="Two charts of the sensitivity check. The mean distance increases from 44 to 117 km each day. The mean move persistence increases from 0.78 to 0.96."></p>
+<p><img src="website/story/humpback_check.png" class="img-fluid" alt="Two charts of the sensitivity check. The mean distance increases from 41 to 116 km each day. The mean move persistence increases from 0.86 to 0.98."></p>
 </div>
 </div>
 </div>
@@ -287,21 +287,21 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Distance each day</td>
-<td style="text-align: right;">44 km</td>
-<td style="text-align: right;">87 km</td>
-<td style="text-align: right;">117 km</td>
+<td style="text-align: right;">41 km</td>
+<td style="text-align: right;">86 km</td>
+<td style="text-align: right;">116 km</td>
 </tr>
 <tr class="even">
 <td>Move persistence (0 to 1)</td>
-<td style="text-align: right;">0.78</td>
-<td style="text-align: right;">0.92</td>
+<td style="text-align: right;">0.86</td>
 <td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.98</td>
 </tr>
 <tr class="odd">
 <td>Straightness (0 to 1)</td>
-<td style="text-align: right;">0.73</td>
-<td style="text-align: right;">0.89</td>
-<td style="text-align: right;">0.97</td>
+<td style="text-align: right;">0.79</td>
+<td style="text-align: right;">0.91</td>
+<td style="text-align: right;">0.98</td>
 </tr>
 </tbody>
 </table>
@@ -313,13 +313,13 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>11 humpback whales are a small sample size, and 8 of them were tagged off Eden in southeast Australia in 2008.</li>
 <li>The tags provide locations only. They do not measure feeding.</li>
-<li>The analysis was repeated in eight ways, with other areas, other months, fewer locations and other versions of the model. The trend was the same each time. One test had only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.</li>
+<li>The analysis was repeated in eight ways, with other areas, other months, all locations and other versions of the model. The trend was the same each time. One test had only 4 whales. In this test, the mean increased, but the 95% confidence interval shows that a decrease is also possible.</li>
 <li>The size of the change in move persistence depends on the version of the model.</li>
 </ul>
 </section>
 <section id="data-and-methods" class="level2">
 <h2 class="anchored" data-anchor-id="data-and-methods">Data and Methods</h2>
-<p>The data is free to use (CC0). The data was cleaned before the analysis.</p>
+<p>The data is free to use (CC0). The data was cleaned before the analysis. The tags sent more locations each day in the feeding area than in the migration area. For this reason, only the best location in each period of 16 hours was used for the results.</p>
 <ul>
 <li><strong>Methods:</strong> <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_whales.md">data and areas</a> and <a href="https://github.com/K-bsub/whale-movement/blob/main/docs/humpback_result.md">full result</a></li>
 <li><strong>Feeding places and months:</strong> Andrews-Goff et al.&nbsp;(2018), <a href="https://doi.org/10.1038/s41598-018-30748-4" class="uri">https://doi.org/10.1038/s41598-018-30748-4</a></li>
