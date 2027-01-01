@@ -140,10 +140,21 @@ ul.task-list li input[type="checkbox"] {
   </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" href="./methods.html"> 
-<span class="menu-text">Methods</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-methods" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Methods</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-methods">    
+        <li>
+    <a class="dropdown-item" href="./methods.html">
+ <span class="dropdown-text">Steps of the analysis</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./movement-model.html">
+ <span class="dropdown-text">Movement model</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="https://github.com/K-bsub/whale-movement"> 
 <span class="menu-text">Code</span></a>
@@ -165,9 +176,9 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-background-color-overlay: #113c65f2;
+          --cr-narrative-text-color-overlay: #eef5fa;
 --cr-section-background-color: #113c65;
---cr-narrative-text-color-overlay: #eef5fa;
+--cr-narrative-background-color-overlay: #113c65f2;
 --cr-narrative-border-radius: 6px;
         }
       </style>

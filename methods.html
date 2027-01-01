@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-869ded15bd1d2b7d5bcaac95c0b7fbd3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d6d3d6c48fd1db8fe414230930937a45.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
 <script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
 <script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
@@ -140,10 +140,21 @@ ul.task-list li input[type="checkbox"] {
   </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link active" href="./methods.html" aria-current="page"> 
-<span class="menu-text">Methods</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-methods" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Methods</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-methods">    
+        <li>
+    <a class="dropdown-item" href="./methods.html">
+ <span class="dropdown-text">Steps of the analysis</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./movement-model.html">
+ <span class="dropdown-text">Movement model</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="https://github.com/K-bsub/whale-movement"> 
 <span class="menu-text">Code</span></a>
@@ -165,10 +176,10 @@ ul.task-list li input[type="checkbox"] {
       <!-- user-provided yaml closeread style options -->
       <style>
         :root {
-          --cr-narrative-background-color-overlay: #113c65f2;
---cr-narrative-text-color-overlay: #eef5fa;
---cr-narrative-border-radius: 6px;
+          --cr-narrative-border-radius: 6px;
 --cr-section-background-color: #113c65;
+--cr-narrative-background-color-overlay: #113c65f2;
+--cr-narrative-text-color-overlay: #eef5fa;
         }
       </style>
     
@@ -220,7 +231,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-model">
 <div class="narrative">
-<p><strong>Step 3: Movement model.</strong> The remaining locations still have errors, and the time between them is not regular. The model estimates one location for each 12 hours. It gives more weight to locations with a better quality class.</p>
+<p><strong>Step 3: Movement model.</strong> The remaining locations still have errors, and the time between them is not regular. The model estimates one location for each 12 hours. It gives more weight to locations with a better quality class. See the <a href="./movement-model.html">movement model</a>.</p>
 </div>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-persistence">
