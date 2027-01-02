@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-**Version 1.1.1, January 1, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html) and a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases). The possible next step is to add data from other research groups.
+**Version 1.1.1, January 1, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html), a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html) and a [More Results page](https://k-bsub.github.io/whale-movement/more-results.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases). The possible next step is to add data from other research groups.
 
 ## Run the Code
 
@@ -74,6 +74,7 @@ source("R/37_sperm_day_night.R")          # compare the speed of sperm whales by
 source("R/38_stops.R")                    # find the stops during migration and draw the map (about 5 minutes)
 source("R/40_methods_page.R")             # draw the figures and make the data file of the Methods page
 source("R/41_model_page.R")                # draw the figures and make the data file of the Movement Model page (about 10 minutes)
+source("R/42_results_page.R")              # make the data file of the More Results page
 ```
 
 Three datasets are downloaded by hand, because their website asks for an email address. The first script shows the pages.

@@ -15,6 +15,7 @@ project:
     - southern-right-whales.qmd
     - methods.qmd
     - movement-model.qmd
+    - more-results.qmd
 
 website:
   title: "Whale movement"
@@ -42,6 +43,8 @@ website:
             href: southern-right-whales.qmd
           - text: "Sperm whales"
             href: sperm-whales.qmd
+      - text: "More results"
+        href: more-results.qmd
       - text: "Methods"
         menu:
           - text: "Steps of the analysis"

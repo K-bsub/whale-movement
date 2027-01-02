@@ -1,0 +1,98 @@
+---
+title: "More Results"
+pagetitle: "More results"
+description-meta: "Stops during migration, sperm whale speed by day and night, and a test of tags that send uneven numbers of locations."
+format:
+  html:
+    theme: [cosmo, website/style.scss, website/methods.scss, website/results.scss]
+---
+
+::: {.lead}
+Three more questions were tested with the same open data. Each test had a fixed rule before it started.
+:::
+
+- **[Stops during migration](#stops-during-migration):** about 3 of 4 whales stop for 3 days or more.
+- **[Day and night speed](#day-and-night-speed):** no difference was shown for sperm whales. The sample size is small.
+- **[Uneven locations](#uneven-locations):** a tag that sends more locations in one area can cause a false difference in movement.
+
+## Stops During Migration
+
+A stop is a period of 3 days or more in which a whale stays within 30 km of one place. For example, a whale that travels 100 km each day leaves such a place in less than one day.
+
+Each circle on the map is one stop. A larger circle indicates a longer stop. Select a circle or use the list to see its dates. On a phone, use two fingers to move the map.
+
+```{=html}
+<div class="method-tool" id="stops-tool">
+<div class="tool-controls">
+<label for="stop-species">Species</label><select id="stop-species"></select>
+<label for="stop-list">Stop</label><select id="stop-list"></select>
+</div>
+<div class="method-map" role="region" aria-label="Interactive map of the stops of whales during migration"></div>
+<p class="tool-text" aria-live="polite">The map loads when it is on the screen.</p>
+<ul class="tool-key stop-key" aria-label="Size of the circles"></ul>
+</div>
+```
+
+| | Blue | Humpback | Pygmy blue |
+|---|---:|---:|---:|
+| Whales with a stop | 19&nbsp;of&nbsp;25 | 15&nbsp;of&nbsp;19 | 4&nbsp;of&nbsp;5 |
+| Mean length of a stop | 6.9&nbsp;days | 5.3&nbsp;days | 3.7&nbsp;days |
+| Longest stop | 25&nbsp;days | 17&nbsp;days | 7&nbsp;days |
+| Time in stops | 49% | 24% | 23% |
+
+- **Blue whales:** most stops are along the west coast of Baja California.
+- **Humpback whales:** most stops are near southeast Australia, east of Tasmania and west of New Zealand.
+- **Pygmy blue whales:** the stops are near the west coast of Australia and near Indonesia. The sample size is too small for a comparison.
+
+**Comparison:** the time in stops is 25 percentage points higher for blue whales than for humpback whales. The 95% confidence interval is 6 to 40. The cause is not known, because each species has its own migration area. The difference can come from the species or from the place.
+
+The percentages depend on the definition of a stop. With four other definitions, the value was also higher for blue whales. See the [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/stops.md).
+
+## Day and Night Speed
+
+The speed of 15 [sperm whales](sperm-whales.qmd) was compared between day and night. It was measured as the straight distance between two GPS locations that are about 2 hours apart.
+
+| Whales | Day | Night | Day minus night (95% confidence interval) |
+|---|---:|---:|---:|
+| **All 15 whales** | **2.7 km/h** | **2.9 km/h** | **-0.20 (-0.46 to 0.05)** |
+| Gulf of California (8) | 2.9 km/h | 3.3 km/h | -0.40 (-0.82 to 0.02) |
+| Gulf of Mexico (7) | 2.5 km/h | 2.5 km/h | 0.02 (-0.24 to 0.29) |
+
+A negative value indicates a higher speed at night. A positive value indicates a higher speed during the day. The interval for all whales has negative and positive values, so no difference was shown.
+
+This does not prove that the two speeds are the same. With 15 whales, this test can miss a difference of less than about 13%. See the [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/sperm_day_night.md).
+
+## Uneven Locations
+
+Some tags send more locations in one area than in the other area. For example, a tag sends 14 locations each day in the feeding area and 7 in the migration area. The whale moves in the same way in both areas, but the result can still show a difference.
+
+This was tested with simulated whales that move in the same way in both areas. The table shows how often the method found a false difference. The limit was 10%.
+
+| Measure | Equal numbers | 1.5 times as many | 2 times as many | 3 times as many |
+|---|---:|---:|---:|---:|
+| Move persistence, all locations | 10% | 85% | 99% | 100% |
+| Move persistence, one location for each 16 hours | 8% | 6% | 8% | 7% |
+| Straightness, all locations | 8% | 75% | 100% | 100% |
+| Daily distance | 5% | 9% | 5% | 8% |
+
+These values are for tags with 7 locations each day in the migration area. This is similar to the humpback whale tags.
+
+- **All locations:** the results for move persistence and straightness are not reliable when the numbers are uneven.
+- **One location for each 16 hours:** this selection corrects move persistence for these tags. It is less reliable for tags with only 3 locations each day.
+- **Daily distance:** this measure is reliable at all ratios.
+
+The [humpback whale](humpback-whales.qmd) and [pygmy blue whale](pygmy-blue-whales.qmd) results already use one location for each 16 hours, so they did not change. See the [full result](https://github.com/K-bsub/whale-movement/blob/main/docs/uneven_locations.md).
+
+## Limits
+
+- A stop does not show that a whale feeds. It can also rest.
+- Satellite locations can be inaccurate by kilometers.
+- The sperm whale speed is lower than the true swimming speed, because whales turn and dive.
+
+## Data and Methods
+
+The data is free to use. The [comparison page](species.qmd#data-and-methods) names the authors, links and licenses of all datasets. The [Methods page](methods.qmd) explains move persistence and the areas. Land on the map: Natural Earth.
+
+```{=html}
+<script src="website/map/stops.js"></script>
+```

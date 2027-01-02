@@ -23,7 +23,7 @@ The map shows all 289 whales. **Check the [Compare species](species.qmd) tab** f
 
 Both species swim straighter and farther each day when they migrate. The change in distance is larger for the humpback whales. The [comparison page](species.qmd) shows the result.
 
-The other pages show each species: [blue whales](blue-whales.qmd), [humpback whales](humpback-whales.qmd), [fin whales](fin-whales.qmd), [pygmy blue whales](pygmy-blue-whales.qmd), [southern right whales](southern-right-whales.qmd) and [sperm whales](sperm-whales.qmd).
+The other pages show each species: [blue whales](blue-whales.qmd), [humpback whales](humpback-whales.qmd), [fin whales](fin-whales.qmd), [pygmy blue whales](pygmy-blue-whales.qmd), [southern right whales](southern-right-whales.qmd) and [sperm whales](sperm-whales.qmd). The [More Results page](more-results.qmd) shows the stops during migration and two other tests.
 
 ## Limits
 

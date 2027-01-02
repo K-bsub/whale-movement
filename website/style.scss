@@ -57,3 +57,10 @@ a { overflow-wrap: anywhere; }
 .whale-photo figcaption { margin-top: .5rem; }
 .photo-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 0 1.2rem; }
 .photo-pair img { aspect-ratio: 3 / 2; object-fit: cover; }
+
+// On a small computer screen, the menu uses smaller text so that it stays on one line
+.navbar .nav-link, .navbar-title { white-space: nowrap; }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-title { font-size: 1.1rem; }
+  .navbar .nav-link { font-size: .88rem; padding-left: .45rem !important; padding-right: .45rem !important; }
+}
