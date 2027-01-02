@@ -6,8 +6,8 @@ authors:
   - family-names: "Balasubramanian"
     given-names: "Kiran"
     orcid: "https://orcid.org/0009-0004-6579-9295"
-version: "1.1.1"
-date-released: "2027-01-01"
+version: "1.2"
+date-released: "2027-01-02"
 license: MIT
 identifiers:
   - type: doi

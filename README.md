@@ -10,7 +10,7 @@ This project uses open satellite tracking data to compare how whale species move
 
 ## Status
 
-**Version 1.1.1, January 1, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html), a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html) and a [More Results page](https://k-bsub.github.io/whale-movement/more-results.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases). The possible next step is to add data from other research groups.
+**Version 1.2, January 2, 2027.** The 12 datasets of this project are cleaned, and the main comparison is done. Each species page has an interactive map. The website has a [comparison of the species](https://k-bsub.github.io/whale-movement/species.html) with a map of all 289 whales, a page for each species, a [Methods page](https://k-bsub.github.io/whale-movement/methods.html), a [Movement Model page](https://k-bsub.github.io/whale-movement/movement-model.html) and a [More Results page](https://k-bsub.github.io/whale-movement/more-results.html). The changes since version 1.0 are in the [release notes](https://github.com/K-bsub/whale-movement/releases). The possible next step is to add data from other research groups.
 
 ## Run the Code
 
