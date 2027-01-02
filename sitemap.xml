@@ -1,35 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://k-bsub.github.io/whale-movement/movement-model.html</loc>
-    <lastmod>2027-01-01T07:06:07.623Z</lastmod>
+    <loc>https://k-bsub.github.io/whale-movement/more-results.html</loc>
+    <lastmod>2027-01-02T03:50:01.615Z</lastmod>
   </url>
   <url>
-    <loc>https://k-bsub.github.io/whale-movement/southern-right-whales.html</loc>
-    <lastmod>2027-01-01T07:55:37.839Z</lastmod>
-  </url>
-  <url>
-    <loc>https://k-bsub.github.io/whale-movement/fin-whales.html</loc>
-    <lastmod>2027-01-01T07:55:37.807Z</lastmod>
-  </url>
-  <url>
-    <loc>https://k-bsub.github.io/whale-movement/species.html</loc>
-    <lastmod>2027-01-01T07:55:37.855Z</lastmod>
-  </url>
-  <url>
-    <loc>https://k-bsub.github.io/whale-movement/blue-whales.html</loc>
-    <lastmod>2027-01-01T07:55:37.791Z</lastmod>
-  </url>
-  <url>
-    <loc>https://k-bsub.github.io/whale-movement/index.html</loc>
-    <lastmod>2027-01-01T08:11:16.514Z</lastmod>
-  </url>
-  <url>
-    <loc>https://k-bsub.github.io/whale-movement/sperm-whales.html</loc>
-    <lastmod>2027-01-01T07:55:37.855Z</lastmod>
-  </url>
-  <url>
-    <loc>https://k-bsub.github.io/whale-movement/humpback-whales.html</loc>
+    <loc>https://k-bsub.github.io/whale-movement/methods.html</loc>
     <lastmod>2027-01-01T07:55:37.827Z</lastmod>
   </url>
   <url>
@@ -37,7 +13,35 @@
     <lastmod>2027-01-01T07:55:37.839Z</lastmod>
   </url>
   <url>
-    <loc>https://k-bsub.github.io/whale-movement/methods.html</loc>
+    <loc>https://k-bsub.github.io/whale-movement/humpback-whales.html</loc>
     <lastmod>2027-01-01T07:55:37.827Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/sperm-whales.html</loc>
+    <lastmod>2027-01-01T07:55:37.855Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/index.html</loc>
+    <lastmod>2027-01-02T03:50:01.612Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/blue-whales.html</loc>
+    <lastmod>2027-01-01T07:55:37.791Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/species.html</loc>
+    <lastmod>2027-01-01T07:55:37.855Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/fin-whales.html</loc>
+    <lastmod>2027-01-01T07:55:37.807Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/southern-right-whales.html</loc>
+    <lastmod>2027-01-01T07:55:37.839Z</lastmod>
+  </url>
+  <url>
+    <loc>https://k-bsub.github.io/whale-movement/movement-model.html</loc>
+    <lastmod>2027-01-01T07:06:07.623Z</lastmod>
   </url>
 </urlset>
