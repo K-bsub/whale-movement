@@ -68,6 +68,10 @@ source("R/32b_test_thin_humpbacks.R")     # test the model with fewer humpback l
 source("R/33_hmm_real_whales.R")          # run the hidden Markov model on the blue and humpback whales (about 2 minutes)
 source("R/34_test_pygmy_locations.R")     # check the number of pygmy blue whale locations with simulated whales (optional)
 source("R/35_test_fin_and_blue_locations.R") # check the number of fin and blue whale locations (about 45 minutes, optional)
+source("R/36_test_uneven_locations.R")    # test uneven numbers of locations with simulated whales (about 10 hours, optional)
+source("R/36b_uneven_real_tracks.R")      # test uneven numbers of locations with real tracks (about 1 hour, optional)
+source("R/37_sperm_day_night.R")          # compare the speed of sperm whales by day and night (about 1 minute)
+source("R/38_stops.R")                    # find the stops during migration and draw the map (about 5 minutes)
 source("R/40_methods_page.R")             # draw the figures and make the data file of the Methods page
 source("R/41_model_page.R")                # draw the figures and make the data file of the Movement Model page (about 10 minutes)
 ```
@@ -88,6 +92,14 @@ Blue whales swim straighter and farther each day in the migration area. Their in
 - **Fin and blue whales:** 13 fin whales and 10 more blue whales from the Gulf of California, California and the Antarctic. See the [fin whale page](https://k-bsub.github.io/whale-movement/fin-whales.html), the [fin and blue whale data](docs/fin_and_blue_whales.md) and the [comparison with a published study](docs/fin_study.md).
 - **Humpback whales:** 50 whales from east Australia. See the [humpback whale page](https://k-bsub.github.io/whale-movement/humpback-whales.html), the [humpback whale data and areas](docs/humpback_whales.md) and the [humpback whale result](docs/humpback_result.md). They also swim straighter and farther each day in the migration area.
 - **Pygmy blue whales and southern right whales:** 24 and 6 whales from the waters near Australia and New Zealand. See the [pygmy blue whale page](https://k-bsub.github.io/whale-movement/pygmy-blue-whales.html), the [southern right whale page](https://k-bsub.github.io/whale-movement/southern-right-whales.html), the [data and the areas](docs/pygmy_and_right_whales.md) and the [pygmy blue whale result](docs/pygmy_result.md).
+
+## Three More Questions
+
+The rule of each test was fixed before the test.
+
+- **[Uneven numbers of locations](docs/uneven_locations.md):** they can cause false differences in move persistence and straightness. Daily distance is safe. No published number changes.
+- **[Sperm whales, day and night](docs/sperm_day_night.md):** no difference in travel speed was shown. The sample size is small (15 whales).
+- **[Stops during migration](docs/stops.md):** about 3 of 4 whales stop for 3 days or more. Blue whales spend 49% of their time in stops, and humpback whales 24%. The cause is not known.
 
 ## Build the Website
 
